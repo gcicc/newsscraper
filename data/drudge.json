@@ -12,9 +12,16 @@
    {
     "f": "Top left",
     "p": null,
-    "s": "deadline.com",
-    "t": "MANHATTAN BEACH ROCKED...",
-    "u": "https://deadline.com/2026/11/earthquake-los-angeles-1237234661/"
+    "s": "apnews.com",
+    "t": "MANHATTAN BEACH EPICENTER...",
+    "u": "https://apnews.com/article/earthquake-california-manhattan-beach-460c69c2bd9ad3c3dc5a6de449a80d25"
+   },
+   {
+    "f": "Top left",
+    "p": null,
+    "s": "the-sun.com",
+    "t": "PILOT ABORTS LANDING AT LAX...",
+    "u": "https://www.the-sun.com/news/17370745/earthquake-california-lax-airport-plane-abort-landing/"
    },
    {
     "f": "Top left",
@@ -54,9 +61,16 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "nypost.com",
-    "t": "PAPER: DHS CHIEF REGRETS TAKING JOB...",
-    "u": "https://nypost.com/2026/11/27/us-news/dhs-chief-markwayne-mullin-expresses-regret-on-leaving-senate-as-white-house-aides-sour-on-him-sources/"
+    "s": "msn.com",
+    "t": "Iran used Musk's STARLINK to help wage attacks against USA...",
+    "u": "https://www.msn.com/en-us/money/general/iran-used-elon-musk-s-starlink-to-help-wage-attacks-against-us/ar-AA2irir2"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government...",
+    "u": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html?unlocked_article_code=1.T1E.YGWa.f1uxhj5KjYEA&smid=url-share"
    },
    {
     "f": "Main splash",
@@ -68,23 +82,9 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "Triggered tech bros saved Huang...",
-    "u": "https://www.washingtonpost.com/technology/2026/11/28/how-silicon-valley-got-triggered-saved-jensen-huang/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "theguardian.com",
-    "t": "America's oligarchs face fierce scrutiny in new Congress...",
-    "u": "https://www.theguardian.com/us-news/2026/nov/28/oligarchs-trump-allies-congress-scrutiny"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "msn.com",
-    "t": "President scrambles to finish pet projects...",
-    "u": "https://www.msn.com/en-us/news/other/ar-AA2inwN3"
+    "s": "wsj.com",
+    "t": "Americans More Exposed to Stock Market Than Ever Before...",
+    "u": "https://www.wsj.com/finance/stocks/us-stock-market-wealth-0caf5bac"
    },
    {
     "f": "Main splash",
@@ -92,20 +92,6 @@
     "s": "washingtonpost.com",
     "t": "Mexico City seethes over repeated viral episodes of 'gringo racism'...",
     "u": "https://www.washingtonpost.com/world/2026/11/28/mexico-city-seethes-over-repeated-viral-episodes-gringo-racism/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "washingtonpost.com",
-    "t": "Israel's odd-couple politics close to toppling Netanyahu...",
-    "u": "https://www.washingtonpost.com/world/2026/11/27/how-israels-odd-couple-politics-could-be-close-toppling-netanyahu/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "ndtv.com",
-    "t": "Bibi Offers To Let Eisenkot Be PM First In Rotation Deal...",
-    "u": "https://www.ndtv.com/world-news/netanyahu-offers-to-let-rival-gadi-eisenkot-be-pm-first-in-rotation-deal-12390290"
    },
    {
     "f": "Main splash",
@@ -139,8 +125,8 @@
     "f": "Column 1",
     "p": null,
     "s": "wsj.com",
-    "t": "Americans More Exposed to Stock Market Than Ever Before...",
-    "u": "https://www.wsj.com/finance/stocks/us-stock-market-wealth-0caf5bac"
+    "t": "Americans Unloading Old Clothes and Shoes to Pay for Holidays...",
+    "u": "https://www.wsj.com/business/retail/the-americans-who-are-unloading-old-clothes-and-shoes-to-pay-for-the-holidays-c10640f6"
    },
    {
     "f": "Column 1",
@@ -270,5 +256,5 @@
    }
   ]
  },
- "fetched_at": "2026-11-28T17:59:06+00:00"
+ "fetched_at": "2026-11-28T23:36:10+00:00"
 }

@@ -4,6 +4,13 @@
   "items": [
    {
     "f": "Top News",
+    "p": "2026-11-28T21:25:53+00:00",
+    "s": null,
+    "t": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+    "u": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html"
+   },
+   {
+    "f": "Top News",
     "p": "2026-11-28T14:34:57+00:00",
     "s": null,
     "t": "He fought the Education Department \u2014 and won back his student loan forgiveness credit. What other borrowers can learn",
@@ -17,7 +24,7 @@
     "u": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html"
    },
    {
-    "f": "Politics",
+    "f": "Top News",
     "p": "2026-11-28T14:06:43+00:00",
     "s": null,
     "t": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
@@ -255,7 +262,7 @@
     "u": "https://www.cnbc.com/2026/11/26/micro-drama-apps-hollywood-vertical-video.html"
    },
    {
-    "f": "Top News",
+    "f": "Investing",
     "p": "2026-11-26T17:52:15+00:00",
     "s": null,
     "t": "Semiconductor chips are the new oil. Here's why",
@@ -316,13 +323,6 @@
     "s": null,
     "t": "Global stocks rally as investors shrug off U.S. tariffs and AI jitters to 'fish for bargains'",
     "u": "https://www.cnbc.com/2026/11/26/stock-markets-today-.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-11-26T11:17:39+00:00",
-    "s": null,
-    "t": "Switzerland\u2019s biggest bank set for showdown with lawmakers as capital fight intensifies amid crisis planning",
-    "u": "https://www.cnbc.com/2026/11/26/ubs-swiss-capital-rules-finma-crisis-plan.html"
    },
    {
     "f": "Energy",
@@ -2650,5 +2650,5 @@
    }
   ]
  },
- "fetched_at": "2026-11-28T17:59:12+00:00"
+ "fetched_at": "2026-11-28T23:36:15+00:00"
 }

@@ -4,178 +4,269 @@
   "items": [
    {
     "f": "Latest",
+    "p": "2026-11-28T23:13:34+00:00",
+    "s": null,
+    "t": "WWE pays tribute to Bronson Reed before Survivor Series: WarGames as new details emerge about his death",
+    "u": "https://www.foxnews.com/outkick-sports/wwe-pays-tribute-bronson-reed-survivor-series-wargames-new-details-emerge-death"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-11-28T23:11:34+00:00",
+    "s": null,
+    "t": "Lainey Wilson says 'it ain't me' as she and husband Duck Hodges struggle with dance move",
+    "u": "https://www.foxnews.com/entertainment/lainey-wilson-says-it-aint-me-she-husband-duck-hodges-struggle-dance-move"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-11-28T22:58:03+00:00",
+    "s": null,
+    "t": "Colorado drops dominant performance as questions swirl about Deion Sanders' future with the program",
+    "u": "https://www.foxnews.com/outkick-sports/colorado-drops-dominant-performance-questions-swirl-deion-sanders-future-program"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-11-28T22:39:51+00:00",
+    "s": null,
+    "t": "Fort Hood terrorist fights Texas transfer as feds call last-minute execution challenge 'meritless'",
+    "u": "https://www.foxnews.com/politics/fort-hood-terrorist-fights-texas-transfer-feds-call-last-minute-execution-challenge-meritless"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-11-28T22:39:08+00:00",
+    "s": null,
+    "t": "Virginia sheriff's ICE partnership halted by court ruling after 330 inmate transfers this year",
+    "u": "https://www.foxnews.com/politics/virginia-sheriffs-ice-partnership-halted-court-ruling-330-inmate-transfers-year"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-11-28T22:32:43+00:00",
+    "s": null,
+    "t": "Ryan Day drops hammer on Michigan with epic NSFW postgame interview after Ohio State's historic rout",
+    "u": "https://www.foxnews.com/outkick-sports/ryan-day-drops-hammer-michigan-epic-nsfw-postgame-interview-ohio-state-historic-rout"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-11-28T21:58:32+00:00",
+    "s": null,
+    "t": "LSU beats Arkansas to secure The Boot, giving Lane Kiffin a rare good feeling in otherwise disastrous season",
+    "u": "https://www.foxnews.com/outkick-sports/lsu-beats-arkansas-secure-boot-giving-lane-kiffin-rare-good-feeling-otherwise-disastrous-season"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-11-28T21:50:25+00:00",
+    "s": null,
+    "t": "Christian social worker wins UK appeal after losing job offer over Bible-based posts on homosexuality",
+    "u": "https://www.foxnews.com/media/christian-social-worker-wins-uk-appeal-losing-job-offer-bible-based-posts-homosexuality"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-11-28T21:48:29+00:00",
+    "s": null,
+    "t": "Jenny McCarthy says she 'punched a guy in the nose' when Hollywood exec crossed the line",
+    "u": "https://www.foxnews.com/entertainment/jenny-mccarthy-punched-guy-nose-hollywood-exec-crossed-line"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-11-28T21:35:24+00:00",
+    "s": null,
+    "t": "Tim McGraw calls '1883' the 'hardest job' he's ever done after grueling 14-hour shoot days",
+    "u": "https://www.foxnews.com/entertainment/tim-mcgraw-calls-1883-hardest-job-hes-ever-done-after-grueling-14-hour-shoot-days"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-11-28T21:28:33+00:00",
+    "s": null,
+    "t": "Trump admin sued over bid to unmask ICE critics, including one who wrote 'I want to kill ICE'",
+    "u": "https://www.foxnews.com/politics/trump-admin-sued-bid-unmask-ice-critics-including-one-who-wrote-i-want-kill-ice"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-11-28T21:23:30+00:00",
+    "s": null,
+    "t": "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
+    "u": "https://www.foxnews.com/us/los-angeles-residents-travelers-react-5-0-magnitude-earthquake-near-lax-amid-post-thanksgiving-rush"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-11-28T21:23:11+00:00",
+    "s": null,
+    "t": "Amazon's Fire TV Sticks, tablets and more are up to 60% off for Cyber Week",
+    "u": "https://www.foxnews.com/deals/amazons-devices-black-friday-deals"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-11-28T21:21:56+00:00",
+    "s": null,
+    "t": "49ers' Brock Purdy attacked by LGBTQ activists for supporting Christian organization feeding starving children",
+    "u": "https://www.foxnews.com/outkick-sports/49ers-brock-purdy-attacked-lgbtq-activists-supporting-christian-organization-feeding-starving-children"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-11-28T21:20:02+00:00",
+    "s": null,
+    "t": "Kentucky Wildcats nail clutch 50-yard field goal as time expires to sink rival Louisville",
+    "u": "https://www.foxnews.com/outkick-sports/kentucky-wildcats-nail-clutch-50-yard-field-goal-time-expires-sink-rival-louisville"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-11-28T21:03:49+00:00",
+    "s": null,
+    "t": "\u2018Romantasy\u2019 books are helping women reignite intimacy in the bedroom, experts say",
+    "u": "https://www.foxnews.com/lifestyle/romantasy-books-helping-women-reignite-intimacy-bedroom-experts-say"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-11-28T20:45:07+00:00",
+    "s": null,
+    "t": "Social Media was freaked out after it looked like a loaded body bag was carried across NFL field",
+    "u": "https://www.foxnews.com/outkick-sports/social-media-freaked-loaded-body-bag-carried-across-nfl-field"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-11-28T20:43:59+00:00",
+    "s": null,
+    "t": "Michigan players flipped off Ohio State, then gave the school a $24-million reason to fire Kyle Whittingham",
+    "u": "https://www.foxnews.com/outkick-sports/michigan-players-flipped-off-ohio-state-gave-school-24-million-reason-fire-kyle-whittingham"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-11-28T20:32:18+00:00",
+    "s": null,
+    "t": "Harvard chaplain sees 'Holy Spirit' at work as Catholic conversions surge among students, faculty",
+    "u": "https://www.foxnews.com/media/harvard-chaplain-sees-holy-spirit-work-catholic-conversions-surge-among-students-faculty"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-11-28T20:14:58+00:00",
+    "s": null,
+    "t": "Falcons release Pro Bowl quarterback Tua Tagovailoa nearly nine months after signing him",
+    "u": "https://www.foxnews.com/outkick-sports/falcons-release-pro-bowl-quarterback-tua-tagovailoa-nearly-nine-months-after-signing"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-11-28T19:48:43+00:00",
+    "s": null,
+    "t": "Feeling lonely in a marriage or shared home raises dementia risk by 38%, study finds",
+    "u": "https://www.foxnews.com/health/feeling-lonely-marriage-shared-home-raises-dementia-risk-38-percent-study-finds"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-11-28T19:33:40+00:00",
+    "s": null,
+    "t": "US Army courts data center developers to keep military bases powered during potential grid outages",
+    "u": "https://www.foxnews.com/us/us-army-courts-data-center-developers-keep-military-bases-powered-potential-grid-outages"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-11-28T19:23:54+00:00",
+    "s": null,
+    "t": "Democratic Socialists leader says group is willing to work with Trump to pass Medicare for all",
+    "u": "https://www.foxnews.com/media/democratic-socialists-leader-says-group-willing-work-trump-pass-medicare-all"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-11-28T19:16:35+00:00",
+    "s": null,
+    "t": "Melania Trump urges Democratic governors to put 'children above politics' on foster care initiative",
+    "u": "https://www.foxnews.com/politics/melania-trump-urges-democratic-governors-put-children-above-politics-foster-care-initiative"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-11-28T19:01:23+00:00",
+    "s": null,
+    "t": "Magnitude 5.0 earthquake rocks Southern California Saturday morning ahead of USC-UCLA showdown",
+    "u": "https://www.foxnews.com/outkick-sports/magnitude-5-0-earthquake-rocks-southern-california-saturday-morning-ahead-usc-ucla-showdown"
+   },
+   {
+    "f": "Politics",
+    "p": "2026-11-28T19:00:52+00:00",
+    "s": null,
+    "t": "Ukrainian strongwoman who \u2018lost everything\u2019 in war now fighting to stay in America",
+    "u": "https://www.foxnews.com/politics/ukrainian-strongwoman-lost-everything-war-fighting-stay-america"
+   },
+   {
+    "f": "Entertainment",
+    "p": "2026-11-28T19:00:05+00:00",
+    "s": null,
+    "t": "\u2018Chicago Fire\u2019 star Anthony Ferraris was nearly killed battling a blaze in real life",
+    "u": "https://www.foxnews.com/entertainment/chicago-fire-star-anthony-ferraris-nearly-killed-battling-blaze-real-life"
+   },
+   {
+    "f": "U.S.",
+    "p": "2026-11-28T18:26:30+00:00",
+    "s": null,
+    "t": "Thanksgiving flight disruptions could persist through Tuesday with 50,000-plus daily flights ahead",
+    "u": "https://www.foxnews.com/us/thanksgiving-flight-disruptions-persist-tuesday-50000-plus-daily-flights-ahead"
+   },
+   {
+    "f": "Entertainment",
+    "p": "2026-11-28T18:00:01+00:00",
+    "s": null,
+    "t": "Former Bond girl Madeline Smith says she turned down advances from Sean Connery and a naked Warren Beatty",
+    "u": "https://www.foxnews.com/entertainment/former-bond-girl-madeline-smith-turned-down-advances-sean-connery-naked-warren-beatty"
+   },
+   {
+    "f": "Tech",
     "p": "2026-11-28T16:57:00+00:00",
     "s": null,
-    "t": "A data breach is only the beginning. Here's what criminals may do next",
+    "t": "A data breach is only the beginning; here's what criminals may do next",
     "u": "https://www.foxnews.com/tech/data-breach-beginning-what-criminals-may-do-next"
    },
    {
-    "f": "Latest",
-    "p": "2026-11-28T16:51:14+00:00",
+    "f": "Sports",
+    "p": "2026-11-28T16:29:37+00:00",
     "s": null,
-    "t": "Kentucky head coach Mark Pope does it again, takes full responsibility for bizarre inbounds play in OT loss",
-    "u": "https://www.foxnews.com/outkick-sports/kentucky-head-coach-mark-pope-takes-full-responsibility-bizarre-inbounds-play-ot-loss"
+    "t": "'You Never Lie, Cheat, Steal': Jim Harbaugh Revisits Michigan Sign-Stealing Scandal",
+    "u": "https://www.foxnews.com/sports/michigan-jim-harbaugh-connor-stalions-sign-stealing"
    },
    {
-    "f": "Latest",
-    "p": "2026-11-28T16:38:14+00:00",
-    "s": null,
-    "t": "Mississippi high school phenom breaks state scoring record with an absurd amount of touchdowns",
-    "u": "https://www.foxnews.com/outkick-sports/mississippi-high-school-phenom-breaks-state-scoring-record-absurd-amount-touchdowns"
-   },
-   {
-    "f": "Latest",
-    "p": "2026-11-28T16:29:20+00:00",
-    "s": null,
-    "t": "College Football Rivalry Week Betting Promos: $2,000+ to be Claimed Before USC-UCLA and More",
-    "u": "https://www.foxnews.com/outkick-betting/college-football-rivalry-week-betting-promos-2000-claimed-before-usc-ucla-more"
-   },
-   {
-    "f": "Latest",
+    "f": "Travel",
     "p": "2026-11-28T16:03:45+00:00",
     "s": null,
     "t": "TSA agent spots strange detail on scanner, finds dangerous object inside Sharpie",
     "u": "https://www.foxnews.com/travel/tsa-agent-spots-strange-detail-scanner-finds-dangerous-object-inside-sharpie"
    },
    {
-    "f": "Latest",
+    "f": "Entertainment",
     "p": "2026-11-28T16:00:46+00:00",
     "s": null,
     "t": "Stephen Baldwin says Hollywood is seeing 'mind-blowing' shift as more celebrities embrace Christianity",
     "u": "https://www.foxnews.com/entertainment/stephen-baldwin-hollywood-mind-blowing-shift-celebrities-embrace-christianity"
    },
    {
-    "f": "Latest",
+    "f": "Politics",
     "p": "2026-11-28T16:00:41+00:00",
     "s": null,
     "t": "GOP lawmaker who defied blue wave reveals roadmap to win back Gen Z",
     "u": "https://www.foxnews.com/politics/gop-lawmaker-who-defied-blue-wave-reveals-roadmap-win-back-gen-z"
    },
    {
-    "f": "Latest",
-    "p": "2026-11-28T15:50:28+00:00",
-    "s": null,
-    "t": "BetMGM Bonus Code FOXNEWS: Cover Your First CFB Rivalry Week Bet up to $1500",
-    "u": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-cover-your-first-cfb-rivalry-week-bet-up-1500"
-   },
-   {
-    "f": "Latest",
-    "p": "2026-11-28T15:40:21+00:00",
-    "s": null,
-    "t": "FanDuel Promo Code: Bet $5, Get $200 for CFB Rivalry Week",
-    "u": "https://www.foxnews.com/outkick-betting/fanduel-promo-code-bet-5-get-200-cfb-rivalry-week"
-   },
-   {
-    "f": "Latest",
-    "p": "2026-11-28T15:38:12+00:00",
-    "s": null,
-    "t": "Louisville vs Kentucky rivalry preview favors the Cardinals on the moneyline despite road trip",
-    "u": "https://www.foxnews.com/outkick-betting/louisville-vs-kentucky-rivalry-preview-favors-cardinals-moneyline-despite-road-trip"
-   },
-   {
-    "f": "Latest",
-    "p": "2026-11-28T15:34:21+00:00",
-    "s": null,
-    "t": "How to Bet on CFB Rivalry Week and Claim $2000+ in Bonuses",
-    "u": "https://www.foxnews.com/outkick-betting/how-bet-cfb-rivalry-week-claim-2000-bonuses"
-   },
-   {
-    "f": "Latest",
-    "p": "2026-11-28T15:25:29+00:00",
-    "s": null,
-    "t": "Gamecocks favored to cover the spread against a Clemson team that has struggled all season long",
-    "u": "https://www.foxnews.com/outkick-betting/gamecocks-favored-cover-spread-against-clemson-team-has-struggled-all-season-long"
-   },
-   {
-    "f": "Latest",
+    "f": "World",
     "p": "2026-11-28T15:25:06+00:00",
     "s": null,
-    "t": "Explosion near Afghan school kills at least 10, injures 110 as children rushed to hospital",
+    "t": "Explosion near Afghan school kills at least 10, injures 110; children rushed to hospital",
     "u": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital"
    },
    {
-    "f": "Latest",
-    "p": "2026-11-28T15:14:36+00:00",
-    "s": null,
-    "t": "Canned cocktails surge 26% even as US alcohol consumption hits a record low",
-    "u": "https://www.foxnews.com/food-drink/canned-cocktails-surge-26-even-us-alcohol-consumption-hits-record-low"
-   },
-   {
-    "f": "Latest",
-    "p": "2026-11-28T15:04:51+00:00",
-    "s": null,
-    "t": "Texas A&M police live-tweet bizarre fan arrests during Texas game, massive Vegas keno win & woke Bianca",
-    "u": "https://www.foxnews.com/outkick-sports/texas-am-police-live-tweet-bizarre-fan-arrests-texas-game-massive-vegas-keno-win-woke-bianca"
-   },
-   {
-    "f": "Latest",
-    "p": "2026-11-28T14:58:28+00:00",
-    "s": null,
-    "t": "Fanatics Sportsbook Promo Code FOXNEWS: Get $1000 in FanCash for USC vs UCLA",
-    "u": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-get-1000-fancash-usc-vs-ucla"
-   },
-   {
-    "f": "Latest",
-    "p": "2026-11-28T14:53:47+00:00",
-    "s": null,
-    "t": "Underdog Promo Code FOXNEWS Unlocks Play $10, Get $50 on Rivalry Week",
-    "u": "https://www.foxnews.com/outkick-betting/underdog-promo-code-foxnews-unlocks-play-10-get-50-rivalry-week"
-   },
-   {
-    "f": "Latest",
+    "f": "Politics",
     "p": "2026-11-28T14:47:28+00:00",
     "s": null,
     "t": "ICE agent faces six years in prison in case that could open 'floodgates' for prosecutions, lawyers warn",
     "u": "https://www.foxnews.com/politics/ice-agent-faces-six-years-prison-case-could-open-floodgates-prosecutions-lawyers-warn"
    },
    {
-    "f": "Latest",
-    "p": "2026-11-28T14:46:20+00:00",
-    "s": null,
-    "t": "Betr Promo Code FOXNEWS: Unlock $200 in Bonuses and 4 Free Picks for Any CFB Rivalry Week",
-    "u": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-unlock-200-bonuses-4-free-picks-any-cfb-rivalry-week"
-   },
-   {
-    "f": "Latest",
-    "p": "2026-11-28T14:39:10+00:00",
-    "s": null,
-    "t": "Florida-FSU was the most 'immature,' disrespectful game of the college football season, and it was perfect",
-    "u": "https://www.foxnews.com/outkick-sports/florida-fsu-most-immature-disrespectful-game-college-football-season-perfect"
-   },
-   {
-    "f": "Latest",
+    "f": "Media",
     "p": "2026-11-28T14:30:24+00:00",
     "s": null,
     "t": "New college rankings factor in Israel-Hamas war fallout and ideological climate on campuses",
     "u": "https://www.foxnews.com/media/college-rankings-factor-israel-hamas-war-fallout-ideological-climate-us-campuses"
    },
    {
-    "f": "Latest",
+    "f": "Health",
     "p": "2026-11-28T14:29:10+00:00",
     "s": null,
     "t": "Doctors uncover well-formed fetal skeleton inside 10-year-old boy suffering from stomach pain",
     "u": "https://www.foxnews.com/health/doctors-uncover-well-formed-fetal-skeleton-inside-10-year-old-boy-suffering-stomach-pain"
-   },
-   {
-    "f": "Latest",
-    "p": "2026-11-28T14:26:12+00:00",
-    "s": null,
-    "t": "Use Underdog Promo Code FOXNEWS: Play $10, Get $50 on CFB Rivalry Week",
-    "u": "https://www.foxnews.com/outkick-betting/use-underdog-promo-code-foxnews-play-10-get-50-cfb-rivalry-week"
-   },
-   {
-    "f": "Latest",
-    "p": "2026-11-28T13:59:28+00:00",
-    "s": null,
-    "t": "Fanatics Sportsbook Promo Code FOXNEWS: $1000 in FanCash When Betting on College Football Rivalry Week",
-    "u": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-1000-fancash-when-betting-college-football-rivalry-week"
-   },
-   {
-    "f": "Latest",
-    "p": "2026-11-28T13:58:08+00:00",
-    "s": null,
-    "t": "College football Rivalry Saturday best bets: Six plays for the day when nobody likes anybody",
-    "u": "https://www.foxnews.com/outkick-betting/college-football-rivalry-saturday-best-bets-six-plays-day-when-nobody-likes-anybody"
    },
    {
     "f": "World",
@@ -209,7 +300,7 @@
     "f": "Politics",
     "p": "2026-11-28T13:00:06+00:00",
     "s": null,
-    "t": "Mamdani eyes 2028 kingmaker role as expert warns socialist movement could gain power even in defeat",
+    "t": "Mamdani eyes 2028 kingmaker role; expert warns socialist movement could gain power even in defeat",
     "u": "https://www.foxnews.com/politics/mamdani-eyes-2028-kingmaker-role-expert-warns-socialist-movement-could-gain-power-even-defeat"
    },
    {
@@ -223,7 +314,7 @@
     "f": "U.S.",
     "p": "2026-11-28T12:00:54+00:00",
     "s": null,
-    "t": "Fugitive football coach fled into woods of small mountain town \u2013 year later, hunt for truth faces steep climb",
+    "t": "Fugitive football coach fled into woods of small mountain town; a year later, hunt for truth faces steep climb",
     "u": "https://www.foxnews.com/us/fugitive-football-coach-fled-woods-small-mountain-town-year-later-hunt-truth-faces-steep-climb"
    },
    {
@@ -244,7 +335,7 @@
     "f": "Tech",
     "p": "2026-11-28T11:58:32+00:00",
     "s": null,
-    "t": "Transportation secretary Sean Duffy flies $148K Jetson ONE at NASA",
+    "t": "Transportation secretary Sean Duffy flies $148K Jetson One at NASA",
     "u": "https://www.foxnews.com/tech/transportation-secretary-sean-duffy-flies-148k-jetson-one-nasa"
    },
    {
@@ -288,6 +379,20 @@
     "s": null,
     "t": "Why Mamdani\u2019s move to close infamous NYC jail could be 'massive hit' that reverberates for years: expert",
     "u": "https://www.foxnews.com/politics/why-mamdanis-move-close-infamous-nyc-jail-could-be-massive-hit-reverberates-years-expert"
+   },
+   {
+    "f": "Sports",
+    "p": "2026-11-28T04:19:20+00:00",
+    "s": null,
+    "t": "USWNT Clinches 2027 Women's World Cup Spot, Reaches CONCACAF W Semifinals",
+    "u": "https://www.foxnews.com/sports/sanchez-hat-trick-sends-uswnt-to-the-world-cup-with-80-qualifying-victory-over-el-salvador"
+   },
+   {
+    "f": "Sports",
+    "p": "2026-11-28T04:14:30+00:00",
+    "s": null,
+    "t": "Lionel Messi, Inter Miami Eliminated In First Round Of MLS Playoffs By Columbus Crew",
+    "u": "https://www.foxnews.com/sports/lionel-messi-inter-miami-eliminated-first-round-mls-playoffs-columbus-crew"
    },
    {
     "f": "U.S.",
@@ -337,6 +442,13 @@
     "s": null,
     "t": "Low levels of common vitamin could be stealing nearly 30 minutes of your sleep",
     "u": "https://www.foxnews.com/health/low-levels-common-vitamin-stealing-30-minutes-sleep"
+   },
+   {
+    "f": "Sports",
+    "p": "2026-11-27T22:55:25+00:00",
+    "s": null,
+    "t": "Ohio State-Michigan All-22 Roster: Top Buckeyes And Wolverines Since 2000",
+    "u": "https://www.foxnews.com/sports/ohio-state-michigan-all-22-roster"
    },
    {
     "f": "Media",
@@ -738,13 +850,6 @@
     "u": "https://www.foxnews.com/world/iran-accuses-zelenskyy-false-flag-kuwait-drone-strike-op-get-trumps-attention"
    },
    {
-    "f": "Politics",
-    "p": "2026-11-26T23:00:47+00:00",
-    "s": null,
-    "t": "Universities, schools nationwide use Thanksgiving as chance to promote 'Day of Mourning' and decolonization",
-    "u": "https://www.foxnews.com/politics/universities-schools-nationwide-use-thanksgiving-chance-promote-day-mourning-decolonization"
-   },
-   {
     "f": "Media",
     "p": "2026-11-26T22:34:56+00:00",
     "s": null,
@@ -771,13 +876,6 @@
     "s": null,
     "t": "UK shields fighter jets, contacts reservists in Cold War-scale push amid Russia threat",
     "u": "https://www.foxnews.com/world/uk-shields-fighter-jets-contacts-reservists-cold-war-scale-push-amid-russia-threat"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-11-26T20:58:30+00:00",
-    "s": null,
-    "t": "Trump takes on Somali welfare dependency in Thanksgiving message, lays out who should stay in US",
-    "u": "https://www.foxnews.com/politics/trump-takes-somali-welfare-dependency-thanksgiving-message-lays-who-should-stay-us"
    },
    {
     "f": "Entertainment",
@@ -813,13 +911,6 @@
     "s": null,
     "t": "Ukrainian intelligence says North Korea paused missile deliveries to Russia amid friction over South Korea",
     "u": "https://www.foxnews.com/world/ukrainian-intelligence-north-korea-paused-missile-deliveries-russia-friction-south-korea"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-11-26T19:00:55+00:00",
-    "s": null,
-    "t": "Politics, money and Thanksgiving dinner: Just two words can help avoid argument",
-    "u": "https://www.foxnews.com/politics/politics-money-thanksgiving-dinner-two-words-help-avoid-argument"
    },
    {
     "f": "World",
@@ -874,7 +965,7 @@
     "f": "Media",
     "p": "2026-11-26T17:00:18+00:00",
     "s": null,
-    "t": "Oscar voters' increasing global membership in conflict with its American founding, say some Hollywood insiders",
+    "t": "Oscar voters' increasing global membership in conflict with its American founding, some Hollywood insiders say",
     "u": "https://www.foxnews.com/media/oscar-voters-increasing-global-membership-conflict-its-american-founding-say-some-hollywood-insiders"
    },
    {
@@ -897,13 +988,6 @@
     "s": null,
     "t": "Bill Maher says both Trump and Obama have more common sense than critics on either side would admit",
     "u": "https://www.foxnews.com/media/bill-maher-says-both-trump-obama-have-far-more-common-sense-than-critics-either-side-would-admit"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-11-26T16:00:02+00:00",
-    "s": null,
-    "t": "2026's biggest political turkeys: Scandals, gaffes and other memorable unfortunate moments from this year",
-    "u": "https://www.foxnews.com/politics/2026-biggest-political-turkeys-scandals-gaffes-memorable-unfortunate-moments-year"
    },
    {
     "f": "World",
@@ -962,13 +1046,6 @@
     "u": "https://www.foxnews.com/tech/holiday-shopping-data-needs-cleanup-before-black-friday"
    },
    {
-    "f": "Politics",
-    "p": "2026-11-26T13:16:51+00:00",
-    "s": null,
-    "t": "Trump, NATO chief push Russia to avoid any actions that would 'expand the war' with Ukraine",
-    "u": "https://www.foxnews.com/politics/trump-nato-chief-push-russia-avoid-actions-expand-war-ukraine"
-   },
-   {
     "f": "Media",
     "p": "2026-11-26T13:16:33+00:00",
     "s": null,
@@ -976,32 +1053,11 @@
     "u": "https://www.foxnews.com/media/parents-potential-first-gen-z-saint-share-daughter-powerful-final-message-hope"
    },
    {
-    "f": "U.S.",
-    "p": "2026-11-26T12:00:48+00:00",
-    "s": null,
-    "t": "Secret Pentagon UFO hunt drew blueprints for hidden Nevada bunker to store \u2018exotic\u2019 materials",
-    "u": "https://www.foxnews.com/us/secret-pentagon-ufo-hunt-drew-blueprints-hidden-nevada-bunker-store-exotic-materials"
-   },
-   {
     "f": "Opinion",
     "p": "2026-11-26T11:50:38+00:00",
     "s": null,
     "t": "This Thanksgiving, ask yourself: What are you taking for granted?",
     "u": "https://www.foxnews.com/opinion/thanksgiving-ask-yourself-what-taking-granted"
-   },
-   {
-    "f": "U.S.",
-    "p": "2026-11-26T11:37:12+00:00",
-    "s": null,
-    "t": "CENTCOM's Thanksgiving message to troops 'is one of deep gratitude' for their 'exceptional work' protecting US",
-    "u": "https://www.foxnews.com/us/centcom-thanksgiving-message-troops-deep-gratitude-exceptional-work-protecting-us"
-   },
-   {
-    "f": "U.S.",
-    "p": "2026-11-26T11:00:41+00:00",
-    "s": null,
-    "t": "Holiday scammers hook older Americans first, then return later to drain their savings, expert warns",
-    "u": "https://www.foxnews.com/us/holiday-scammers-hook-older-americans-first-then-return-later-drain-savings-expert-warns"
    },
    {
     "f": "Media",
@@ -1130,13 +1186,6 @@
     "u": "https://www.foxnews.com/world/putins-war-death-toll-reportedly-tops-700000-russia-scrambles-recruits"
    },
    {
-    "f": "Media",
-    "p": "2026-11-25T19:00:56+00:00",
-    "s": null,
-    "t": "Vanity Fair piece on Taylor Swift that doesn't mention her by name draws criticism",
-    "u": "https://www.foxnews.com/media/vanity-fair-piece-taylor-swift-doesnt-mention-her-name-draws-criticism"
-   },
-   {
     "f": "Entertainment",
     "p": "2026-11-25T19:00:30+00:00",
     "s": null,
@@ -1156,20 +1205,6 @@
     "s": null,
     "t": "Can hackers still read Gmail after a password change?",
     "u": "https://www.foxnews.com/tech/can-hackers-still-read-gmail-after-password-change"
-   },
-   {
-    "f": "Media",
-    "p": "2026-11-25T17:48:19+00:00",
-    "s": null,
-    "t": "Far-left podcaster's 'bottom feeder' remark about Melania Trump draws conservative rebuke",
-    "u": "https://www.foxnews.com/media/far-left-podcaster-bottom-feeder-remark-melania-trump-draws-conservative-rebuke"
-   },
-   {
-    "f": "Entertainment",
-    "p": "2026-11-25T17:14:47+00:00",
-    "s": null,
-    "t": "Christina Ricci admits Cher is 'still mad at me' decades after one mistake ended 'Mermaids' bond",
-    "u": "https://www.foxnews.com/entertainment/christina-ricci-admits-cher-still-mad-me-decades-after-one-mistake-ended-mermaids-bond"
    },
    {
     "f": "Tech",
@@ -1200,20 +1235,6 @@
     "u": "https://www.foxnews.com/sports/mason-rudolph-stats-history-steelers-bench-aaron-rodgers"
    },
    {
-    "f": "Media",
-    "p": "2026-11-25T16:00:50+00:00",
-    "s": null,
-    "t": "Longtime UC Berkeley law professor leaves for Texas, says it prioritized DEI over 'academic excellence'",
-    "u": "https://www.foxnews.com/media/longtime-uc-berkeley-law-professor-flees-texas-blasts-school-putting-dei-over-academic-excellence"
-   },
-   {
-    "f": "Entertainment",
-    "p": "2026-11-25T16:00:26+00:00",
-    "s": null,
-    "t": "\u2018Friday Night Lights,\u2019 \u2018Mosquito Bowl\u2019 author says America has lost the Greatest Generation's sense of duty",
-    "u": "https://www.foxnews.com/entertainment/friday-night-lights-mosquito-bowl-author-says-america-has-lost-greatest-generations-sense-duty"
-   },
-   {
     "f": "World",
     "p": "2026-11-25T14:50:17+00:00",
     "s": null,
@@ -1235,25 +1256,11 @@
     "u": "https://www.foxnews.com/opinion/americas-farmers-deserve-thanks-gifts-give-us-each-day"
    },
    {
-    "f": "Entertainment",
-    "p": "2026-11-25T13:41:06+00:00",
-    "s": null,
-    "t": "British police name suspects charged in break-in at Prince William and Princess Kate's home",
-    "u": "https://www.foxnews.com/entertainment/british-police-name-suspects-charged-break-in-prince-william-princess-kate-home"
-   },
-   {
     "f": "Travel",
     "p": "2026-11-25T13:03:32+00:00",
     "s": null,
     "t": "Inside American Airlines plan to keep Thanksgiving travelers moving",
     "u": "https://www.foxnews.com/travel/american-airlines-thanksgiving-travel-plan-philadelphia"
-   },
-   {
-    "f": "Entertainment",
-    "p": "2026-11-25T13:00:52+00:00",
-    "s": null,
-    "t": "\u2018The Vow\u2019 star Jace Cates recommits to saving himself for marriage despite \u2018sex-positive culture\u2019",
-    "u": "https://www.foxnews.com/entertainment/the-vow-star-jace-cates-recommits-saving-himself-marriage-despite-sex-positive-culture"
    },
    {
     "f": "World",
@@ -1345,13 +1352,6 @@
     "s": null,
     "t": "Vatican releases Pope Francis' private diary detailing spiritual crisis, encounters with the devil",
     "u": "https://www.foxnews.com/world/vatican-releases-pope-francis-private-diary-detailing-spiritual-crisis-encounters-devil"
-   },
-   {
-    "f": "Entertainment",
-    "p": "2026-11-24T23:06:05+00:00",
-    "s": null,
-    "t": "Thomas Markle, estranged father of Meghan Markle, indicted on child pornography charges",
-    "u": "https://www.foxnews.com/entertainment/thomas-markle-estranged-father-meghan-markle-indicted-child-pornography-charges"
    },
    {
     "f": "Travel",
@@ -1781,13 +1781,6 @@
     "u": "https://www.foxnews.com/sports/nc-state-wolfpack-oregon-ducks-katie-fiso-maine"
    },
    {
-    "f": "Sports",
-    "p": "2026-11-20T16:16:45+00:00",
-    "s": null,
-    "t": "Jets Coach Aaron Glenn Gives Geno Smith Injury Update For Chargers Clash",
-    "u": "https://www.foxnews.com/sports/geno-smith-injury-update-aaron-glenn-presser-jets-chargers"
-   },
-   {
     "f": "Tech",
     "p": "2026-11-20T16:05:07+00:00",
     "s": null,
@@ -1851,25 +1844,11 @@
     "u": "https://www.foxnews.com/tech/data-broker-opt-out-steps-retirees-need-before-holidays"
    },
    {
-    "f": "Sports",
-    "p": "2026-11-19T16:54:12+00:00",
-    "s": null,
-    "t": "College Basketball Catchup: Top-25 Upsets, A Triple-Double, Notre Dame's Star",
-    "u": "https://www.foxnews.com/sports/arizona-wildcats-houston-cougars-notre-dame-hannah-hidalgo"
-   },
-   {
     "f": "Tech",
     "p": "2026-11-19T15:32:30+00:00",
     "s": null,
     "t": "Apple Photos AI watermark can tag your real pictures",
     "u": "https://www.foxnews.com/tech/apple-photos-ai-watermark-tag-real-pictures"
-   },
-   {
-    "f": "Sports",
-    "p": "2026-11-19T15:08:51+00:00",
-    "s": null,
-    "t": "Browns QB Deshaun Watson Expresses Interest In Signing New Deal",
-    "u": "https://www.foxnews.com/sports/deshaun-watson-contract-stats-browns-quarterbacks-schedule"
    },
    {
     "f": "Health",
@@ -1879,25 +1858,11 @@
     "u": "https://www.foxnews.com/health/grand-theft-auto-vi-mania-serious-health-risks-doctors-warn"
    },
    {
-    "f": "Sports",
-    "p": "2026-11-19T02:11:36+00:00",
-    "s": null,
-    "t": "Tom Brady's NFL Power Rankings: The GOAT Thinks It's Obvious Who Best QB Is Right Now",
-    "u": "https://www.foxnews.com/sports/tom-bradys-nfl-power-rankings-bears-49ers-bills-chiefs-bengals"
-   },
-   {
     "f": "Health",
     "p": "2026-11-18T22:33:23+00:00",
     "s": null,
     "t": "Flu activity rises across US as 6 states reach high levels, CDC data shows",
     "u": "https://www.foxnews.com/health/flu-activity-rises-across-us-6-states-reach-high-levels-cdc-data-shows"
-   },
-   {
-    "f": "Health",
-    "p": "2026-11-18T21:20:55+00:00",
-    "s": null,
-    "t": "Alzheimer\u2019s blood marker could predict cognitive decline risks, Mayo Clinic says",
-    "u": "https://www.foxnews.com/health/alzheimers-blood-marker-predict-cognitive-decline-risks-mayo-clinic"
    },
    {
     "f": "Tech",
@@ -2038,13 +2003,6 @@
     "s": null,
     "t": "Vanessa Trump 'finally cancer-free,' she says after health battle in emotional video with daughter Kai",
     "u": "https://www.foxnews.com/lifestyle/vanessa-trump-finally-cancer-free-after-health-battle-emotional-video-daughter-kai"
-   },
-   {
-    "f": "Lifestyle",
-    "p": "2026-10-23T10:00:55+00:00",
-    "s": null,
-    "t": "Fox News Digital's News Quiz: October 23, 2026",
-    "u": "https://www.foxnews.com/lifestyle/fox-news-digital-news-quiz-october-23-2026"
    },
    {
     "f": "Science",
@@ -2223,5 +2181,5 @@
    }
   ]
  },
- "fetched_at": "2026-11-28T17:59:08+00:00"
+ "fetched_at": "2026-11-28T23:36:11+00:00"
 }
