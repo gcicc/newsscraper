@@ -4,17 +4,52 @@
   "items": [
    {
     "f": "Top News",
+    "p": "2026-11-29T22:26:45+00:00",
+    "s": null,
+    "t": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump\u2019s Washington",
+    "u": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-11-29T21:37:56+00:00",
+    "s": null,
+    "t": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
+    "u": "https://www.cnbc.com/investingclub/2026/11/29/jim-cramer-why-fridays-market-rally-which-even-lifted-nvidia-looks-like-a-turning-point.html"
+   },
+   {
+    "f": "Energy",
+    "p": "2026-11-29T20:41:20+00:00",
+    "s": null,
+    "t": "Iran war could shatter rising expectations of surplus oil supply in coming months",
+    "u": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-11-29T20:10:34+00:00",
+    "s": null,
+    "t": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+    "u": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-11-29T19:55:37+00:00",
+    "s": null,
+    "t": "'Hunger Games' feasts at lackluster Thanksgiving box office",
+    "u": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-11-29T17:54:57+00:00",
+    "s": null,
+    "t": "I\u2019m a psychologist who studies couples: Stop saying \u2018I\u2019m sorry if that upset you\u2019\u2014how to apologize to your partner",
+    "u": "https://www.cnbc.com/make-it/2026/11/29/relationship-apology-mistakes.html"
+   },
+   {
+    "f": "Politics",
     "p": "2026-11-29T14:28:45+00:00",
     "s": null,
     "t": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
     "u": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-11-29T13:48:01+00:00",
-    "s": null,
-    "t": "I\u2019m a psychologist who studies couples: People in the happiest relationships avoid 4 types of apologies that make things worse\u2014and do this instead",
-    "u": "https://www.cnbc.com/make-it/2026/11/29/relationship-apology-mistakes.html"
    },
    {
     "f": "Top News",
@@ -29,13 +64,6 @@
     "s": null,
     "t": "How to limit kids\u2019 smartphone use at home\u2014and raise happier, more successful children, from a psychiatrist",
     "u": "https://www.cnbc.com/make-it/2026/11/29/limit-kids-smartphone-use-home.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-11-29T09:49:53+00:00",
-    "s": null,
-    "t": "Voting underway in Spain\u2019s election that could pull Madrid closer to Trump\u2019s Washington",
-    "u": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
    },
    {
     "f": "Top News",
@@ -64,13 +92,6 @@
     "s": null,
     "t": "He fought the Education Department \u2014 and won back his student loan forgiveness credit. What other borrowers can learn",
     "u": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html"
-   },
-   {
-    "f": "Energy",
-    "p": "2026-11-28T14:34:51+00:00",
-    "s": null,
-    "t": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-    "u": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html"
    },
    {
     "f": "Politics",
@@ -129,7 +150,7 @@
     "u": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-11-27T18:46:20+00:00",
     "s": null,
     "t": "Jensen Huang's return did little to ease AI jitters. We used the weakness to buy",
@@ -344,13 +365,6 @@
     "s": null,
     "t": "What is \u2018texture-maxxing\u2019? The food trend putting crunch on the menu",
     "u": "https://www.cnbc.com/2026/11/26/texture-maxxing-food-trends-gen-z.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-11-26T13:00:01+00:00",
-    "s": null,
-    "t": "Planes, trains and automobiles: The best ways to beat travel fatigue\u2014so you can come home feeling rested and fulfilled",
-    "u": "https://www.cnbc.com/make-it/2026/11/26/travel-fatigue-holiday-tips.html"
    },
    {
     "f": "Economy",
@@ -801,13 +815,6 @@
     "u": "https://www.cnbc.com/2026/11/24/us-china-thwarting-india-growth.html"
    },
    {
-    "f": "U.S.",
-    "p": "2026-11-24T00:56:10+00:00",
-    "s": null,
-    "t": "Amazon faces FAA probe after delivery drone strikes Michigan fiber cable, garage",
-    "u": "https://www.cnbc.com/2026/11/23/amazon-drone-crash-michigan-faa-investigation.html"
-   },
-   {
     "f": "Politics",
     "p": "2026-11-23T23:42:17+00:00",
     "s": null,
@@ -960,13 +967,6 @@
     "s": null,
     "t": "The Nasdaq is in freefall. Here's one stock to look at",
     "u": "https://www.cnbc.com/2026/11/22/the-nasdaq-is-in-freefall-heres-one-stock-to-look-at.html"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-11-21T16:57:34+00:00",
-    "s": null,
-    "t": "Trump says there could be a 'positive spin' from the latest FBI database hack",
-    "u": "https://www.cnbc.com/2026/11/21/trump-fbi-database-hack.html"
    },
    {
     "f": "Economy",
@@ -2657,5 +2657,5 @@
    }
   ]
  },
- "fetched_at": "2026-11-29T15:26:36+00:00"
+ "fetched_at": "2026-11-29T22:31:28+00:00"
 }
