@@ -7,21 +7,35 @@
     "p": null,
     "s": "nbclosangeles.com",
     "t": "5.0 MAG QUAKE SHAKES LOS ANGELES...",
-    "u": "https://www.nbclosangeles.com/news/local/preliminary-5-2-earthquake-rattles-manhattan-beach/3975678/"
+    "u": "https://www.nbclosangeles.com/news/3975678"
    },
    {
     "f": "Top left",
     "p": null,
     "s": "apnews.com",
     "t": "MANHATTAN BEACH EPICENTER...",
-    "u": "https://apnews.com/article/earthquake-california-manhattan-beach-460c69c2bd9ad3c3dc5a6de449a80d25"
+    "u": "https://apnews.com/460c69c2bd9ad3c3dc5a6de449a80d25"
+   },
+   {
+    "f": "Top left",
+    "p": null,
+    "s": "ktla.com",
+    "t": "80 AFTERSHOCKS...",
+    "u": "https://ktla.com/news/earthquakes/more-than-80-aftershocks-recorded-off-the-coast-of-los-angeles-following-5-0-earthquake/"
    },
    {
     "f": "Top left",
     "p": null,
     "s": "the-sun.com",
     "t": "PILOT ABORTS LANDING AT LAX...",
-    "u": "https://www.the-sun.com/news/17370745/earthquake-california-lax-airport-plane-abort-landing/"
+    "u": "https://www.the-sun.com/news/17370745"
+   },
+   {
+    "f": "Top left",
+    "p": null,
+    "s": "nypost.com",
+    "t": "Shaken families reveal terror in epicenter...",
+    "u": "https://nypost.com/2026/11/28/us-news/manhattan-beach-residents-survey-shattered-homes-after-powerful-california-earthquake/"
    },
    {
     "f": "Top left",
@@ -33,37 +47,30 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "nytimes.com",
-    "t": "UKRAINE WAR WIDENS NOW SPANS FIVE SEAS",
-    "u": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html?unlocked_article_code=1.T1E.2xgU.h0Aeb8S5Ziv5&smid=url-share"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
     "s": "telegraph.co.uk",
-    "t": "KYIV PLOTS NEW ASSAULT",
-    "u": "https://www.telegraph.co.uk/world-news/2026/11/28/ukraine-planning-to-destroy-putins-prized-crimean-bridge-en/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "nypost.com",
-    "t": "MELONI WARNS ZELENSKY",
-    "u": "https://nypost.com/2026/11/28/world-news/giorgia-meloni-warns-ukrainian-president-volodymyr-zelensky-to-stay-out-of-the-med/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "dailystar.co.uk",
-    "t": "NUKE CONFLICT 'INCHING CLOSER'",
-    "u": "https://www.dailystar.co.uk/news/latest-news/ww3-fears-rise-russia-warn-37925183"
+    "t": "UK BASE TARGETED BY DRONE SWARM USA DEFENDED IRAN ATTACK",
+    "u": "https://www.telegraph.co.uk/world-news/2026/11/28/us-defends-raf-base-against-drone-attack/"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "msn.com",
     "t": "Iran used Musk's STARLINK to help wage attacks against USA...",
-    "u": "https://www.msn.com/en-us/money/general/iran-used-elon-musk-s-starlink-to-help-wage-attacks-against-us/ar-AA2irir2"
+    "u": "https://www.msn.com/en-us/money/general/ar-AA2irir2"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "Pakistan Sends Troops to Saudi for Defense Amid War With Houthis...",
+    "u": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html?unlocked_article_code=1.UFE.4BYY.KM_xI1-lzKIa&smid=url-share"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "dailymail.com",
+    "t": "Charles Kushner breaks with president, VP over Europe... Ambassador reveals vile abuse hurled at grandson in Paris...",
+    "u": "https://www.dailymail.com/news/article-16322473"
    },
    {
     "f": "Main splash",
@@ -75,9 +82,16 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "washingtonpost.com",
+    "t": "Trump-backed crypto plunges 50% overnight...",
+    "u": "https://www.washingtonpost.com/business/2026/11/28/trump-backed-crypto-token-plunges-by-more-than-50-percent-overnight/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "dailymail.com",
-    "t": "Trump's NVIDIA trades laid bare... Sold days after spy warning?",
-    "u": "https://www.dailymail.com/news/article-16327459/trump-nvidia-trades-marco-rubio-jensen-huang.htm"
+    "t": "NVIDIA trades laid bare... Sold days after spy warning?",
+    "u": "https://www.dailymail.com/news/article-16327459"
    },
    {
     "f": "Main splash",
@@ -89,6 +103,20 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "cbsnews.com",
+    "t": "Afghan women in USA fear returning to Taliban rule...",
+    "u": "https://www.cbsnews.com/news/afghan-women-us-deportation-threat-taliban/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "futurism.com",
+    "t": "ICE Spiking Use of FLOCK Cams to Apprehend Immigrants...",
+    "u": "https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "washingtonpost.com",
     "t": "Mexico City seethes over repeated viral episodes of 'gringo racism'...",
     "u": "https://www.washingtonpost.com/world/2026/11/28/mexico-city-seethes-over-repeated-viral-episodes-gringo-racism/"
@@ -96,16 +124,37 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "wsj.com",
-    "t": "Handgun on His Hip, Colombia's New President Turns Drug War Into Theater...",
-    "u": "https://www.wsj.com/world/americas/colombia-president-espriella-military-drug-traffickers-17a62644"
+    "s": "yahoo.com",
+    "t": "Student-led protest against government turns violent in Albania...",
+    "u": "https://www.yahoo.com/news/articles/student-led-protest-albania-turns-131347379.html"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "yahoo.com",
-    "t": "Student-led protest against government turns violent in Albania...",
-    "u": "https://www.yahoo.com/news/articles/student-led-protest-albania-turns-131347379.html"
+    "s": "theatlantic.com",
+    "t": "Why College Towns Are Booming...",
+    "u": "https://www.theatlantic.com/ideas/2026/11/housing-yimby-college-towns/689596/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "msn.com",
+    "t": "Federal regulators shut $6B ndiana lender in biggest bank failure in years...",
+    "u": "https://www.msn.com/en-us/money/other/ar-AA2iofr4"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "msn.com",
+    "t": "China downturn turning into America's problem...",
+    "u": "https://www.msn.com/en-us/money/economy/ar-AA2isMpd"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "msn.com",
+    "t": "Beijing building power 10x faster...",
+    "u": "https://www.msn.com/en-us/money/economy/ar-AA2iqD9K"
    },
    {
     "f": "Column 1",
@@ -117,6 +166,55 @@
    {
     "f": "Column 1",
     "p": null,
+    "s": "nytimes.com",
+    "t": "UKRAINE WAR WIDENS... NOW SPANS FIVE SEAS...",
+    "u": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html?unlocked_article_code=1.T1E.2xgU.h0Aeb8S5Ziv5&smid=url-share"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "united24media.com",
+    "t": "Poland Ready to Deploy Troops Against Russia in Baltics...",
+    "u": "https://united24media.com/world/poland-ready-to-deploy-troops-against-russia-in-the-baltics-without-waiting-for-natos-article-5-24809"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "telegraph.co.uk",
+    "t": "KYIV PLOTS NEW ASSAULT...",
+    "u": "https://www.telegraph.co.uk/world-news/2026/11/28/ukraine-planning-to-destroy-putins-prized-crimean-bridge-en/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nypost.com",
+    "t": "MELONI WARNS ZELENSKY...",
+    "u": "https://nypost.com/2026/11/28/world-news/giorgia-meloni-warns-ukrainian-president-volodymyr-zelensky-to-stay-out-of-the-med/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "New Restrictions on War Coverage Stir Press Freedom Concerns...",
+    "u": "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html?unlocked_article_code=1.UFE.5XGb.gvumn11fyMHA&smid=url-share"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "dailystar.co.uk",
+    "t": "NUKE CONFLICT 'INCHING CLOSER'...",
+    "u": "https://www.dailystar.co.uk/news/latest-news/ww3-fears-rise-russia-warn-37925183"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "thebulwark.com",
+    "t": "Inside Story of How Abdul El-Sayed Pulled It Off...",
+    "u": "https://www.thebulwark.com/p/inside-story-the-making-of-a-brash-divisive-groundbreaking-senator-el-sayed-mcmorrow-stevens-michigan-2026"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
     "s": "telegraph.co.uk",
     "t": "The Trump whisperer?",
     "u": "https://www.telegraph.co.uk/us/politics/2026/11/28/abdul-el-sayed-the-unlikely-trump-whisperer/"
@@ -124,23 +222,30 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "wsj.com",
-    "t": "Americans Unloading Old Clothes and Shoes to Pay for Holidays...",
-    "u": "https://www.wsj.com/business/retail/the-americans-who-are-unloading-old-clothes-and-shoes-to-pay-for-the-holidays-c10640f6"
+    "s": "cnn.com",
+    "t": "JD Vance faces uncomfortable new reality...",
+    "u": "https://www.cnn.com/2026/11/28/politics/trump-maga-movement-successor-republicans"
    },
    {
     "f": "Column 1",
     "p": null,
     "s": "nytimes.com",
-    "t": "Millions of Children Losing Food Stamps...",
-    "u": "https://www.nytimes.com/2026/11/28/us/politics/millions-of-children-are-losing-food-stamps.html?unlocked_article_code=1.T1E.mqOB.yZKx63d5a8Pr&smid=url-share"
+    "t": "Republicans Face 'Civil War' Over MAGA Future After Midterm Wipeout...",
+    "u": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html?unlocked_article_code=1.UFE.rshW.5vEJRNdFM1AC&smid=url-share"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "wsj.com",
-    "t": "Low Base Price, Pricey Add-Ons: Testing the SLATE EV...",
-    "u": "https://www.wsj.com/lifestyle/cars/slate-truck-ev-dan-neil-review-00c5339a"
+    "s": "theguardian.com",
+    "t": "Top figures lead new rightwing group seeking recruits for fight...",
+    "u": "https://www.theguardian.com/us-news/2026/nov/29/american-ascent-maga-heritage-foundation"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "npr.org",
+    "t": "New wave of Dem attorneys general may reshape justice system...",
+    "u": "https://www.npr.org/g-s1-155837"
    },
    {
     "f": "Column 1",
@@ -152,16 +257,16 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "apnews.com",
-    "t": "While Rodgers defends self by texting Al Michaels, STEELERS press on without him...",
-    "u": "https://apnews.com/article/steelers-aaron-rodgers-teammates-al-michaels-0589ebf5c4e09139ced60d3857383db5"
+    "s": "espn.com",
+    "t": "Aaron Rodgers has no suitors... More details of QB's messy split with STEELERS...",
+    "u": "https://www.espn.com/nfl/story/_/id/50624736"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "wsj.com",
-    "t": "Family Feud as Big as Texas Hangs Over Houston's NFL Team...",
-    "u": "https://www.wsj.com/sports/football/houston-texans-mcnair-family-feud-6ac45e98"
+    "s": "espn.com",
+    "t": "NFL to review catch rules again after recent controversial calls...",
+    "u": "https://www.espn.com/nfl/story/_/id/50631132"
    },
    {
     "f": "Column 1",
@@ -180,44 +285,30 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "Armed man patrolling next to school tests Montana's gun tolerance...",
-    "u": "https://www.washingtonpost.com/nation/2026/11/28/armed-man-patrolling-next-elementary-school-tests-montanas-gun-tolerance/"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "theguardian.com",
-    "t": "Can AI crack encryption?",
-    "u": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "telegraph.co.uk",
-    "t": "Francoists pitch to end Spain's era of Left-wing rule... Developing...",
-    "u": "https://www.telegraph.co.uk/world-news/2026/11/28/francoists-pitch-to-end-spains-era-of-left-wing-rule/"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "Sanchez on brink...",
-    "u": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html?unlocked_article_code=1.T1E.0kGg.4qSVrArlAccY&smid=url-share"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "Far-Right Vigilantes Inflame France Unrest...",
-    "u": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html?unlocked_article_code=1.T1E.5la-.kstcjkTnko4C&smid=url-share"
+    "s": "dailymail.com",
+    "t": "Outrage as name of airport honoring iconic actor John Wayne set to be changed... 'Controversial' legacy...",
+    "u": "https://www.dailymail.com/news/article-16330265/"
    },
    {
     "f": "Column 2",
     "p": null,
     "s": "wsj.com",
-    "t": "Marx Ideas Making Comeback in Europe?",
-    "u": "https://www.wsj.com/world/europe/why-karl-marxs-ideas-are-making-a-comeback-in-europe-79c4330b"
+    "t": "BEACH BOYS Frontman Mike Love, Voice of California Cool, Dead at 85...",
+    "u": "https://www.wsj.com/arts-culture/music/beach-boys-frontman-mike-love-the-voice-of-california-cool-dies-at-85-13e5d0e9"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "msn.com",
+    "t": "How N Korea built world's best army of hackers...",
+    "u": "https://www.msn.com/en-us/news/other/ar-AA2is6QA"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "telegraph.co.uk",
+    "t": "Mexico braces for cartel chaos after fall of its most fearsome drug lord...",
+    "u": "https://www.telegraph.co.uk/us/news/2026/11/29/mexico-braces-for-cartel-chaos-fall-drug-lord/"
    },
    {
     "f": "Column 2",
@@ -231,7 +322,21 @@
     "p": null,
     "s": "the-sun.com",
     "t": "Vows to make city more sexy...",
-    "u": "https://www.the-sun.com/news/17369930/italy-porn-star-mayor-rome/"
+    "u": "https://www.the-sun.com/news/17369930"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "wsj.com",
+    "t": "Long-Term-Care Insurance Promised Peace of Mind. Became a Nightmare...",
+    "u": "https://www.wsj.com/personal-finance/long-term-care-insurance-is-it-worth-it-d1e9f610"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "archive.is",
+    "t": "How army of rolling robots acts as Santa's little helpers in LA...",
+    "u": "https://archive.is/CRNKu"
    },
    {
     "f": "Column 2",
@@ -250,11 +355,18 @@
    {
     "f": "Column 2",
     "p": null,
+    "s": "msn.com",
+    "t": "Uptick in upchuck: Worst food trend is people puking at fine-dining restaurants...",
+    "u": "https://www.msn.com/en-us/food-and-drink/recipes/ar-AA2ipZTa"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
     "s": "dailymail.com",
     "t": "Scientists detect dozens of mysterious signals in search of aliens...",
-    "u": "https://www.dailymail.com/sciencetech/article-16318031/scientists-detect-radio-signals-seti-california.html"
+    "u": "https://www.dailymail.com/sciencetech/article-16318031"
    }
   ]
  },
- "fetched_at": "2026-11-29T05:59:59+00:00"
+ "fetched_at": "2026-11-29T15:26:32+00:00"
 }

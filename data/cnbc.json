@@ -4,6 +4,55 @@
   "items": [
    {
     "f": "Top News",
+    "p": "2026-11-29T14:28:45+00:00",
+    "s": null,
+    "t": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
+    "u": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-11-29T13:48:01+00:00",
+    "s": null,
+    "t": "I\u2019m a psychologist who studies couples: People in the happiest relationships avoid 4 types of apologies that make things worse\u2014and do this instead",
+    "u": "https://www.cnbc.com/make-it/2026/11/29/relationship-apology-mistakes.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-11-29T13:00:01+00:00",
+    "s": null,
+    "t": "Netflix's gaming strategy is maturing. Will it pay off?",
+    "u": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-11-29T13:00:01+00:00",
+    "s": null,
+    "t": "How to limit kids\u2019 smartphone use at home\u2014and raise happier, more successful children, from a psychiatrist",
+    "u": "https://www.cnbc.com/make-it/2026/11/29/limit-kids-smartphone-use-home.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-11-29T09:49:53+00:00",
+    "s": null,
+    "t": "Voting underway in Spain\u2019s election that could pull Madrid closer to Trump\u2019s Washington",
+    "u": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-11-29T06:00:02+00:00",
+    "s": null,
+    "t": "K-beauty\u2019s global boom draws investors \u2014 but can the growth last?",
+    "u": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-11-29T06:00:02+00:00",
+    "s": null,
+    "t": "AI is tackling one of healthcare\u2019s least glamorous problems: The staff rota",
+    "u": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html"
+   },
+   {
+    "f": "Top News",
     "p": "2026-11-28T21:25:53+00:00",
     "s": null,
     "t": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
@@ -17,14 +66,14 @@
     "u": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html"
    },
    {
-    "f": "Top News",
+    "f": "Energy",
     "p": "2026-11-28T14:34:51+00:00",
     "s": null,
     "t": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
     "u": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html"
    },
    {
-    "f": "Top News",
+    "f": "Politics",
     "p": "2026-11-28T14:06:43+00:00",
     "s": null,
     "t": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
@@ -101,7 +150,7 @@
     "u": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-11-27T16:43:14+00:00",
     "s": null,
     "t": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
@@ -129,7 +178,7 @@
     "u": "https://www.cnbc.com/make-it/2026/11/27/the-traitors-ends-with-246300-prize-heres-how-much-goes-to-taxes.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-11-27T14:52:40+00:00",
     "s": null,
     "t": "German software firm SAP is reportedly cutting at least 10,000 jobs in AI push",
@@ -171,18 +220,11 @@
     "u": "https://www.cnbc.com/2026/11/27/new-car-buying-deals-buying-tips.html"
    },
    {
-    "f": "Top News",
+    "f": "International",
     "p": "2026-11-27T13:08:07+00:00",
     "s": null,
     "t": "Rheinmetall reins in growth ambitions as Europe's rearmament boom hits hurdles",
     "u": "https://www.cnbc.com/2026/11/27/rheinmetall-stock-cmd-guidance-sales.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-11-27T13:00:42+00:00",
-    "s": null,
-    "t": "Spain\u2019s election could pull Madrid closer to Trump\u2019s Washington",
-    "u": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
    },
    {
     "f": "Top News",
@@ -213,7 +255,7 @@
     "u": "https://www.cnbc.com/2026/11/25/uae-iran-war-economy-oil.html"
    },
    {
-    "f": "Top News",
+    "f": "International",
     "p": "2026-11-27T08:05:09+00:00",
     "s": null,
     "t": "Private markets are more accessible than ever for investors. Getting out is another matter",
@@ -605,13 +647,6 @@
     "u": "https://www.cnbc.com/2026/11/24/jim-cramer-retail-stocks-earnings.html"
    },
    {
-    "f": "Tech",
-    "p": "2026-11-24T23:23:34+00:00",
-    "s": null,
-    "t": "Jim Cramer says Tuesday's market pullback is an encouraging sign. Here's why",
-    "u": "https://www.cnbc.com/2026/11/24/jim-cramer-market-pullback.html"
-   },
-   {
     "f": "Investing",
     "p": "2026-11-24T23:03:24+00:00",
     "s": null,
@@ -988,13 +1023,6 @@
     "s": null,
     "t": "Prediction markets outlook for stocks in 2026 dims amid AI sell-off",
     "u": "https://www.cnbc.com/2026/11/20/sp-500-8000-kalshi-odds-ai-selloff.html"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-11-20T19:42:53+00:00",
-    "s": null,
-    "t": "Jensen Huang to testify publicly before Senate banking panel, Chairman Scott says",
-    "u": "https://www.cnbc.com/2026/11/20/jensen-huang-nvidia-senate-testimony.html"
    },
    {
     "f": "Retail",
@@ -1501,7 +1529,7 @@
     "u": "https://www.cnbc.com/2026/11/16/berkshire-hathaway-raised-its-stake-in-delta-air-in-the-third-quarter.html"
    },
    {
-    "f": "Business",
+    "f": "Finance",
     "p": "2026-11-16T22:14:47+00:00",
     "s": null,
     "t": "JPMorgan Chase says temporary software bug is affecting consumer banking",
@@ -1725,13 +1753,6 @@
     "u": "https://www.cnbc.com/2026/11/11/coreweave-crwv-outlook-earnings-ai.html"
    },
    {
-    "f": "Retail",
-    "p": "2026-11-11T20:59:32+00:00",
-    "s": null,
-    "t": "Costco is giving shareholders a big, early holiday gift. How to make sure you get it",
-    "u": "https://www.cnbc.com/investingclub/2026/11/11/costco-is-giving-shareholders-a-big-early-holiday-gift-how-to-make-sure-you-get-it.html"
-   },
-   {
     "f": "Energy",
     "p": "2026-11-11T16:59:18+00:00",
     "s": null,
@@ -1807,13 +1828,6 @@
     "s": null,
     "t": "Homeowners tap equity as HELOC balances post biggest jump since 2005: New York Fed report",
     "u": "https://www.cnbc.com/2026/11/10/heloc-balances-new-york-fed.html"
-   },
-   {
-    "f": "Energy",
-    "p": "2026-11-10T20:27:02+00:00",
-    "s": null,
-    "t": "Brent crude briefly dips below $90 for first time since August on Iran hopes",
-    "u": "https://www.cnbc.com/2026/11/10/oil-prices-trump-iran.html"
    },
    {
     "f": "Wealth",
@@ -2558,13 +2572,6 @@
     "u": "https://www.cnbc.com/2026/08/27/family-offices-making-bullish-bet-on-stocks-according-to-cnbc-tracker.html"
    },
    {
-    "f": "Media",
-    "p": "2026-08-26T14:31:47+00:00",
-    "s": null,
-    "t": "Lost in limbo: Where the Paramount merger delay leaves WBD, and what may come next",
-    "u": "https://www.cnbc.com/2026/08/26/paramount-merger-delay-wbd-limbo.html"
-   },
-   {
     "f": "Wealth",
     "p": "2026-08-25T11:30:01+00:00",
     "s": null,
@@ -2650,5 +2657,5 @@
    }
   ]
  },
- "fetched_at": "2026-11-29T06:00:03+00:00"
+ "fetched_at": "2026-11-29T15:26:36+00:00"
 }
