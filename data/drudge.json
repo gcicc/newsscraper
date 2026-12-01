@@ -5,9 +5,9 @@
    {
     "f": "Top left",
     "p": null,
-    "s": "nytimes.com",
-    "t": "CALIFORNIA DREAMIN': CONSERVATIVES REGRET TEXAS MOVE...",
-    "u": "https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html?unlocked_article_code=1.UVE.lLhg.X2uvWXe7OhPt&smid=url-share"
+    "s": "dailymail.com",
+    "t": "Fort Hood shooter's firing squad execution halted...",
+    "u": "https://www.dailymail.com/news/article-16332857"
    },
    {
     "f": "Main splash",
@@ -47,9 +47,9 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "semafor.com",
-    "t": "NVIDIA mulls board shakeup...",
-    "u": "https://www.semafor.com/article/11/30/2026/nvidia-mulls-board-changes-to-strengthen-governance"
+    "s": "mediaite.com",
+    "t": "4 Lawmakers to Question Huang Instead of the Full House Intel Committee...",
+    "u": "https://www.mediaite.com/media/news/new-four-lawmakers-will-question-jensen-huang-instead-of-the-full-house-intelligence-committee/"
    },
    {
     "f": "Main splash",
@@ -61,16 +61,16 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "Huang in Hot Seat...",
-    "u": "https://www.washingtonpost.com/politics/2026/11/29/jensen-huang-has-hired-many-lobbyists-help-prep-congressional-testimony/"
+    "s": "semafor.com",
+    "t": "NVIDIA mulls board shakeup...",
+    "u": "https://www.semafor.com/article/11/30/2026/nvidia-mulls-board-changes-to-strengthen-governance"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "msn.com",
-    "t": "Iran used Musk STARLINK to wage attacks against USA, military bases...",
-    "u": "https://www.msn.com/en-us/money/general/ar-AA2irir2"
+    "s": "washingtonpost.com",
+    "t": "Iran calls seized STARLINK gear 'lawful spoils' of war...",
+    "u": "https://www.washingtonpost.com/world/2026/11/30/iran-calls-seized-starlink-gear-lawful-spoils-war/"
    },
    {
     "f": "Main splash",
@@ -143,11 +143,32 @@
     "u": "https://www.ynetnews.com/jewish-world/article/skfdgfoj7x"
    },
    {
+    "f": "Main splash",
+    "p": null,
+    "s": "telegraph.co.uk",
+    "t": "Italy fines NETFLIX for belittling Michelangelo statue's penis...",
+    "u": "https://www.telegraph.co.uk/world-news/2026/11/30/italy-fines-netflix-size-michelangelo-statue-penis/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "CALIFORNIA DREAMIN': CONSERVATIVES REGRET TEXAS MOVE...",
+    "u": "https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html?unlocked_article_code=1.UVE.lLhg.X2uvWXe7OhPt&smid=url-share"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nbclosangeles.com",
+    "t": "5.0 MAG QUAKE SHAKES LA...",
+    "u": "https://www.nbclosangeles.com/news/3975678"
+   },
+   {
     "f": "Column 1",
     "p": null,
     "s": "nbcnews.com",
     "t": "140 AFTERSHOCKS...",
-    "u": "https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686"
+    "u": "https://www.nbcnews.com/news/rcna611686"
    },
    {
     "f": "Column 1",
@@ -161,7 +182,7 @@
     "p": null,
     "s": "apnews.com",
     "t": "Powerful 6.8 temblor rocks southern Mexico...",
-    "u": "https://apnews.com/article/mexico-earthquake-quake-southern-c15263eb16ace908046101ae5d461cb0"
+    "u": "https://apnews.com/c15263eb16ace908046101ae5d461cb0"
    },
    {
     "f": "Column 1",
@@ -259,7 +280,7 @@
     "p": null,
     "s": "nbclosangeles.com",
     "t": "'Traumatic'...",
-    "u": "https://www.nbclosangeles.com/news/local/rihanna-describes-shooting-beverly-crest-home/3976252/"
+    "u": "https://www.nbclosangeles.com/news/3976252/"
    },
    {
     "f": "Column 1",
@@ -278,6 +299,13 @@
    {
     "f": "Column 1",
     "p": null,
+    "s": "theguardian.com",
+    "t": "How AMAZON won millions of customers -- then ensnared them...",
+    "u": "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/amazon-dark-patterns-price-fixing-lawsuits"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
     "s": "studyfinds.com",
     "t": "STUDY: Forcing A Smile -- Can Make You Angrier...",
     "u": "https://studyfinds.com/forced-smile-pleasant-moments-backfire/"
@@ -287,7 +315,7 @@
     "p": null,
     "s": "dailymail.com",
     "t": "Time Travel? Physicist Finds Way to Make Cosmic Tunnels Safe for Human Passage...",
-    "u": "https://www.dailymail.com/sciencetech/article-16332305/WORMHOLES-key-time-travel-Physicist-tunnels.html"
+    "u": "https://www.dailymail.com/sciencetech/article-16332305"
    },
    {
     "f": "Column 1",
@@ -297,11 +325,39 @@
     "u": "https://www.telegraph.co.uk/news/2026/11/30/satellites-may-be-made-from-wood-to-cut-weight/"
    },
    {
+    "f": "Column 1",
+    "p": null,
+    "s": "the-sun.com",
+    "t": "Mystery mounts after Florida politician's son shot dead while camping...",
+    "u": "https://www.the-sun.com/news/17378936"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "theguardian.com",
+    "t": "CIA accused of decades-long cover-up over JFK assassination in new House report...",
+    "u": "https://www.theguardian.com/us-news/2026/nov/30/jfk-cia-lee-harvey-oswald-cover-up-report"
+   },
+   {
     "f": "Column 2",
     "p": null,
     "s": "msn.com",
     "t": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge...",
-    "u": "https://www.msn.com/en-us/news/other/exclusive-overwhelmed-cyber-firms-turn-away-hack-victims-as-ai-powered-attacks-surge/ar-AA2ixkub"
+    "u": "https://www.msn.com/en-us/news/other/ar-AA2ixkub"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "the-independent.com",
+    "t": "'Sophisticated tools' used to hack COLLEGE BOARD before SATs...",
+    "u": "https://www.the-independent.com/b3094188.html"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "dailymail.com",
+    "t": "Fast-food crisis deepens as 700 restaurants seek bankruptcy...",
+    "u": "https://www.dailymail.com/yourmoney/article-16332271"
    },
    {
     "f": "Column 2",
@@ -315,7 +371,7 @@
     "p": null,
     "s": "independent.co.uk",
     "t": "Who is Alberto Nunez Feijoo?",
-    "u": "https://www.independent.co.uk/news/world/europe/spain-election-alberto-nunez-feijoo-pp-vox-b3093644.html"
+    "u": "https://www.independent.co.uk/b3093644.html"
    },
    {
     "f": "Column 2",
@@ -327,30 +383,23 @@
    {
     "f": "Column 2",
     "p": null,
-    "s": "telegraph.co.uk",
-    "t": "Have we reached peak Le Pen?",
-    "u": "https://www.telegraph.co.uk/world-news/2026/11/30/have-we-reached-peak-le-pen/"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "apnews.com",
-    "t": "French appeal court finds Sarkozy guilty of criminal conspiracy...",
-    "u": "https://apnews.com/article/sarkozy-prison-verdict-trial-president-0560104971826bbd05787f2cae492209"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "telegraph.co.uk",
-    "t": "Mexico braces for chaos after fall of drug lord...",
-    "u": "https://www.telegraph.co.uk/us/news/2026/11/29/mexico-braces-for-cartel-chaos-fall-drug-lord/"
+    "s": "youtube.com",
+    "t": "MACRON TO TRUMP: STAY OUT OF FRENCH ELECTIONS...",
+    "u": "https://www.youtube.com/watch?v=eplXayhRvMM&t=3s"
    },
    {
     "f": "Column 2",
     "p": null,
     "s": "the-sun.com",
-    "t": "Cancun travel warning...",
-    "u": "https://www.the-sun.com/news/17359205/us-travel-warning-cancun-mexico/"
+    "t": "Cancun travel warning over risks of 'terrorism' and 'crime'...",
+    "u": "https://www.the-sun.com/news/17359205"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "Thomas Noguchi, LA coroner known for autopsies of Marilyn Monroe and RFK, dead at 99...",
+    "u": "https://www.nytimes.com/2026/11/30/us/thomas-noguchi-dead.html?unlocked_article_code=1.UVE.SjtL.cRdAA5YFaNiY&smid=url-share"
    },
    {
     "f": "Column 2",
@@ -368,5 +417,5 @@
    }
   ]
  },
- "fetched_at": "2026-11-30T20:54:04+00:00"
+ "fetched_at": "2026-12-01T10:27:01+00:00"
 }
