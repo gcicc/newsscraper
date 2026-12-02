@@ -4,45 +4,353 @@
   "items": [
    {
     "f": "Top News",
-    "p": "2026-12-01T10:21:12+00:00",
+    "p": "2026-12-02T10:11:12+00:00",
     "s": null,
-    "t": "Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
-    "u": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+    "t": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+    "u": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
    },
    {
     "f": "Top News",
-    "p": "2026-12-01T10:15:18+00:00",
+    "p": "2026-12-02T09:31:56+00:00",
     "s": null,
-    "t": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
-    "u": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html"
+    "t": "10-year Treasury yield holds above 5% as traders look ahead to jobs data",
+    "u": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html"
    },
    {
     "f": "Top News",
-    "p": "2026-12-01T10:00:01+00:00",
+    "p": "2026-12-02T09:18:21+00:00",
+    "s": null,
+    "t": "North Korea vows to make China ties top foreign policy priority in historic meeting",
+    "u": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-02T08:28:24+00:00",
+    "s": null,
+    "t": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+    "u": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-02T06:43:32+00:00",
+    "s": null,
+    "t": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+    "u": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html"
+   },
+   {
+    "f": "Finance",
+    "p": "2026-12-02T06:18:01+00:00",
+    "s": null,
+    "t": "China restricts exports of humanoid robots \u2014 and underlying tech",
+    "u": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-02T06:00:01+00:00",
+    "s": null,
+    "t": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
+    "u": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-02T05:34:20+00:00",
+    "s": null,
+    "t": "MLB begins player lockout after failing to reach new labor deal",
+    "u": "https://www.cnbc.com/2026/12/02/mlb-agreement-players-lockout.html"
+   },
+   {
+    "f": "International",
+    "p": "2026-12-02T04:21:06+00:00",
+    "s": null,
+    "t": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
+    "u": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-02T04:20:11+00:00",
+    "s": null,
+    "t": "Senate banking chair \u2018prepared to compel\u2019 Lutnick to testify on Nvidia after he backs out",
+    "u": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-02T04:12:42+00:00",
+    "s": null,
+    "t": "Nvidia\u2019s Jensen Huang says he didn\u2019t believe Alice Huang was a Chinese spy",
+    "u": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-02T03:32:08+00:00",
+    "s": null,
+    "t": "Nvidia CEO Jensen Huang had \u2018willful blindness\u2019 on chips and national security, Mast says",
+    "u": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+   },
+   {
+    "f": "Investing",
+    "p": "2026-12-02T01:10:27+00:00",
+    "s": null,
+    "t": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+    "u": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-02T00:42:10+00:00",
+    "s": null,
+    "t": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+    "u": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html"
+   },
+   {
+    "f": "Tech",
+    "p": "2026-12-01T23:53:46+00:00",
+    "s": null,
+    "t": "Cerebras stock soars 17% on Nvidia AI inference partnership",
+    "u": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-01T23:49:38+00:00",
+    "s": null,
+    "t": "Trump Account 'Invest America Fund' will allow donors to pool funds",
+    "u": "https://www.cnbc.com/2026/12/01/trump-account-invest-america-fund.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-01T23:14:34+00:00",
+    "s": null,
+    "t": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans",
+    "u": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-01T23:04:20+00:00",
+    "s": null,
+    "t": "House passes BAAJA permitting bill sought by energy, tech sectors",
+    "u": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-01T22:08:58+00:00",
+    "s": null,
+    "t": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
+    "u": "https://www.cnbc.com/2026/12/01/crypto-may-have-grown-up-but-the-trump-token-crash-shows-a-wild-west-flavor-remains-.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-01T21:55:56+00:00",
+    "s": null,
+    "t": "It's a new era for Nvidia as Jensen Huang testifies during the chipmaker's splashy conference",
+    "u": "https://www.cnbc.com/investingclub/2026/12/01/its-a-new-era-for-nvidia-as-jensen-huang-testifies-during-the-chipmakers-splashy-conference.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-01T21:33:05+00:00",
+    "s": null,
+    "t": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
+    "u": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-01T19:57:38+00:00",
+    "s": null,
+    "t": "Trump\u2019s immigration crackdown is slowing the economy and shrinking the population, report says",
+    "u": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-01T19:55:32+00:00",
+    "s": null,
+    "t": "FAA head links 'bad' router installation, faulty cable to nationwide flight halt last month",
+    "u": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-01T19:28:57+00:00",
+    "s": null,
+    "t": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
+    "u": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-01T19:27:27+00:00",
+    "s": null,
+    "t": "Disney shares are nearing a once-improbable milestone",
+    "u": "https://www.cnbc.com/2026/12/01/disney-shares-are-nearing-a-once-improbable-milestone.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-01T19:15:14+00:00",
+    "s": null,
+    "t": "Salesforce options are doing something unusual ahead of earnings",
+    "u": "https://www.cnbc.com/2026/12/01/salesforce-options-are-doing-something-unusual-ahead-of-earnings.html"
+   },
+   {
+    "f": "Tech",
+    "p": "2026-12-01T19:11:39+00:00",
+    "s": null,
+    "t": "Meta\u2019s Muse Charm will cost $299 as company tests whether consumers want AI hardware",
+    "u": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-01T18:37:32+00:00",
+    "s": null,
+    "t": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
+    "u": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-01T18:35:54+00:00",
+    "s": null,
+    "t": "Trump Accounts get billions from major donors, but most children still haven't claimed funds",
+    "u": "https://www.cnbc.com/2026/12/01/trump-accounts-unclaimed-donations.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-01T18:16:10+00:00",
+    "s": null,
+    "t": "Black Friday and Cyber Monday spending stays strong despite inflation",
+    "u": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-01T17:45:01+00:00",
+    "s": null,
+    "t": "Amazon releases open-weight AI model as potential China crackdown looms",
+    "u": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+   },
+   {
+    "f": "Investing",
+    "p": "2026-12-01T17:09:44+00:00",
+    "s": null,
+    "t": "Gen Z is more likely to bet on sports than invest, poll finds",
+    "u": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-01T17:01:17+00:00",
+    "s": null,
+    "t": "Job openings rose in October to highest level in more than two years",
+    "u": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+   },
+   {
+    "f": "Business",
+    "p": "2026-12-01T16:30:18+00:00",
+    "s": null,
+    "t": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
+    "u": "https://www.cnbc.com/2026/12/01/sara-brenner-acting-fda-commissioner-rkf-jr.html"
+   },
+   {
+    "f": "Tech",
+    "p": "2026-12-01T15:09:25+00:00",
+    "s": null,
+    "t": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+    "u": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html"
+   },
+   {
+    "f": "Business",
+    "p": "2026-12-01T15:07:46+00:00",
+    "s": null,
+    "t": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
+    "u": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html"
+   },
+   {
+    "f": "Tech",
+    "p": "2026-12-01T14:32:54+00:00",
+    "s": null,
+    "t": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+    "u": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+   },
+   {
+    "f": "Politics",
+    "p": "2026-12-01T14:17:56+00:00",
+    "s": null,
+    "t": "NATO member Estonia closes road border with Russia, says other countries may follow",
+    "u": "https://www.cnbc.com/2026/12/01/estonia-russia-border-ukraine-war-nato.html"
+   },
+   {
+    "f": "International",
+    "p": "2026-12-01T14:14:37+00:00",
+    "s": null,
+    "t": "Prada rebrands as 1913 Group after Versace acquisition",
+    "u": "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html"
+   },
+   {
+    "f": "Politics",
+    "p": "2026-12-01T14:10:44+00:00",
+    "s": null,
+    "t": "North Korea\u2019s Kim Jong Un holds talks with China\u2019s Xi in historic state visit",
+    "u": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html"
+   },
+   {
+    "f": "Tech",
+    "p": "2026-12-01T13:53:07+00:00",
+    "s": null,
+    "t": "Nvidia announces Nemotron 4 with open-model champion Huang back at the helm",
+    "u": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
+   },
+   {
+    "f": "Politics",
+    "p": "2026-12-01T13:47:54+00:00",
+    "s": null,
+    "t": "Here\u2019s how experts would prepare Nvidia's Jensen Huang for his congressional testimony",
+    "u": "https://www.cnbc.com/2026/12/01/jensen-huang-congress-nvidia-china.html"
+   },
+   {
+    "f": "Real Estate",
+    "p": "2026-12-01T13:32:24+00:00",
+    "s": null,
+    "t": "Bidding for commercial real estate weakens, despite ample credit. Here's why",
+    "u": "https://www.cnbc.com/2026/12/01/bidding-for-commercial-real-estate-weakens-despite-ample-credit.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-01T13:19:09+00:00",
+    "s": null,
+    "t": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
+    "u": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html"
+   },
+   {
+    "f": "Tech",
+    "p": "2026-12-01T13:12:22+00:00",
     "s": null,
     "t": "Nvidia develops GPU system for space that will launch next year with SpaceX",
     "u": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"
    },
    {
     "f": "Tech",
-    "p": "2026-12-01T10:00:01+00:00",
+    "p": "2026-12-01T12:22:21+00:00",
     "s": null,
-    "t": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
-    "u": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
+    "t": "Investors await Huang's hearing with stock futures cautiously higher",
+    "u": "https://www.cnbc.com/2026/12/01/investors-await-huangs-hearing-with-stock-futures-cautiously-higher.html"
    },
    {
     "f": "Top News",
+    "p": "2026-12-01T12:01:01+00:00",
+    "s": null,
+    "t": "Advent calendars are bigger than ever \u2014 now that they contain wine, tinned fish and lingerie",
+    "u": "https://www.cnbc.com/2026/12/01/advent-calendars-retail-sales-trend.html"
+   },
+   {
+    "f": "U.S.",
+    "p": "2026-12-01T11:53:11+00:00",
+    "s": null,
+    "t": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
+    "u": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html"
+   },
+   {
+    "f": "Economy",
+    "p": "2026-12-01T11:23:18+00:00",
+    "s": null,
+    "t": "Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
+    "u": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+   },
+   {
+    "f": "Tech",
     "p": "2026-12-01T09:32:00+00:00",
     "s": null,
     "t": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
     "u": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-01T08:56:44+00:00",
-    "s": null,
-    "t": "Treasury yields inch higher as investors await jobs data",
-    "u": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
    },
    {
     "f": "Top News",
@@ -52,13 +360,6 @@
     "u": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html"
    },
    {
-    "f": "Top News",
-    "p": "2026-12-01T08:30:14+00:00",
-    "s": null,
-    "t": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
-    "u": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
-   },
-   {
     "f": "Politics",
     "p": "2026-12-01T08:30:10+00:00",
     "s": null,
@@ -66,46 +367,32 @@
     "u": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
    },
    {
-    "f": "Top News",
+    "f": "Economy",
     "p": "2026-12-01T08:27:32+00:00",
     "s": null,
     "t": "South Korea exports more than double in November as chip shipments surge 265%",
     "u": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-01T06:00:01+00:00",
     "s": null,
     "t": "Xpeng says its own chip now powers every car it sells \u2014 and eyes sales to rival robot, EV makers",
     "u": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html"
    },
    {
-    "f": "Top News",
-    "p": "2026-12-01T05:50:51+00:00",
-    "s": null,
-    "t": "Firm blamed for U.S. air-traffic stoppage last month points to router failure",
-    "u": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html"
-   },
-   {
-    "f": "Top News",
+    "f": "Economy",
     "p": "2026-12-01T05:07:54+00:00",
     "s": null,
     "t": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
     "u": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html"
    },
    {
-    "f": "Top News",
+    "f": "Politics",
     "p": "2026-12-01T04:06:48+00:00",
     "s": null,
     "t": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
     "u": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-01T02:56:04+00:00",
-    "s": null,
-    "t": "China restricts exports of humanoid robots \u2014 and underlying tech",
-    "u": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
    },
    {
     "f": "Tech",
@@ -115,18 +402,11 @@
     "u": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-11-30T23:39:36+00:00",
     "s": null,
     "t": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
     "u": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-11-30T23:27:29+00:00",
-    "s": null,
-    "t": "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market",
-    "u": "https://www.cnbc.com/2026/11/30/jim-cramer-anthropic-stock-rebound-ai-market.html"
    },
    {
     "f": "International",
@@ -136,49 +416,35 @@
     "u": "https://www.cnbc.com/2026/11/30/cnbcs-the-china-connection-newsletter-world-after-nvidia.html"
    },
    {
-    "f": "Top News",
-    "p": "2026-11-30T22:34:10+00:00",
-    "s": null,
-    "t": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
-    "u": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html"
-   },
-   {
-    "f": "Top News",
+    "f": "Politics",
     "p": "2026-11-30T22:00:35+00:00",
     "s": null,
     "t": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
     "u": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-11-30T21:16:20+00:00",
     "s": null,
     "t": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
     "u": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
    },
    {
-    "f": "Top News",
+    "f": "Business",
     "p": "2026-11-30T20:58:36+00:00",
     "s": null,
     "t": "Netflix taps seasoned WBD execs for new film label",
     "u": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html"
    },
    {
-    "f": "Top News",
-    "p": "2026-11-30T20:53:28+00:00",
-    "s": null,
-    "t": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
-    "u": "https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html"
-   },
-   {
-    "f": "Top News",
+    "f": "Energy",
     "p": "2026-11-30T20:13:09+00:00",
     "s": null,
     "t": "U.S. crude oil posts biggest monthly loss since March 2020",
     "u": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
    },
    {
-    "f": "Top News",
+    "f": "Energy",
     "p": "2026-11-30T19:55:38+00:00",
     "s": null,
     "t": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
@@ -192,14 +458,14 @@
     "u": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html"
    },
    {
-    "f": "Top News",
+    "f": "Health & Science",
     "p": "2026-11-30T18:26:38+00:00",
     "s": null,
     "t": "Obamacare subsidies could return in 2027 as Democrats take Congress",
     "u": "https://www.cnbc.com/2026/11/30/obamacare-aca-subsidies-democrats-trump-republicans-2027.html"
    },
    {
-    "f": "Top News",
+    "f": "Investing",
     "p": "2026-11-30T17:37:30+00:00",
     "s": null,
     "t": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I\u2019m buying it into next week\u2019s earnings",
@@ -213,14 +479,14 @@
     "u": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-11-30T15:26:52+00:00",
     "s": null,
     "t": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
     "u": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-11-30T15:09:23+00:00",
     "s": null,
     "t": "The U.S. shut a chip loophole. Could China\u2019s AI momentum stall?",
@@ -234,7 +500,7 @@
     "u": "https://www.cnbc.com/2026/11/20/fha-mortgage-insurance-cuts-cancellation.html"
    },
    {
-    "f": "Top News",
+    "f": "Finance",
     "p": "2026-11-30T13:39:19+00:00",
     "s": null,
     "t": "Bill Ackman sees a \u2018bull run\u2019 to end 2026",
@@ -246,13 +512,6 @@
     "s": null,
     "t": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
     "u": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-11-30T12:22:25+00:00",
-    "s": null,
-    "t": "S\u00e1nchez's defeat puts Spain on course for a rightward shift \u2014 and a reset with Trump",
-    "u": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
    },
    {
     "f": "Tech",
@@ -269,7 +528,7 @@
     "u": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html"
    },
    {
-    "f": "Top News",
+    "f": "Politics",
     "p": "2026-11-30T11:00:01+00:00",
     "s": null,
     "t": "Trump allies are battling over an \u2018extinction-level event\u2019 for U.S. hemp industry",
@@ -304,7 +563,7 @@
     "u": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html"
    },
    {
-    "f": "Top News",
+    "f": "Politics",
     "p": "2026-11-30T05:11:28+00:00",
     "s": null,
     "t": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it \u2018dead\u2019 last year",
@@ -339,13 +598,6 @@
     "u": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html"
    },
    {
-    "f": "Tech",
-    "p": "2026-11-29T06:00:02+00:00",
-    "s": null,
-    "t": "AI is tackling one of healthcare\u2019s least glamorous problems: The staff rota",
-    "u": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html"
-   },
-   {
     "f": "Retail",
     "p": "2026-11-29T06:00:02+00:00",
     "s": null,
@@ -353,25 +605,11 @@
     "u": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html"
    },
    {
-    "f": "U.S.",
-    "p": "2026-11-28T21:25:53+00:00",
-    "s": null,
-    "t": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
-    "u": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html"
-   },
-   {
     "f": "Politics",
     "p": "2026-11-28T14:06:43+00:00",
     "s": null,
     "t": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
     "u": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-11-28T14:00:01+00:00",
-    "s": null,
-    "t": "AI data center boom strains construction labor across the U.S.",
-    "u": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html"
    },
    {
     "f": "Economy",
@@ -402,46 +640,11 @@
     "u": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html"
    },
    {
-    "f": "Tech",
-    "p": "2026-11-27T18:46:20+00:00",
-    "s": null,
-    "t": "Jensen Huang's return did little to ease AI jitters. We used the weakness to buy",
-    "u": "https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-11-27T18:24:06+00:00",
-    "s": null,
-    "t": "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
-    "u": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html"
-   },
-   {
-    "f": "U.S.",
-    "p": "2026-11-27T18:20:32+00:00",
-    "s": null,
-    "t": "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
-    "u": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-11-27T16:43:14+00:00",
-    "s": null,
-    "t": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
-    "u": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
-   },
-   {
     "f": "Politics",
     "p": "2026-11-27T15:52:00+00:00",
     "s": null,
     "t": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
     "u": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-11-27T14:52:40+00:00",
-    "s": null,
-    "t": "German software firm SAP is reportedly cutting at least 10,000 jobs in AI push",
-    "u": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html"
    },
    {
     "f": "Investing",
@@ -477,27 +680,6 @@
     "s": null,
     "t": "New car prices are at a record high. Here's where to look for deals",
     "u": "https://www.cnbc.com/2026/11/27/new-car-buying-deals-buying-tips.html"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-11-27T12:00:22+00:00",
-    "s": null,
-    "t": "The Tech Download: Will Jensen Huang\u2019s return be the spark the shaky AI market needs?",
-    "u": "https://www.cnbc.com/2026/11/27/tech-download-jensen-huang-ai-market.html"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-11-27T11:55:41+00:00",
-    "s": null,
-    "t": "Tech rally lifts stock futures to wrap up a volatile week of trading",
-    "u": "https://www.cnbc.com/2026/11/27/tech-rally-lifts-stock-futures-to-wrap-up-a-volatile-week-of-trading.html"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-11-27T10:13:44+00:00",
-    "s": null,
-    "t": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support",
-    "u": "https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html"
    },
    {
     "f": "Economy",
@@ -542,13 +724,6 @@
     "u": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html"
    },
    {
-    "f": "Tech",
-    "p": "2026-11-26T17:04:54+00:00",
-    "s": null,
-    "t": "Nvidia chip buyers told to rule out Chinese renters to purchase GPUs, sources say",
-    "u": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html"
-   },
-   {
     "f": "Politics",
     "p": "2026-11-26T16:12:47+00:00",
     "s": null,
@@ -591,18 +766,11 @@
     "u": "https://www.cnbc.com/2026/11/22/quantum-computing-energy-applications.html"
    },
    {
-    "f": "Tech",
+    "f": "Energy",
     "p": "2026-11-26T08:59:11+00:00",
     "s": null,
     "t": "Latin America has the copper and energy the AI build-out needs. Infrastructure is the test",
     "u": "https://www.cnbc.com/2026/11/26/latin-america-copper-energy-ai-investment.html"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-11-26T07:45:05+00:00",
-    "s": null,
-    "t": "Taking on Starlink: Europe\u2019s largest satellite factory opens in push to rival Musk",
-    "u": "https://www.cnbc.com/2026/11/26/starlink-satellites-aerospacelab-factory-belgium.html"
    },
    {
     "f": "Finance",
@@ -610,13 +778,6 @@
     "s": null,
     "t": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
     "u": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html"
-   },
-   {
-    "f": "U.S.",
-    "p": "2026-11-26T06:39:34+00:00",
-    "s": null,
-    "t": "SpaceX, Musk pledge to donate a share each to active Trump Accounts",
-    "u": "https://www.cnbc.com/2026/11/25/spacex-musk-trump-account-stock.html"
    },
    {
     "f": "Politics",
@@ -675,13 +836,6 @@
     "u": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html"
    },
    {
-    "f": "U.S.",
-    "p": "2026-11-25T21:00:08+00:00",
-    "s": null,
-    "t": "Vance says he was assured Jensen Huang was not under DOJ investigation",
-    "u": "https://www.cnbc.com/2026/11/25/vance-jensen-huang-nvidia-doj-investigation.html"
-   },
-   {
     "f": "Politics",
     "p": "2026-11-25T19:11:53+00:00",
     "s": null,
@@ -708,13 +862,6 @@
     "s": null,
     "t": "Investors led by U.S. billionaire Todd Boehly to buy Lukoil's oil and gas assets outside Russia, sources say",
     "u": "https://www.cnbc.com/2026/11/25/investors-led-by-todd-boehly-to-buy-lukoil-oil-and-gas-assets-outside-russia.html"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-11-25T15:55:40+00:00",
-    "s": null,
-    "t": "Saudi national charged in OpenAI bugging to be released on $1 million bond",
-    "u": "https://www.cnbc.com/2026/11/24/openai-bugging-aflozan-release-saudi.html"
    },
    {
     "f": "Finance",
@@ -752,21 +899,14 @@
     "u": "https://www.cnbc.com/2026/11/25/fed-december-rate-hike-consumer-impact.html"
    },
    {
-    "f": "Politics",
+    "f": "Energy",
     "p": "2026-11-25T09:18:37+00:00",
     "s": null,
     "t": "Ukraine tells Putin to \u2018stop complaining\u2019 over oil refinery attacks as Russia promises retaliation",
     "u": "https://www.cnbc.com/2026/11/25/ukraine-putin-russia-oil-refinery-attacks.html"
    },
    {
-    "f": "Politics",
-    "p": "2026-11-25T02:43:33+00:00",
-    "s": null,
-    "t": "U.S. jury convicts Huawei in a criminal trial over fraud and trade secrets",
-    "u": "https://www.cnbc.com/2026/11/25/huawei-fraud-trade-trial.html"
-   },
-   {
-    "f": "Politics",
+    "f": "Energy",
     "p": "2026-11-25T02:36:43+00:00",
     "s": null,
     "t": "Houthi attack on Saudi Arabian sovereign wealth fund PIF's tower injures 11",
@@ -801,13 +941,6 @@
     "u": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-ai-credit-markets.html"
    },
    {
-    "f": "Politics",
-    "p": "2026-11-24T21:13:39+00:00",
-    "s": null,
-    "t": "Trump wanted Jensen Huang back. Now, the president is all alone in Washington",
-    "u": "https://www.cnbc.com/2026/11/24/trump-jensen-huang-nvidia.html"
-   },
-   {
     "f": "Health & Science",
     "p": "2026-11-24T21:07:19+00:00",
     "s": null,
@@ -836,13 +969,6 @@
     "u": "https://www.cnbc.com/2026/11/24/retail-turnarounds-holiday-season.html"
    },
    {
-    "f": "Politics",
-    "p": "2026-11-24T19:19:12+00:00",
-    "s": null,
-    "t": "AG Blanche, FBI\u2019s Patel dodge questions about Jensen Huang investigation",
-    "u": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-fbi-doj-patel-blanche.html"
-   },
-   {
     "f": "Economy",
     "p": "2026-11-24T18:34:43+00:00",
     "s": null,
@@ -862,13 +988,6 @@
     "s": null,
     "t": "Best Buy reports comparable sales growth of 6.1%, highest in five years",
     "u": "https://www.cnbc.com/2026/11/24/best-buy-bby-q3-2027-earnings.html"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-11-24T13:42:55+00:00",
-    "s": null,
-    "t": "Russia accuses NATO member Estonia of hostile actions \u2018on the verge of unleashing open war\u2019",
-    "u": "https://www.cnbc.com/2026/11/24/russia-estonia-ukraine-war-nato-finland.html"
    },
    {
     "f": "Finance",
@@ -892,18 +1011,11 @@
     "u": "https://www.cnbc.com/2026/11/24/france-recession-risk-pmi.html"
    },
    {
-    "f": "Politics",
+    "f": "Energy",
     "p": "2026-11-24T05:05:08+00:00",
     "s": null,
     "t": "Iran says three tankers hit mines in Hormuz despite U.S. escort, as Treasury widens sanctions",
     "u": "https://www.cnbc.com/2026/11/24/iran-trump-hormuz-crude-.html"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-11-24T04:27:38+00:00",
-    "s": null,
-    "t": "China has changed tactics but is still thwarting India's rise, a U.S. panel says",
-    "u": "https://www.cnbc.com/2026/11/24/us-china-thwarting-india-growth.html"
    },
    {
     "f": "Business",
@@ -1193,13 +1305,6 @@
     "u": "https://www.cnbc.com/2026/11/19/palo-alto-networks-earnings-applied-compute.html"
    },
    {
-    "f": "Economy",
-    "p": "2026-11-19T20:21:10+00:00",
-    "s": null,
-    "t": "Peterson: Nvidia\u2019s leadership crisis tests the chipmaker\u2019s role as the \u2018central bank of AI\u2019",
-    "u": "https://www.cnbc.com/2026/11/11/nvidia-jensen-huang-ai-financial-system-risk.html"
-   },
-   {
     "f": "Business",
     "p": "2026-11-19T19:58:30+00:00",
     "s": null,
@@ -1445,14 +1550,14 @@
     "u": "https://www.cnbc.com/2026/11/18/japan-exports-october-imports-chips.html"
    },
    {
-    "f": "Business",
+    "f": "Retail",
     "p": "2026-11-17T22:17:44+00:00",
     "s": null,
     "t": "Nike lays out financial goals ahead of first investor day in 9 years",
     "u": "https://www.cnbc.com/2026/11/17/nike-investor-day-elliott-hill.html"
    },
    {
-    "f": "Business",
+    "f": "Health & Science",
     "p": "2026-11-17T22:02:05+00:00",
     "s": null,
     "t": "U.S. officially loses measles elimination status amid ongoing outbreaks",
@@ -1473,7 +1578,7 @@
     "u": "https://www.cnbc.com/investingclub/2026/11/17/a-generational-flight-from-tech-to-defensive-stocks-is-underway-how-were-capitalizing.html"
    },
    {
-    "f": "Business",
+    "f": "Earnings",
     "p": "2026-11-17T20:01:12+00:00",
     "s": null,
     "t": "Home Depot names Richard McPhail as new CEO, beats earnings expectations",
@@ -1515,13 +1620,6 @@
     "u": "https://www.cnbc.com/2026/11/15/budapest-europes-next-digital-nomad-hotspot.html"
    },
    {
-    "f": "Business",
-    "p": "2026-11-17T14:00:02+00:00",
-    "s": null,
-    "t": "Republicans outspent Democrats for first time in over a decade in record 2026 midterm election political ad blitz",
-    "u": "https://www.cnbc.com/2026/11/17/2026-election-political-ad-spending.html"
-   },
-   {
     "f": "Economy",
     "p": "2026-11-17T13:40:54+00:00",
     "s": null,
@@ -1543,25 +1641,11 @@
     "u": "https://www.cnbc.com/2026/11/17/iran-war-trump-hormuz-oil-.html"
    },
    {
-    "f": "Finance",
-    "p": "2026-11-17T08:52:45+00:00",
-    "s": null,
-    "t": "U.S. companies from Nvidia to Apple face a growing China dilemma",
-    "u": "https://www.cnbc.com/2026/11/17/us-tech-firms-china-ties-political-pressure.html"
-   },
-   {
     "f": "Retail",
     "p": "2026-11-16T23:45:03+00:00",
     "s": null,
     "t": "Jim Cramer says Costco's hefty special dividend signals \u2018more gains ahead\u2019",
     "u": "https://www.cnbc.com/2026/11/16/costco-special-dividend-jim-cramer.html"
-   },
-   {
-    "f": "Finance",
-    "p": "2026-11-16T23:01:19+00:00",
-    "s": null,
-    "t": "Berkshire Hathaway raised its stake in Delta in the third quarter. It also trimmed a key bank holding",
-    "u": "https://www.cnbc.com/2026/11/16/berkshire-hathaway-raised-its-stake-in-delta-air-in-the-third-quarter.html"
    },
    {
     "f": "Investing",
@@ -1585,13 +1669,6 @@
     "u": "https://www.cnbc.com/2026/11/16/novo-wegovy-obesity-children-trial.html"
    },
    {
-    "f": "Energy",
-    "p": "2026-11-16T12:00:01+00:00",
-    "s": null,
-    "t": "Big-ticket holiday items may be harder to find as shipping costs rise",
-    "u": "https://www.cnbc.com/2026/11/16/holiday-big-ticket-inventory-shipping-costs.html"
-   },
-   {
     "f": "Economy",
     "p": "2026-11-16T02:56:24+00:00",
     "s": null,
@@ -1611,20 +1688,6 @@
     "s": null,
     "t": "Rivian, Lucid, Scout CEOs aren\u2019t counting on Democrats to restore EV federal support after midterm wins",
     "u": "https://www.cnbc.com/2026/11/15/rivian-lucid-scout-arent-counting-on-dems-to-restore-ev-incentives.html"
-   },
-   {
-    "f": "Retail",
-    "p": "2026-11-14T18:48:39+00:00",
-    "s": null,
-    "t": "Nvidia's leadership crisis rattles the AI trade. Here's how we're adjusting our portfolio",
-    "u": "https://www.cnbc.com/investingclub/2026/11/14/nvidias-leadership-crisis-rattles-wall-street-how-were-adjusting.html"
-   },
-   {
-    "f": "Energy",
-    "p": "2026-11-14T14:30:01+00:00",
-    "s": null,
-    "t": "Heating oil prices are up 59% from last winter. The spike is 'crushing folks,' Maine nonprofit says",
-    "u": "https://www.cnbc.com/2026/11/14/heating-oil-price-spike-household-budgets.html"
    },
    {
     "f": "Investing",
@@ -1660,13 +1723,6 @@
     "s": null,
     "t": "Is a bottom in for the Nasdaq-100? Charts to watch",
     "u": "https://www.cnbc.com/2026/11/13/is-a-bottom-in-for-the-nasdaq-100-charts-to-watch.html"
-   },
-   {
-    "f": "Economy",
-    "p": "2026-11-13T17:06:57+00:00",
-    "s": null,
-    "t": "Bessent blames Lutnick\u2019s Commerce as he slams Nvidia chip \u2018leakage\u2019 to China",
-    "u": "https://www.cnbc.com/2026/11/13/us-inflation-outlook-federal-reserve-rate-hike.html"
    },
    {
     "f": "Earnings",
@@ -1723,13 +1779,6 @@
     "s": null,
     "t": "Bain Capital\u2019s head of real estate uses this strategy to counter the economy\u2019s \u2018cocktail of disruption'",
     "u": "https://www.cnbc.com/2026/11/12/bain-capitals-head-of-real-estate-on-the-cocktail-of-disruption.html"
-   },
-   {
-    "f": "Economy",
-    "p": "2026-11-12T08:02:15+00:00",
-    "s": null,
-    "t": "UK economy expands 0.7% in third quarter as AI provides 'extra engine of growth'",
-    "u": "https://www.cnbc.com/2026/11/12/uk-gdp-third-quarter-2026.html"
    },
    {
     "f": "Health & Science",
@@ -1795,13 +1844,6 @@
     "u": "https://www.cnbc.com/2026/11/11/mortgage-rates-jump-sharply-higher-after-easing-for-4-straight-weeks.html"
    },
    {
-    "f": "Economy",
-    "p": "2026-11-11T12:27:47+00:00",
-    "s": null,
-    "t": "Consumers are showing signs of strain even as they keep spending, CNBC/NRF Retail Monitor shows",
-    "u": "https://www.cnbc.com/2026/11/11/october-retail-sales-cnbc-nrf-2026.html"
-   },
-   {
     "f": "Earnings",
     "p": "2026-11-10T22:39:30+00:00",
     "s": null,
@@ -1858,7 +1900,7 @@
     "u": "https://www.cnbc.com/2026/11/10/softbank-2q-earnings-tech-selloff.html"
    },
    {
-    "f": "Earnings",
+    "f": "Media",
     "p": "2026-11-09T23:14:38+00:00",
     "s": null,
     "t": "Skydance outlines its $6 billion in planned cost savings. Here's the breakdown",
@@ -2124,13 +2166,6 @@
     "u": "https://www.cnbc.com/2026/11/03/genmab-cancer-drugs-petosemtamab.html"
    },
    {
-    "f": "Health & Science",
-    "p": "2026-11-02T23:36:53+00:00",
-    "s": null,
-    "t": "Jim Cramer says lower oil prices are giving stocks a boost. Can it last?",
-    "u": "https://www.cnbc.com/2026/11/02/jim-cramer-oil-yields-non-tech-stocks.html"
-   },
-   {
     "f": "Autos",
     "p": "2026-11-02T14:09:13+00:00",
     "s": null,
@@ -2223,13 +2258,6 @@
    },
    {
     "f": "Autos",
-    "p": "2026-10-27T20:15:33+00:00",
-    "s": null,
-    "t": "GM will switch to Nasdaq from the NYSE on Nov. 17",
-    "u": "https://www.cnbc.com/2026/10/27/gm-nasdaq-nyse-stock-listing.html"
-   },
-   {
-    "f": "Autos",
     "p": "2026-10-27T17:53:47+00:00",
     "s": null,
     "t": "Honda warns 50% Canada auto tariffs would be catastrophic for industry",
@@ -2269,13 +2297,6 @@
     "s": null,
     "t": "Top Wall Street analysts prefer these 3 dividend stocks for stable income",
     "u": "https://www.cnbc.com/2026/10/26/top-wall-street-analysts-prefer-these-3-dividend-stocks-for-stable-income.html"
-   },
-   {
-    "f": "Real Estate",
-    "p": "2026-10-23T22:27:06+00:00",
-    "s": null,
-    "t": "Trump's executive order targets mortgage insurance, refinance costs. What it means for borrowers",
-    "u": "https://www.cnbc.com/2026/10/23/trump-mortgage-executive-order-costs.html"
    },
    {
     "f": "Wealth",
@@ -2327,13 +2348,6 @@
     "u": "https://www.cnbc.com/2026/10/10/ai-movies-tech-ceos-hollywood.html"
    },
    {
-    "f": "Investing",
-    "p": "2026-10-09T20:51:25+00:00",
-    "s": null,
-    "t": "Junk bonds are 'flashing yellow.' Watch these warning signs",
-    "u": "https://www.cnbc.com/2026/10/09/junk-bonds-are-flashing-yellow-watch-these-warning-signs.html"
-   },
-   {
     "f": "Wealth",
     "p": "2026-10-09T15:23:38+00:00",
     "s": null,
@@ -2376,13 +2390,6 @@
     "u": "https://www.cnbc.com/2026/10/05/three-tax-votes-in-november-that-will-affect-high-earners.html"
    },
    {
-    "f": "Investing",
-    "p": "2026-10-04T13:24:16+00:00",
-    "s": null,
-    "t": "Top Wall Street analysts are upbeat about the prospects for these 3 stocks",
-    "u": "https://www.cnbc.com/2026/10/04/top-analysts-are-upbeat-about-the-prospects-for-these-3-stocks.html"
-   },
-   {
     "f": "Media",
     "p": "2026-10-02T18:31:49+00:00",
     "s": null,
@@ -2409,13 +2416,6 @@
     "s": null,
     "t": "Disney laying off around 300 employees in latest cuts under new CEO Josh D'Amaro",
     "u": "https://www.cnbc.com/2026/09/29/disney-layoffs-josh-damaro.html"
-   },
-   {
-    "f": "Investing",
-    "p": "2026-09-27T11:33:15+00:00",
-    "s": null,
-    "t": "Top Wall Street analysts like these 3 dividend stocks for steady income",
-    "u": "https://www.cnbc.com/2026/09/27/top-wall-street-analysts-like-these-dividend-stocks-for-steady-income.html"
    },
    {
     "f": "Wealth",
@@ -2580,5 +2580,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-01T10:27:05+00:00"
+ "fetched_at": "2026-12-02T10:17:54+00:00"
 }
