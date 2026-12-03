@@ -5,340 +5,270 @@
    {
     "f": "Top left",
     "p": null,
-    "s": "coindesk.com",
-    "t": "Trump Media borrows $450 million against its bitcoin -- to pay off debt used to buy its bitcoin...",
-    "u": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc"
+    "s": "cnbc.com",
+    "t": "NVIDIA CHIPS LINKED TO AI SATELLITE USED IN IRANIAN ATTACKS ON U.S. BASES...",
+    "u": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
+   },
+   {
+    "f": "Top left",
+    "p": null,
+    "s": "apnews.com",
+    "t": "JENSEN TESTIFIES AT PUBLIC SENATE HEARING... DEVELOPING...",
+    "u": "https://apnews.com/article/jensen-huang-nvidia-congress-e590c3898a1126c8bdd5f3ecacbaf9df"
+   },
+   {
+    "f": "Top left",
+    "p": null,
+    "s": "wsj.com",
+    "t": "John Kennedy 'Most Feared Questioner'...",
+    "u": "https://www.wsj.com/politics/policy/how-john-kennedy-became-the-senates-most-feared-questioner-d4e11958"
+   },
+   {
+    "f": "Top left",
+    "p": null,
+    "s": "washingtonpost.com",
+    "t": "Where in the world is Alice Huang?",
+    "u": "https://www.washingtonpost.com/world/2026/12/03/where-world-is-alice-huang/"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "apnews.com",
-    "t": "BUFFETT DEAD",
-    "u": "https://apnews.com/article/warren-buffett-dies-philanthropy-berkshire-hathaway-omaha-eb3d24dc3a4446eb853d72a21edd84e0"
+    "s": "theguardian.com",
+    "t": "ENCRYPTION CRISIS",
+    "u": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "cnbc.com",
+    "t": "TECH GIANTS WARN 'DO NOT IGNORE THIS'",
+    "u": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "wsj.com",
-    "t": "'ORACLE OF OMAHA'",
-    "u": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d?mod=hp_onevizplusstories_pos_1"
+    "t": "BITCOIN DOOMSDAY?",
+    "u": "https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "finance.yahoo.com",
-    "t": "UNSHAKABLE OPTIMIST",
-    "u": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-investing-titan-appealed-233357028.html"
+    "s": "cbsnews.com",
+    "t": "DELTA 'tech disruption' causes early morning flight delays...",
+    "u": "https://www.cbsnews.com/atlanta/news/delta-air-lines-technology-disruption-causes-early-morning-flight-delays/"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "barrons.com",
-    "t": "The Billionaire Investor With Simple Tastes...",
-    "u": "https://www.barrons.com/news/warren-buffett-billionaire-investor-with-simple-tastes-cfc8507f"
+    "s": "404media.co",
+    "t": "REPORT: APPLE WATCH TO RECORD EVERYTHING, EVERYWHERE...",
+    "u": "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "live.euronext.com",
-    "t": "Then and now: Warren Buffett's America in 1956...",
-    "u": "https://live.euronext.com/en/financial-news/then-and-now-warren-buffetts-america-1956"
+    "s": "themirror.com",
+    "t": "ICE plans to 'monitor all social media' in real time...",
+    "u": "https://www.themirror.com/news/politics/ice-plan-monitor-social-media-2126829"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "finance.yahoo.com",
-    "t": "'Rule No. 1: Never lose money'...",
-    "u": "https://finance.yahoo.com/markets/stocks/articles/rule-no-1-never-lose-234434848.html"
+    "s": "the-independent.com",
+    "t": "AI police reports growing concern...",
+    "u": "https://www.the-independent.com/b3094974.html"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "nbcnews.com",
-    "t": "John Wayne Airport To Be Renamed Over Star's Racist Comments...",
-    "u": "https://www.nbcnews.com/news/rcna612264"
+    "s": "the-decoder.com",
+    "t": "CLAUDE CALLS COPS...",
+    "u": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "apnews.com",
-    "t": "FAA claims ground stop caused by bad installation of 'new router' and flaw in 'fiber optic line'...",
-    "u": "https://apnews.com/f2aaaa3cde2fe6af57298ee59b9bd686"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "barrons.com",
-    "t": "Canada PM Says Data Compromised In AI-enabled Hack...",
-    "u": "https://www.barrons.com/news/canada-pm-says-data-compromised-in-ai-enabled-hack-3a211235"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "abcnews.com",
-    "t": "Schumer next Senate leader, staves off challenger...",
-    "u": "https://abcnews.com/Politics/story?id=138536604"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "thehill.com",
-    "t": "Ossoff abstains...",
-    "u": "https://thehill.com/homenews/6251822"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "apnews.com",
-    "t": "Warning letters to Dems thrust Texas prosecutor into spotlight...",
-    "u": "https://apnews.com/97873015f0c5699766260582de743410"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "mediaite.com",
-    "t": "OOPS: Vance Says 'Should Have Addressed Healthcare Crisis When We Had Chance'...",
-    "u": "https://www.mediaite.com/media/news/vance-says-gop-should-have-addressed-the-healthcare-crisis-when-we-had-the-chance/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "msn.com",
-    "t": "Trump library eyes buying historic Red Cross property next to White House...",
-    "u": "https://www.msn.com/en-us/news/other/ar-AA2iDWmr"
+    "s": "hollywoodreporter.com",
+    "t": "First Fully AI Movie Set for Theater Release...",
+    "u": "https://www.hollywoodreporter.com/movies/movie-news/gossip-goblin-god-dont-give-gifts-plot-showtimes-1236767229/"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "yahoo.com",
-    "t": "Don Jr.'s Gash Explanation Raises Eyebrows...",
-    "u": "https://www.yahoo.com/entertainment/celebrity/articles/don-jr-gash-explanation-raises-093813490.html"
+    "t": "President's Gold-Filled Oval Office Makeover Comes With 8-Figure Price Tag...",
+    "u": "https://www.yahoo.com/news/politics/articles/donald-trump-gold-filled-oval-083048097.html"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "propublica.org",
-    "t": "Wedding Benefactor Linked to Putin Security Forces...",
-    "u": "https://www.propublica.org/article/umar-kremlev-don-jr-wedding-putin-ties"
+    "s": "cbsnews.com",
+    "t": "DOJ withholds memo on Qatar Force One...",
+    "u": "https://www.cbsnews.com/news/justice-department-memo-qatar-air-force-one/"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "archive.ph",
-    "t": "MAG: The Mar-a-Lago Profiteers...",
-    "u": "https://archive.ph/IhVYD"
+    "s": "washingtonpost.com",
+    "t": "Bill to force release of more Epstein files goes to Trump...",
+    "u": "https://www.washingtonpost.com/politics/2026/12/02/senate-passes-bill-making-it-easier-sue-access-epstein-files/"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "dailymail.com",
-    "t": "Murdoch seeks $1 million in legal fees from Trump after defeating lawsuit...",
-    "u": "https://www.dailymail.com/news/article-16335821"
+    "s": "mediaite.com",
+    "t": "Shapiro Nukes JD Vance: 'Not in Any Way Conservative'...",
+    "u": "https://www.mediaite.com/media/news/ben-shapiro-blasts-jd-vance-as-not-in-any-way-conservative-hes-james-talarico-with-a-beard/"
    },
    {
-    "f": "Column 1",
+    "f": "Main splash",
     "p": null,
-    "s": "nytimes.com",
-    "t": "ISRAEL SET FOR NEW PRIME MINISTER... BIBI DETHRONED!",
-    "u": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html?unlocked_article_code=1.UlE.i5Ut.ivD4HsGLFr3i&smid=url-share"
+    "s": "wsj.com",
+    "t": "The Elite Soldiers Chasing Mexico's Most Dangerous Cartel Kingpins...",
+    "u": "https://www.wsj.com/world/americas/the-elite-soldiers-chasing-mexicos-most-dangerous-cartel-kingpins-62515cda"
    },
    {
-    "f": "Column 1",
-    "p": null,
-    "s": "timesofisrael.com",
-    "t": "'ELECTION STOLEN'...",
-    "u": "https://www.timesofisrael.com/the-insanity-has-to-stop-netanyahu-calls-on-supporters-to-stage-mass-protest-outside-knesset/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "jpost.com",
-    "t": "RABBIS MEET FOR FINAL DECISION...",
-    "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916752"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "deadline.com",
-    "t": "Actor Michael Caine Dead at 93...",
-    "u": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "yahoo.com",
-    "t": "China tests new space weapon in orbit...",
-    "u": "http://yahoo.com/news/us/articles/exclusive-china-tested-space-weapon-160525962.html"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "Quake Rattles Nerves in L.A. Now Its 'Life-Threatening' Storm...",
-    "u": "https://www.nytimes.com/2026/11/30/us/los-angeles-rain-earthquake-anxiety.html?unlocked_article_code=1.UlE.GfCu.Lu0bCwGb6NDM&smid=url-share"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "dailymail.com",
-    "t": "Evacuations ordered...",
-    "u": "https://www.dailymail.com/sciencetech/article-16335905"
-   },
-   {
-    "f": "Column 1",
+    "f": "Main splash",
     "p": null,
     "s": "apnews.com",
-    "t": "Mudslide warnings... MORE",
-    "u": "https://apnews.com/article/california-storm-flooding-mudslides-bass-newsom-2c208c75568c69a15bdf73b9cf826a78"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "zoom.earth",
-    "t": "RADAR...",
-    "u": "https://zoom.earth/maps/radar/#view=34.42611,-119.61126,8z"
+    "t": "Vatican finds 'exploding' caseload of nuns and friars abused by superiors...",
+    "u": "https://apnews.com/article/vatican-abuse-nuns-vulnerability-pope-76ddbc2abb7e96102c1dc03ddc352460"
    },
    {
     "f": "Column 1",
     "p": null,
     "s": "washingtonpost.com",
-    "t": "Hegseth fired her from Navy. She could have hand in deciding his fate...",
-    "u": "https://www.washingtonpost.com/nation/2026/12/01/hegseth-fired-her-an-admiral-congress-revenge-is-not-her-top-priority/"
+    "t": "What cybersecurity expert doing to prepare for digital doomsday...",
+    "u": "https://www.washingtonpost.com/nation/2026/12/03/what-cybersecurity-expert-is-doing-prepare-digital-doomsday/"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "nytimes.com",
-    "t": "USA Sank Their Boat. Here's Their Story...",
-    "u": "https://www.nytimes.com/2026/12/01/world/americas/us-boat-strikes-conquista-2-ecuador.html?unlocked_article_code=1.UlE.eeEt.fBt-80JaljEp&smid=url-share"
+    "s": "washingtonpost.com",
+    "t": "Appeals court clears way for Fort Hood shooter's execution by firing squad...",
+    "u": "https://www.washingtonpost.com/politics/2026/12/02/appeals-court-clears-way-fort-hood-shooters-execution-by-firing-squad/"
    },
    {
     "f": "Column 1",
     "p": null,
     "s": "mediaite.com",
-    "t": "Rogan Declares: Done Having Politicians on Show... 'Dirty Business'...",
-    "u": "https://www.mediaite.com/media/podcasts/joe-rogan-declares-hes-done-with-having-politician-on-his-show-its-a-dirty-business/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "studyfinds.com",
-    "t": "American Churches Closing At Record Rates...",
-    "u": "https://studyfinds.com/churches-closing-record-rates-congregations-choosing-good-death/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "nationalpost.com",
-    "t": "Death of all-you-can-eat buffets...",
-    "u": "https://nationalpost.com/modern-life/death-of-all-you-can-eat-buffets/"
+    "t": "HEGSETH CHOP?",
+    "u": "https://www.mediaite.com/politics/trump-reportedly-eyeing-replacements-for-pete-hegseth-its-a-matter-of-when/"
    },
    {
     "f": "Column 1",
     "p": null,
     "s": "telegraph.co.uk",
-    "t": "Men who EXCEED weekly alcohol limit live LONGER than light drinkers...",
-    "u": "https://www.telegraph.co.uk/news/2026/11/30/men-exceed-weekly-alcohol-limit-live-longer-light-drinkers/"
+    "t": "DESANTIS REPLACE?",
+    "u": "https://www.telegraph.co.uk/world-news/2026/12/03/trump-explores-hegseth-replacements/"
    },
    {
-    "f": "Column 2",
-    "p": null,
-    "s": "finance.yahoo.com",
-    "t": "USA POPULATION TO DECLINE FIRST TIME IN HISTORY...",
-    "u": "https://finance.yahoo.com/economy/articles/us-population-poised-historic-decline-110000703.html"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "mediaite.com",
-    "t": "REPORT: HUANG 'HAS NOT BEEN FORTHCOMING' IN CLOSED-DOOR MEETINGS ON HILL...",
-    "u": "https://www.mediaite.com/media/news/jensen-huang-hasnt-been-forthcoming-in-closed-door-meetings-with-members-of-congress-report/"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "newrepublic.com",
-    "t": "COVER-UP? Republicans Block Intel Leaders From Attending...",
-    "u": "https://newrepublic.com/post/218421"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "semafor.com",
-    "t": "White House Eyes Stake in Company...",
-    "u": "https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang"
-   },
-   {
-    "f": "Column 2",
+    "f": "Column 1",
     "p": null,
     "s": "nytimes.com",
-    "t": "NYT: NVIDIA Ignored Warnings as Chinese Chip Smuggling Fears Rose...",
-    "u": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html?unlocked_article_code=1.UlE.mx9E.nO6GIHXA31CW&smid=url-share"
+    "t": "Fighting With Iran Escalates Despite Claims of Calm...",
+    "u": "https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html?unlocked_article_code=1.U1E.Rq4g.bh8vKb10PwpW&smid=url-share"
    },
    {
-    "f": "Column 2",
+    "f": "Column 1",
     "p": null,
-    "s": "politico.com",
-    "t": "Lutnick 'no longer willing to appear' in Senate...",
-    "u": "https://www.politico.com/live-updates/2026/12/01/congress/republican-senate-lutnick-banking-hearing-01186988"
+    "s": "sg.news.yahoo.com",
+    "t": "Attack hits heart of Saudi capital for first time in war...",
+    "u": "https://sg.news.yahoo.com/attack-hits-heart-saudi-capital-112339966.html"
    },
    {
-    "f": "Column 2",
+    "f": "Column 1",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu...",
+    "u": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html?unlocked_article_code=1.VFE.h7Nt.PpRkqWl_uD84&smid=url-share"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "tracreports.org",
+    "t": "Immigration Removals Fall During Second Trump Administration; LOWER THAN BIDEN...",
+    "u": "https://tracreports.org/reports/783/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "alexjoneslive.com",
+    "t": "Only fraction of claimed...",
+    "u": "https://www.alexjoneslive.com/2026/12/02/exclusive-trump-admin-can-only-account-for-a-fraction-of-deportations-reported-for-2025/"
+   },
+   {
+    "f": "Column 1",
     "p": null,
     "s": "wsj.com",
-    "t": "Rubio Navigates Scandal as Both China Hawk and Trump Loyalist...",
-    "u": "https://www.wsj.com/politics/policy/rubio-navigates-nvidia-scandal-as-both-china-hawk-and-trump-loyalist-e7ae295e"
+    "t": "Employer Layoff Plans Surge...",
+    "u": "https://www.wsj.com/economy/jobs/u-s-employer-layoff-plans-surged-in-november-challenger-says-700959f9"
    },
    {
-    "f": "Column 2",
+    "f": "Column 1",
+    "p": null,
+    "s": "archive.is",
+    "t": "PALANTIR chief's tax residency in Liechtenstein draws scrutiny...",
+    "u": "https://archive.is/3WD8S"
+   },
+   {
+    "f": "Column 1",
     "p": null,
     "s": "wsj.com",
-    "t": "Bond Market Flashing New Warning on AI...",
-    "u": "https://www.wsj.com/finance/investing/the-bond-market-is-flashing-a-new-warning-on-ai-dc4572d0"
+    "t": "Paris Hilton's Next Act: Building Her Own Hotel Empire...",
+    "u": "https://www.wsj.com/style/fashion/paris-hilton-hotel-company-human-in-kind-edf29796"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "wsj.com",
+    "t": "Meet 'Super Boomers' Chasing Extreme Pursuits In Retirement...",
+    "u": "https://www.wsj.com/lifestyle/careers/meet-the-super-boomers-who-are-chasing-extreme-pursuits-in-retirement-04397b11"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "msn.com",
-    "t": "Macron tells Trump 'not to interfere' in French election...",
-    "u": "https://www.msn.com/en-us/news/other/ar-AA2izjtI"
+    "s": "usatoday.com",
+    "t": "He infiltrated white supremacist group. Now, he's talking...",
+    "u": "https://www.usatoday.com/story/news/nation/2026/12/03/patriot-front-white-supremacist-infiltrator/93018492007/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "telegraph.co.uk",
+    "t": "Covid-style social distancing INCREASES risk of catching infections...",
+    "u": "https://www.telegraph.co.uk/news/2026/12/02/queuing-2m-apart-increases-risk-of-catching-infection/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "telegraph.co.uk",
+    "t": "World's last remaining unspoilt paradise?",
+    "u": "https://www.telegraph.co.uk/travel/advice/last-unspoilt-paradise/"
    },
    {
     "f": "Column 2",
     "p": null,
     "s": "washingtonpost.com",
-    "t": "As Estonia closes border, Russians see new Iron Curtain...",
-    "u": "https://www.washingtonpost.com/world/2026/12/01/estonia-closes-border-some-russians-see-new-iron-curtain/"
+    "t": "As ocean warms, these sharks are moving north...",
+    "u": "https://www.washingtonpost.com/climate-environment/2026/12/03/ocean-warms-these-sharks-are-moving-north/"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "telegraph.co.uk",
-    "t": "British ambassador's Kyiv home hit by shrapnel...",
-    "u": "https://www.telegraph.co.uk/news/2026/12/01/russian-attack-kyiv-british-ambassador/"
+    "s": "axios.com",
+    "t": "American officials: Moon is national security priority...",
+    "u": "https://www.axios.com/2026/12/03/us-officials-cislunar-moon-national-security"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "dailystar.co.uk",
-    "t": "Biotech firm 'resurrects' two more dire wolf puppies in extinction reversal bid...",
-    "u": "https://www.dailystar.co.uk/news/latest-news/biotech-firm-resurrects-two-more-37935244"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "wsj.com",
-    "t": "The Unimaginable Life of Huda Abdi, the Doctor With 215,000 Patients...",
-    "u": "https://www.wsj.com/world/africa/doctor-dadaab-refugee-camp-kenya-93ca2d23"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "futurism.com",
-    "t": "Scientists Find New Evidence of Enormous Tunnels Under Surface of Moon...",
-    "u": "https://futurism.com/space/scientists-evidence-enormous-tunnels-moon"
+    "s": "dailymail.com",
+    "t": "Scientists discover mysterious structure beneath ancient Egyptian city...",
+    "u": "https://www.dailymail.com/sciencetech/article-16341581/Hill-Pharaohs-structure-ancient-Egyptian-city.html"
    }
   ]
  },
- "fetched_at": "2026-12-02T10:17:50+00:00"
+ "fetched_at": "2026-12-03T14:38:11+00:00"
 }
