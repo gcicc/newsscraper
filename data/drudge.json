@@ -5,135 +5,184 @@
    {
     "f": "Top left",
     "p": null,
-    "s": "yahoo.com",
-    "t": "JENSEN BOMBS IN SENATE HEARING...",
-    "u": "https://www.yahoo.com/news/politics/articles/jensen-huang-bombs-senate-202221038.html"
+    "s": "nypost.com",
+    "t": "BOLTON JAILED...",
+    "u": "https://nypost.com/2026/12/04/us-news/john-bolton-sentenced-to-six-months-in-prison-in-classified-documents-case"
    },
    {
     "f": "Top left",
+    "p": null,
+    "s": "the-sun.com",
+    "t": "6 MONTHS... Begged judge for freedom... Lawyer claimed assassination risk...",
+    "u": "https://www.the-sun.com/news/17399132"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "marketwatch.com",
+    "t": "FUNNY MONEY",
+    "u": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "wsj.com",
+    "t": "THE DON SEES 'NOTHING CRIMINAL'",
+    "u": "https://www.wsj.com/politics/policy/trump-defends-nvidias-jensen-huang-after-rocky-senate-hearing-a44e4d31"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "google.com",
+    "t": "MORE NVDA STOCK SPIRAL",
+    "u": "https://www.google.com/search?q=NVIDIA+stock&oq=NVIDIA"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "marketscreener.com",
+    "t": "ORACLE ENTERS DANGER ZONE!",
+    "u": "https://www.marketscreener.com/news/oracle-s-five-year-cds-widens-to-new-peak-bond-yield-hits-record-high-ce7851d2dc8bf524"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "cnbc.com",
+    "t": "NOVEMBER JOBS FALL BY 6,000...",
+    "u": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "nbcnews.com",
+    "t": "PAYCHECKS LAG INFLATION...",
+    "u": "https://www.nbcnews.com/business/economy/november-jobs-report-contraction-rcna612790"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "goodmorningamerica.com",
+    "t": "Americans selling old items to pay for Christmas presents...",
+    "u": "https://www.goodmorningamerica.com/family/story/americans-selling-items-pay-christmas-presents-138664766"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "cnbc.com",
+    "t": "Bitcoin drops below $50,000 on fears AI will crack encryption...",
+    "u": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "independent.co.uk",
+    "t": "Canadian snowbirds are rethinking their US winter migration...",
+    "u": "https://www.independent.co.uk/news/world/americas/us-politics/canadian-snowbirds-us-winter-migration-trump-b3096456.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "msn.com",
+    "t": "Mystery crisis rocks Putin's top secret nuke complex...",
+    "u": "https://www.msn.com/en-us/news/other/mystery-crisis-rocks-vladimir-putin-s-top-secret-nuke-complex/ar-AA2iQOHW"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "the-sun.com",
+    "t": "Five killed in explosion...",
+    "u": "https://www.the-sun.com/news/17397908/putin-secret-nuclear-complex-chaos/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "wsj.com",
+    "t": "Moscow Threatens West Over Call UK and France Say Didn't Happen...",
+    "u": "https://www.wsj.com/world/russia/moscow-threatens-the-west-over-a-call-the-u-k-and-france-say-didnt-happen-2fdfb24c"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "france24.com",
+    "t": "Photo reveals STARLINK equipment in ranks of Iran Revolutionary Guards...",
+    "u": "https://www.france24.com/en/middle-east/20261204-iran-revolutionary-guards-irgc-starlink-military-use"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "wsj.com",
+    "t": "The 48 Hours When Future Hung in Balance...",
+    "u": "https://www.wsj.com/world/middle-east/iran-48-hours-protests-crackdown-40ecc6ef"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "theatlantic.com",
+    "t": "Trump's New Foil... Garcia vows to hold president accountable...",
+    "u": "https://www.theatlantic.com/politics/2026/12/robert-garcia-democrat-oversight-trump/689646/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "Eric Creates New Venture Fund, Promising 'Special Access' to Deals...",
+    "u": "https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html?unlocked_article_code=1.VVE.azel.2gkKZco8qJ26&smid=url-share"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "washingtonpost.com",
+    "t": "Hegseth former chief of staff implores him to call it quits...",
+    "u": "https://www.washingtonpost.com/national-security/2026/12/04/hegseths-former-chief-staff-implores-him-call-it-quits/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "barrons.com",
+    "t": "Humanoid Seeks To Win Over Skeptical New Yorkers...",
+    "u": "https://www.barrons.com/news/humanoid-ai-robot-seeks-to-win-over-skeptical-new-yorkers-80efd631"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "studyfinds.com",
+    "t": "SURVEY: 1 In 5 Parents Will NEVER Allow Their Kids To Play Outside Alone...",
+    "u": "https://studyfinds.com/one-in-five-parents-no-solo-outdoor-play/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "yahoo.com",
+    "t": "China fires satellite weapon at missile in unprecedented space test...",
+    "u": "https://www.yahoo.com/news/us/articles/exclusive-china-fired-satellite-weapon-165517602.html"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "ew.com",
+    "t": "MAGA QUEEN STARS IN 'DRAG RACE'... SHE VOTED FOR TRUMP!",
+    "u": "https://ew.com/rupaus-drag-race-season-19-queen-tammy-fay-carrington-voted-donald-trump-exclusive-12296076"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "yahoo.com",
+    "t": "HUANG BOMBS IN SENATE HEARING...",
+    "u": "https://www.yahoo.com/news/politics/articles/jensen-huang-bombs-senate-202221038.html"
+   },
+   {
+    "f": "Column 1",
     "p": null,
     "s": "marketwatch.com",
     "t": "WASHINGTON PROBLEMS JUST BEGINNING...",
     "u": "https://www.marketwatch.com/story/congress-is-fired-up-about-nvidia-jensen-huangs-washington-problems-are-just-beginning-3df0e255"
    },
    {
-    "f": "Top left",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "TOO CORRUPT EVEN FOR THE DON?",
-    "u": "https://www.nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html?unlocked_article_code=1.VFE.bYrw.kS4g_ltnc4SF&smid=url-share"
-   },
-   {
-    "f": "Top left",
-    "p": null,
-    "s": "cnbc.com",
-    "t": "REPORT: NVIDIA CHIPS LINKED TO IRANIAN ATTACKS ON U.S. BASES...",
-    "u": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
-   },
-   {
-    "f": "Top left",
+    "f": "Column 1",
     "p": null,
     "s": "mediaite.com",
-    "t": "Elizabeth Warren Scorches CEO...",
-    "u": "https://www.mediaite.com/media/news/you-are-under-oath-warren-warns-huang-repeatedly-in-heated-exchange-on-nvidia-chip-sales/"
-   },
-   {
-    "f": "Top left",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "Republicans join in...",
-    "u": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html?unlocked_article_code=1.VFE.UHku.TxLLzkUD5906&smid=url-share"
-   },
-   {
-    "f": "Top left",
-    "p": null,
-    "s": "washingtonpost.com",
-    "t": "... And where is Alice Huang?",
-    "u": "https://www.washingtonpost.com/world/2026/12/03/where-world-is-alice-huang/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "ew.com",
-    "t": "MAGA QUEEN STARS IN 'DRAG RACE' SHE VOTED FOR TRUMP!",
-    "u": "https://ew.com/rupaus-drag-race-season-19-queen-tammy-fay-carrington-voted-donald-trump-exclusive-12296076"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "dailymail.com",
-    "t": "Fury as whites-only pagan church opens fifth location in Ohio... Worships Viking, Germanic gods...",
-    "u": "https://www.dailymail.com/news/article-16338987/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "barrons.com",
-    "t": "Jared Sues Over Book Alleging Foreign Profiteering...",
-    "u": "https://www.barrons.com/news/kushner-sues-over-book-s-claim-he-controlled-corrupt-slush-fund-63e13fca"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "nypost.com",
-    "t": "Seeks hundreds of millions in damages... MORE",
-    "u": "https://nypost.com/2026/12/03/us-news/jared-kushner-files-multi-million-dollar-defamation-suit-against-author-of-book-claiming-he-oversaw-secret-saudi-slush-fund/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "barrons.com",
-    "t": "Humanoid Robot Seeks To Win Over Skeptical New Yorkers...",
-    "u": "https://www.barrons.com/news/humanoid-ai-robot-seeks-to-win-over-skeptical-new-yorkers-80efd631"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "cbsnews.com",
-    "t": "DELTA 'tech disruption' causes more flight delays...",
-    "u": "https://www.cbsnews.com/atlanta/news/delta-air-lines-technology-disruption-causes-early-morning-flight-delays/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "cbc.ca",
-    "t": "DOORDASH hacked in AI-assisted cyber breach...",
-    "u": "https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "washingtonpost.com",
-    "t": "Experts prep for digital doomsday...",
-    "u": "https://www.washingtonpost.com/nation/2026/12/03/what-cybersecurity-expert-is-doing-prepare-digital-doomsday/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "variety.com",
-    "t": "'DUNE: PART THREE': First Reactions...",
-    "u": "https://variety.com/2026/film/news/dune-3-first-reactions-chalamet-zendaya-villeneuve-1236961067/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "thewrap.com",
-    "t": "'Epic'...",
-    "u": "https://www.thewrap.com/creative-content/movies/dune-part-3-reviews-world-premiere-reactions/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "yahoo.com",
-    "t": "President's Gold-Filled Oval Office Makeover Comes With 8-Figure Price Tag...",
-    "u": "https://www.yahoo.com/news/politics/articles/donald-trump-gold-filled-oval-083048097.html"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "cbsnews.com",
-    "t": "63 more pardon$, commutation$...",
-    "u": "https://www.cbsnews.com/news/trump-to-announce-new-pardons/"
+    "t": "REPORT: NVIDIA CHIEF HAD ACCESS TO NUKE SECRETS...",
+    "u": "https://www.mediaite.com/politics/jensen-huang-reportedly-has-access-to-u-s-nuclear-secrets/"
    },
    {
     "f": "Column 1",
@@ -145,86 +194,51 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "barrons.com",
-    "t": "Record El Nino Fuels Extremes As Global Heat Rises...",
-    "u": "https://www.barrons.com/news/record-el-nino-fuels-extremes-as-global-heat-rises-20baf963"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "barrons.com",
-    "t": "France Hottest Year...",
-    "u": "https://www.barrons.com/news/france-logs-its-hottest-year-on-record-in-2026-ef1d91cf"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "yahoo.com",
-    "t": "Shipwreck provides unexpected windfall for crisis-hit Cubans...",
-    "u": "https://www.yahoo.com/news/world/articles/shipwreck-provides-unexpected-windfall-crisis-223933894.html"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "mediaite.com",
-    "t": "HEGSETH CHOP?",
-    "u": "https://www.mediaite.com/politics/trump-reportedly-eyeing-replacements-for-pete-hegseth-its-a-matter-of-when/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "Fighting With Iran Escalating Despite Claims of Calm...",
-    "u": "https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html?unlocked_article_code=1.U1E.Rq4g.bh8vKb10PwpW&smid=url-share"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "cbsnews.com",
-    "t": "Claims more tankers hitting sea mines in Hormuz despite U.S. military protection...",
-    "u": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "sg.news.yahoo.com",
-    "t": "Attack hits heart of Saudi capital for first time in war...",
-    "u": "https://sg.news.yahoo.com/attack-hits-heart-saudi-capital-112339966.html"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "BYE, BIBI: Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu...",
-    "u": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html?unlocked_article_code=1.VFE.h7Nt.PpRkqWl_uD84&smid=url-share"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
     "s": "archive.is",
-    "t": "America's super-rich are on the move. Destination: Nashville!",
+    "t": "America's super-rich on move. Destination: Nashville...",
     "u": "https://archive.is/eVuAn"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "wsj.com",
-    "t": "Paris Hilton's Next Act: Building Her Own Hotel Empire...",
-    "u": "https://www.wsj.com/style/fashion/paris-hilton-hotel-company-human-in-kind-edf29796"
+    "s": "nytimes.com",
+    "t": "Antigovt Leaflets Fall From Sky in Havana, Stoking Tensions...",
+    "u": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html?unlocked_article_code=1.VVE.W3lp.QGB4oYrM7_wh&smid=url-share"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "wsj.com",
-    "t": "Meet 'Super Boomers' Chasing Extreme Pursuits In Retirement...",
-    "u": "https://www.wsj.com/lifestyle/careers/meet-the-super-boomers-who-are-chasing-extreme-pursuits-in-retirement-04397b11"
+    "s": "telegraph.co.uk",
+    "t": "Meloni and Le Pen mull truce to reshape Europe...",
+    "u": "https://www.telegraph.co.uk/world-news/2026/12/04/meloni-and-le-pen-mull-truce-to-reshape-europe/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "france24.com",
+    "t": "Eisenkot promises new Israel government next week, rejecting Netanyahu...",
+    "u": "https://www.france24.com/en/live-news/20261204-eisenkot-promises-new-israel-government-next-week-rejecting-netanyahu"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "apnews.com",
+    "t": "In Jesus' hometown, shrinking Christian community hopes for better future...",
+    "u": "https://apnews.com/article/israel-palestinian-christian-christmas-elections-netanyahu-0d150e4a0bbbe0ef58ebe121b31a42ff"
    },
    {
     "f": "Column 2",
     "p": null,
     "s": "washingtonpost.com",
-    "t": "As ocean warms, sharks move north...",
-    "u": "https://www.washingtonpost.com/climate-environment/2026/12/03/ocean-warms-these-sharks-are-moving-north/"
+    "t": "Anti-mosque incidents in USA have doubled since 2025, rights group says...",
+    "u": "https://www.washingtonpost.com/nation/2026/12/04/anti-mosque-incidents-us-have-doubled-since-2025-rights-group-says/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "thehill.com",
+    "t": "Harry kept choosing Meghan up to now. So why is he moving back to Britain?",
+    "u": "https://thehill.com/opinion/international/6257769-royal-marriage-statistics-probability/"
    },
    {
     "f": "Column 2",
@@ -243,60 +257,46 @@
    {
     "f": "Column 2",
     "p": null,
-    "s": "gizmodo.com",
-    "t": "China rules to stop people falling in love with robots...",
-    "u": "https://gizmodo.com/china-really-doesnt-want-people-to-fall-in-love-with-humanoid-robots-2000848559"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "Prepping Goes Mainstream...",
-    "u": "https://www.nytimes.com/2026/12/03/world/prepping-mainstream-jensen-huang.html?unlocked_article_code=1.VFE.oQv9.EtMLZET317b3&smid=url-share"
+    "s": "theguardian.com",
+    "t": "Chained monkeys filmed picking coconuts prompts calls for Thai canned milk ban...",
+    "u": "https://www.theguardian.com/world/2026/dec/04/monkey-labour-peta-consumer-ban-thai-canned-coconut-milk"
    },
    {
     "f": "Column 2",
     "p": null,
     "s": "the-independent.com",
-    "t": "Mask mandates returning in USA as flu cases surge...",
+    "t": "Mask mandates returning as flu cases surge...",
     "u": "https://www.the-independent.com/b3096419.html"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "usatoday.com",
-    "t": "He infiltrated white supremacist group. Now, he's talking...",
-    "u": "https://www.usatoday.com/story/news/nation/2026/12/03/93018492007/"
+    "s": "telegraph.co.uk",
+    "t": "Inside 'world's greatest hotel'...",
+    "u": "https://www.telegraph.co.uk/travel/hotels/worlds-greatest-hotel-experts/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "nypost.com",
+    "t": "Rise of the 'luxury trip': People spending thousands to take psychedelics at high-end resorts...",
+    "u": "https://nypost.com/2026/12/04/health/people-are-spending-big-to-take-psychedelics-at-high-end-resorts/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "washingtonpost.com",
+    "t": "Scientists may have found walking 'sweet spot' for longevity...",
+    "u": "https://www.washingtonpost.com/wellness/2026/12/04/scientists-may-have-found-walking-sweet-spot-longevity/"
    },
    {
     "f": "Column 2",
     "p": null,
     "s": "telegraph.co.uk",
-    "t": "World's last remaining unspoilt paradise?",
-    "u": "https://www.telegraph.co.uk/travel/advice/last-unspoilt-paradise/"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "propublica.org",
-    "t": "He Lost Everything Betting on Sports -- Except VIP Perks at DRAFTKINGS...",
-    "u": "https://www.propublica.org/article/sports-betting-draftkings-fanduel-addiction-profile"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "axios.com",
-    "t": "American officials: Moon is national security priority...",
-    "u": "https://www.axios.com/2026/12/03/us-officials-cislunar-moon-national-security"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "dailymail.com",
-    "t": "Scientists discover mysterious structure beneath ancient Egyptian city...",
-    "u": "https://www.dailymail.com/sciencetech/article-16341581"
+    "t": "The three decades our health declines fastest (and how to slow it down)...",
+    "u": "https://www.telegraph.co.uk/health-fitness/conditions/ageing/three-key-ages-health-decline/"
    }
   ]
  },
- "fetched_at": "2026-12-04T08:53:37+00:00"
+ "fetched_at": "2026-12-04T18:46:48+00:00"
 }
