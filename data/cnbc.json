@@ -3,6 +3,41 @@
   "failed_feeds": {},
   "items": [
    {
+    "f": "Top News",
+    "p": "2026-12-05T12:15:49+00:00",
+    "s": null,
+    "t": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+    "u": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-05T12:01:15+00:00",
+    "s": null,
+    "t": "Trump names Michael Waltz as White House press secretary",
+    "u": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-05T12:00:01+00:00",
+    "s": null,
+    "t": "Jensen Huang\u2019s drubbing in Washington has open-source AI developers on edge",
+    "u": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-05T06:00:01+00:00",
+    "s": null,
+    "t": "China has the world\u2019s highest carbon emissions. It\u2019s also the world's biggest exporter of green technology \u2014 by miles",
+    "u": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-05T06:00:01+00:00",
+    "s": null,
+    "t": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
+    "u": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html"
+   },
+   {
     "f": "Health & Science",
     "p": "2026-12-05T00:25:32+00:00",
     "s": null,
@@ -17,13 +52,6 @@
     "u": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
    },
    {
-    "f": "Top News",
-    "p": "2026-12-04T23:34:48+00:00",
-    "s": null,
-    "t": "Vanguard developing target-date fund with private assets for 401(k) savers",
-    "u": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html"
-   },
-   {
     "f": "Tech",
     "p": "2026-12-04T22:51:45+00:00",
     "s": null,
@@ -31,7 +59,7 @@
     "u": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-04T22:49:55+00:00",
     "s": null,
     "t": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
@@ -172,20 +200,6 @@
    },
    {
     "f": "Top News",
-    "p": "2026-12-04T18:21:51+00:00",
-    "s": null,
-    "t": "Connecticut attorney general asks Yale to disclose prediction market ties",
-    "u": "https://www.cnbc.com/2026/12/04/yale-university-asked-to-disclose-prediction-market-ties-.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-04T17:53:54+00:00",
-    "s": null,
-    "t": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
-    "u": "https://www.cnbc.com/2026/12/04/schwab-fidelity-long-short-accounts-tax-trading.html"
-   },
-   {
-    "f": "Top News",
     "p": "2026-12-04T17:38:35+00:00",
     "s": null,
     "t": "How cryptography guards what matters most: Visualization",
@@ -248,7 +262,7 @@
     "u": "https://www.cnbc.com/2026/09/29/2027-cnbc-changemakers-nominate-leader-women-transforming-business.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-04T13:58:13+00:00",
     "s": null,
     "t": "The cyber industry\u2019s 'open secret': AI attacks are overwhelming the firms meant to stop them",
@@ -438,13 +452,6 @@
    },
    {
     "f": "Tech",
-    "p": "2026-12-03T21:48:58+00:00",
-    "s": null,
-    "t": "Michael Saylor\u2019s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
-    "u": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html"
-   },
-   {
-    "f": "Tech",
     "p": "2026-12-03T21:40:08+00:00",
     "s": null,
     "t": "Anthropic rises 8%, closing above $111.50 debut price",
@@ -493,7 +500,7 @@
     "u": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
    },
    {
-    "f": "Tech",
+    "f": "Autos",
     "p": "2026-12-03T19:55:57+00:00",
     "s": null,
     "t": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
@@ -556,25 +563,11 @@
     "u": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
    },
    {
-    "f": "International",
-    "p": "2026-12-03T14:48:20+00:00",
-    "s": null,
-    "t": "How the U.S. crackdown on China is reshaping the market for Nvidia\u2019s chips",
-    "u": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html"
-   },
-   {
     "f": "Politics",
     "p": "2026-12-03T14:33:06+00:00",
     "s": null,
     "t": "Jensen Huang accused of \u2018willful blindness\u2019 by lawmaker as another says he admitted Nvidia chips were smuggled to China",
     "u": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-12-03T14:26:27+00:00",
-    "s": null,
-    "t": "Nvidia\u2019s Jensen Huang says he didn\u2019t believe Alice Huang was a Chinese spy",
-    "u": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
    },
    {
     "f": "Earnings",
@@ -673,13 +666,6 @@
     "s": null,
     "t": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
     "u": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html"
-   },
-   {
-    "f": "U.S.",
-    "p": "2026-12-02T21:05:01+00:00",
-    "s": null,
-    "t": "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
-    "u": "https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html"
    },
    {
     "f": "Energy",
@@ -1187,13 +1173,6 @@
    },
    {
     "f": "Energy",
-    "p": "2026-11-26T09:16:39+00:00",
-    "s": null,
-    "t": "Quantum computing\u2019s first real-world payoff may come in energy, not drug discovery",
-    "u": "https://www.cnbc.com/2026/11/22/quantum-computing-energy-applications.html"
-   },
-   {
-    "f": "Energy",
     "p": "2026-11-26T08:59:11+00:00",
     "s": null,
     "t": "Latin America has the copper and energy the AI build-out needs. Infrastructure is the test",
@@ -1478,13 +1457,6 @@
     "s": null,
     "t": "Yemen's Houthis claim attacks on Saudi oil refinery as Trump warns of new strikes next year",
     "u": "https://www.cnbc.com/2026/11/23/trump-iran-war-hormuz-saudi-.html"
-   },
-   {
-    "f": "Energy",
-    "p": "2026-11-22T13:25:47+00:00",
-    "s": null,
-    "t": "Saudi Arabia, Bahrain report new attacks as Iran says it remains open to a deal with U.S.",
-    "u": "https://www.cnbc.com/2026/11/22/saudi-houthi-bahrain-iran-attacks-araghchi-talks.html"
    },
    {
     "f": "Business",
@@ -2650,5 +2622,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-05T02:18:05+00:00"
+ "fetched_at": "2026-12-05T12:59:25+00:00"
 }
