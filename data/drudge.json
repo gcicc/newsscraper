@@ -3,46 +3,39 @@
   "failed_feeds": {},
   "items": [
    {
-    "f": "Main splash",
+    "f": "Top left",
     "p": null,
-    "s": "marketwatch.com",
-    "t": "FUNNY MONEY",
-    "u": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f"
+    "s": "mediaite.com",
+    "t": "Maddow Applauds Republicans and Democrats for Bipartisan 'Christmas Miracle'... 'Feel Like I'm Going to Burst Into Flames!'",
+    "u": "https://www.mediaite.com/media/tv/rachel-maddow-applauds-republicans-and-democrats-for-bipartisan-christmas-miracle-in-first-cnn-appearance-in-20-years/"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "wsj.com",
-    "t": "NVDA ACCOUNTING ALARM",
-    "u": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645"
+    "s": "nytimes.com",
+    "t": "POLARIZATION FADING? MAGA ERA EXHAUSTION",
+    "u": "https://www.nytimes.com/2026/12/05/us/politics/grass-roots-politics.html?unlocked_article_code=1.VlE.YD8n.VXSMdiKZrXZz&smid=url-share"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "cnbc.com",
-    "t": "MORE STOCK SPIRAL",
-    "u": "https://www.cnbc.com/quotes/NVDA"
+    "s": "washingtonpost.com",
+    "t": "Man in critical condition after shooting by ICE officer in San Antonio...",
+    "u": "https://www.washingtonpost.com/immigration/2026/12/04/man-critical-condition-after-shooting-by-ice-officer-san-antonio/"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "msn.com",
-    "t": "ORACLE ENTERS DANGER ZONE",
-    "u": "https://www.msn.com/en-ca/news/other/oracles-five-year-cds-widens-to-new-peak-bond-yield-hits-record-high/ar-AA2iS9rZ"
+    "s": "telegraph.co.uk",
+    "t": "Ex-adviser sacked for leaking war plans named press secretary...",
+    "u": "https://www.telegraph.co.uk/us/politics/2026/12/05/trump-picks-mike-waltz-un-ambassador-press-secretary/"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "youtube.com",
-    "t": "ZITRON: AI BUILT ON LIES",
-    "u": "https://www.youtube.com/watch?v=mynUNfY875Y"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "marketscreener.com",
-    "t": "TRUMP MEDIA GETS MARGIN CALL",
-    "u": "https://www.marketscreener.com/news/trump-media-transfers-25-million-to-cover-blockchain-com-margin-call-source-says-ce7851d2df81fe26"
+    "s": "nytimes.com",
+    "t": "Antigovernment Leaflets Fall From Sky in Havana, Stoking Tensions...",
+    "u": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html?unlocked_article_code=1.VVE.W3lp.QGB4oYrM7_wh&smid=url-share"
    },
    {
     "f": "Main splash",
@@ -54,284 +47,207 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "cnbc.com",
-    "t": "NOVEMBER JOBS FALL BY 6,000...",
-    "u": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "nbcnews.com",
-    "t": "PAYCHECKS LAG INFLATION...",
-    "u": "https://www.nbcnews.com/business/rcna612790"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "goodmorningamerica.com",
-    "t": "Americans selling old items to pay for Christmas presents...",
-    "u": "https://www.goodmorningamerica.com/family/story/americans-selling-items-pay-christmas-presents-138664766"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "independent.co.uk",
-    "t": "Canadian snowbirds are rethinking their US winter migration...",
-    "u": "https://www.independent.co.uk/b3096456.html"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "msn.com",
-    "t": "Mystery crisis rocks Putin's top secret nuke complex...",
-    "u": "https://www.msn.com/en-us/news/other/ar-AA2iQOHW"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "the-sun.com",
-    "t": "Five killed in explosion...",
-    "u": "https://www.the-sun.com/news/17397908"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "the-sun.com",
-    "t": "Fears of cover-up with Chernobyl-style blackout...",
-    "u": "https://www.the-sun.com/news/17400726"
+    "s": "apnews.com",
+    "t": "Ukrainian soldier lost eyes, hands and much of face. His wife wants world to see...",
+    "u": "https://apnews.com/article/russia-ukraine-war-veterans-rehabilitation-wounded-soldiers-2cf5d02946b1531396bca68ab635b82d"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "wsj.com",
-    "t": "F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat...",
+    "t": "F-16 Goes Down Near Iran...",
     "u": "https://www.wsj.com/world/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "france24.com",
-    "t": "Photo reveals STARLINK equipment in ranks of Revolutionary Guards...",
+    "t": "Photo reveals STARLINK equipment in ranks of Guards...",
     "u": "https://www.france24.com/en/middle-east/20261204-iran-revolutionary-guards-irgc-starlink-military-use"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "archive.is",
-    "t": "USA Eyes Bailout -- for Data Centers in El Salvador, Turkey...",
-    "u": "https://archive.is/hpVwD"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "theatlantic.com",
-    "t": "Trump's New Foil... Garcia vows to hold president accountable...",
-    "u": "https://www.theatlantic.com/politics/2026/12/robert-garcia-democrat-oversight-trump/689646/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "Eric Creates New Venture Fund, Promising 'Special Access' to Deals...",
-    "u": "https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html?unlocked_article_code=1.VVE.azel.2gkKZco8qJ26&smid=url-share"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "propublica.org",
-    "t": "REPORT: Don Jr-linked firm didn't meet requirement for govt contract. It got $35 million...",
-    "u": "https://www.propublica.org/article/vulcan-elements-donald-trump-jr-government-payment"
+    "s": "ndtv.com",
+    "t": "Musk's father Errol hospitalized in Rome after suspected mini-stroke...",
+    "u": "https://www.ndtv.com/world-news/elon-musks-father-errol-hospitalised-in-rome-after-suspected-mini-stroke-12422584"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "washingtonpost.com",
-    "t": "Hegseth former chief of staff implores him to call it quits...",
-    "u": "https://www.washingtonpost.com/national-security/2026/12/04/hegseths-former-chief-staff-implores-him-call-it-quits/"
+    "t": "CDC issues long-awaited measles alert as outbreaks widen...",
+    "u": "https://www.washingtonpost.com/health/2026/12/05/cdc-issues-long-awaited-measles-alert-outbreaks-widen/"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "nypost.com",
-    "t": "SHOCK: NYC chef dies from vicious subway stomping... Teens expected to face murder charges...",
-    "u": "https://nypost.com/2026/12/04/us-news/nyc-chef-dies-from-vicious-subway-stomping-teens-expected-to-face-murder-charges/"
+    "s": "nytimes.com",
+    "t": "Facing Younger Challenger, Maxine Waters, 88, Pushes to Keep Her Post...",
+    "u": "https://www.nytimes.com/2026/12/05/us/politics/maxine-waters-house-of-representatives.html?unlocked_article_code=1.VlE.xP1Z.HrCZkA40lgWF&smid=url-share"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "studyfinds.com",
-    "t": "SURVEY: 1 In 5 Parents Will NEVER Allow Their Kids To Play Outside Alone...",
-    "u": "https://studyfinds.com/one-in-five-parents-no-solo-outdoor-play/"
+    "s": "wsj.com",
+    "t": "University Cut Ties With Greek Life. The Frats Went Rogue...",
+    "u": "https://www.wsj.com/us-news/education/greek-life-zombie-frats-af797f2b"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "futurism.com",
+    "t": "Scientists Puzzled to Find Evidence Weed Smokers Significantly More Mentally Sharp...",
+    "u": "https://futurism.com/health-medicine/weed-heals-brain"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "yahoo.com",
-    "t": "China fires satellite weapon at missile in unprecedented space test...",
-    "u": "https://www.yahoo.com/news/us/articles/exclusive-china-fired-satellite-weapon-165517602.html"
+    "s": "cnbc.com",
+    "t": "Bitcoin cut in half in month from encryption fears...",
+    "u": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "cbsnews.com",
-    "t": "Beijing military equipment spending surges past Pentagon's...",
-    "u": "https://www.cbsnews.com/news/china-military-spending-report/"
+    "s": "marketwatch.com",
+    "t": "FUNNY MONEY...",
+    "u": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "nytimes.com",
-    "t": "Hacked Several U.S. Agencies -- Aided by AI...",
-    "u": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html?unlocked_article_code=1.VVE.TbIu.HDVfe6MlwUJY&smid=url-share"
+    "s": "msn.com",
+    "t": "ORACLE ENTERS DANGER ZONE...",
+    "u": "https://www.msn.com/en-ca/news/other/oracles-five-year-cds-widens-to-new-peak-bond-yield-hits-record-high/ar-AA2iS9rZ"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "archive.is",
-    "t": "DOJ Moves to Alter Its Policy on Arresting Journalists...",
-    "u": "https://archive.is/gOZ2H"
+    "s": "youtube.com",
+    "t": "ZITRON: AI BUILT ON LIES...",
+    "u": "https://www.youtube.com/watch?v=mynUNfY875Y"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "nypost.com",
-    "t": "THE DON'S REVENGE: BOLTON JAILED...",
-    "u": "https://nypost.com/2026/12/04/us-news/john-bolton-sentenced-to-six-months-in-prison-in-classified-documents-case"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "the-sun.com",
-    "t": "6 MONTHS... Begged judge for freedom... Lawyer claimed assassination risk...",
-    "u": "https://www.the-sun.com/news/17399132"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "mediaite.com",
-    "t": "REPORT: NVIDIA CHIEF HAD ACCESS TO NUKE SECRETS...",
-    "u": "https://www.mediaite.com/politics/jensen-huang-reportedly-has-access-to-u-s-nuclear-secrets/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "cbsnews.com",
-    "t": "'Core' partner part-owned by China, links to its military...",
-    "u": "https://www.cbsnews.com/news/nvidia-core-partner-part-owned-beijing-links-chinese-military/"
+    "s": "marketscreener.com",
+    "t": "TRUMP MEDIA GETS MARGIN CALL...",
+    "u": "https://www.marketscreener.com/news/trump-media-transfers-25-million-to-cover-blockchain-com-margin-call-source-says-ce7851d2df81fe26"
    },
    {
     "f": "Column 1",
     "p": null,
     "s": "nytimes.com",
-    "t": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang...",
-    "u": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html?unlocked_article_code=1.VVE.t_WH.eem-5C3SvOyX&smid=url-share"
+    "t": "DOWD: Grand Theft Chips...",
+    "u": "https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-hearing-congress.html?unlocked_article_code=1.VlE.24rV.8vGELZzaBJKN&smid=url-share"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "theguardian.com",
-    "t": "Vance faces scrutiny over role...",
-    "u": "https://www.theguardian.com/us-news/2026/dec/04/vance-jensen-huang-nvidia-senate"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "axios.com",
-    "t": "Republicans would support impeachment?",
-    "u": "https://www.axios.com/2026/12/04/trump-nvidia-impeachment-jensen-huang"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "barrons.com",
-    "t": "UPDATE: OPENAI Finances Under Pressure...",
-    "u": "https://www.barrons.com/news/openai-finances-under-pressure-ahead-of-planned-ipo-reports-faad2211"
+    "s": "msn.com",
+    "t": "Senators prepare to grill Lutnick...",
+    "u": "https://www.msn.com/en-us/news/other/the-most-disliked-guy-in-the-cabinet-senators-prepare-to-grill-lutnick-on-nvidia-scandal/ar-AA2iUiJF"
    },
    {
     "f": "Column 1",
     "p": null,
     "s": "nytimes.com",
-    "t": "Antigovt Leaflets Fall From Sky in Havana, Stoking Tensions...",
-    "u": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html?unlocked_article_code=1.VVE.W3lp.QGB4oYrM7_wh&smid=url-share"
+    "t": "SKYDANCE Has New Co-CEO. Some Call Him the Terminator...",
+    "u": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html?unlocked_article_code=1.VlE.szEw.dLFC_wRUK6pq&smid=url-share"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "france24.com",
-    "t": "Plane drops mashed potatoes too...",
-    "u": "https://www.france24.com/en/americas/20261204-plane-drops-mashed-potatoes-and-independence-leaflets-over-havana"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "telegraph.co.uk",
-    "t": "Meloni and Le Pen mull truce to reshape Europe...",
-    "u": "https://www.telegraph.co.uk/world-news/2026/12/04/meloni-and-le-pen-mull-truce-to-reshape-europe/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "france24.com",
-    "t": "Eisenkot promises new Israel government next week, rejecting Netanyahu...",
-    "u": "https://www.france24.com/en/live-news/20261204-eisenkot-promises-new-israel-government-next-week-rejecting-netanyahu"
+    "s": "futurism.com",
+    "t": "UPDATE: New APPLE Watch Listens to Every Conversation...",
+    "u": "https://futurism.com/future-society/new-apple-watch-listens-every-conversation-ai"
    },
    {
     "f": "Column 1",
     "p": null,
     "s": "apnews.com",
-    "t": "In Jesus' hometown, shrinking Christian community hopes for better future...",
-    "u": "https://apnews.com/0d150e4a0bbbe0ef58ebe121b31a42ff"
+    "t": "MI6 chief warns of AI's 'catastrophic risks' and cyber disruption ahead...",
+    "u": "https://apnews.com/article/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e"
    },
    {
-    "f": "Column 2",
+    "f": "Column 1",
     "p": null,
     "s": "washingtonpost.com",
-    "t": "Anti-mosque incidents in USA have doubled since 2025, rights group says...",
-    "u": "https://www.washingtonpost.com/nation/2026/12/04/anti-mosque-incidents-us-have-doubled-since-2025-rights-group-says/"
+    "t": "The best reality show of the year...",
+    "u": "https://www.washingtonpost.com/style/2026/12/06/aaron-rodgers-mike-mccarthy-best-reality-show-year/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "cbssports.com",
+    "t": "Belichick Back to NFL?",
+    "u": "https://www.cbssports.com/nfl/news/nfl-teams-have-expressed-interest-bill-belichick-landing-spots-cowboys-jets-titans/"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "thehill.com",
-    "t": "Harry kept choosing Meghan up to now. So why is he moving back to Britain?",
-    "u": "https://thehill.com/opinion/6257769"
+    "s": "apnews.com",
+    "t": "Fort Hood Shooter Executed by Army Firing Squad...",
+    "u": "https://apnews.com/article/nidal-hasan-firing-squad-execution-fort-hood-b51d6938e90e97eff319af229f0a2487"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "theguardian.com",
-    "t": "Chained monkeys filmed picking coconuts prompts calls for Thai canned milk ban...",
-    "u": "https://www.theguardian.com/world/2026/dec/04/monkey-labour-peta-consumer-ban-thai-canned-coconut-milk"
+    "s": "wsj.com",
+    "t": "Mangione Says He's 'Truly Sorry' and 'Not a Hero' for Insurance CEO Killing...",
+    "u": "https://www.wsj.com/us-news/law/luigi-mangione-says-hes-truly-sorry-and-not-a-hero-for-insurance-ceo-killing-91ee63cc"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "usatoday.com",
+    "t": "White Christmas? El Nino, polar vortex shape early forecast...",
+    "u": "https://www.usatoday.com/story/news/weather/2026/12/05/early-white-christmas-forecast/93057921007/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "the-sun.com",
+    "t": "Top secret spy planes or alien aircraft? Mystery triangles spark cover-up claims...",
+    "u": "https://www.the-sun.com/news/17403074/black-triangles-ufo-spy-planes/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "thetab.com",
+    "t": "Bizarre story behind trippy AI film that's confusing the internet...",
+    "u": "https://thetab.com/filmshrine/2026/12/02/true-story-behind-viral-trippy-ai-film-glumlot/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "thesmokinggun.com",
+    "t": "COPS: Man Spiked Wife's Margarita With CIALIS...",
+    "u": "https://www.thesmokinggun.com/documents/bizarre/cialis-spiked-margarita-285913"
    },
    {
     "f": "Column 2",
     "p": null,
     "s": "telegraph.co.uk",
-    "t": "Inside 'world's greatest hotel'...",
-    "u": "https://www.telegraph.co.uk/travel/hotels/worlds-greatest-hotel-experts/"
+    "t": "The 6-6-6 walking routine that shifts body fat and boosts your brain...",
+    "u": "https://www.telegraph.co.uk/health-fitness/fitness/walking/easy-walking-routine-that-boosts-heart-brain/"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "nypost.com",
-    "t": "Rise of the 'luxury trip': People spending thousands to take psychedelics at high-end resorts...",
-    "u": "https://nypost.com/2026/12/04/health/people-are-spending-big-to-take-psychedelics-at-high-end-resorts/"
+    "s": "dailymail.com",
+    "t": "$2 nut could prevent dementia and slash blood pressure...",
+    "u": "https://www.dailymail.com/health/article-16343475/peanuts-dementia-blood-pressure-health.html"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "the-independent.com",
-    "t": "Massachusetts city warns could run out of drinking water in 4 months...",
-    "u": "https://www.the-independent.com/b3097027.html"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "variety.com",
-    "t": "NPR Host Reveals Plans for Medically Assisted Death...",
-    "u": "https://variety.com/2026/tv/news/npr-host-diane-rehm-medically-assisted-death-cancer-1236964785/"
+    "s": "washingtonpost.com",
+    "t": "Her condition was known to cause 'most excruciating pain known to humanity'...",
+    "u": "https://www.washingtonpost.com/health/2026/12/05/medical-mysteries-her-chronic-facial-pain-was-diagnosed-trigeminal-neuralgia/"
    }
   ]
  },
- "fetched_at": "2026-12-05T12:59:21+00:00"
+ "fetched_at": "2026-12-05T21:44:41+00:00"
 }
