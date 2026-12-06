@@ -4,13 +4,34 @@
   "items": [
    {
     "f": "Top News",
+    "p": "2026-12-06T10:24:14+00:00",
+    "s": null,
+    "t": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+    "u": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-06T06:00:01+00:00",
+    "s": null,
+    "t": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+    "u": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html"
+   },
+   {
+    "f": "Tech",
+    "p": "2026-12-06T06:00:01+00:00",
+    "s": null,
+    "t": "AI is changing engineering\u2019s grunt work. Could that help solve its skills shortage?",
+    "u": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html"
+   },
+   {
+    "f": "Top News",
     "p": "2026-12-05T21:33:46+00:00",
     "s": null,
     "t": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
     "u": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
    },
    {
-    "f": "Tech",
+    "f": "Top News",
     "p": "2026-12-05T21:18:36+00:00",
     "s": null,
     "t": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
@@ -73,7 +94,7 @@
     "u": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html"
    },
    {
-    "f": "Tech",
+    "f": "Top News",
     "p": "2026-12-05T13:52:30+00:00",
     "s": null,
     "t": "Nvidia CEO Huang told House lawmakers he couldn\u2019t recall key details about Megaspeed, closed-hearing transcripts show",
@@ -192,7 +213,7 @@
     "u": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-04T21:24:04+00:00",
     "s": null,
     "t": "Business leaders warn AI boom could be leaving Black Americans behind",
@@ -206,7 +227,7 @@
     "u": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-04T20:52:36+00:00",
     "s": null,
     "t": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
@@ -234,13 +255,6 @@
     "u": "https://www.cnbc.com/2026/12/04/as-tech-stocks-tank-options-bulls-find-new-hero-in-overlooked-cyber-etfs.html"
    },
    {
-    "f": "Top News",
-    "p": "2026-12-04T19:53:37+00:00",
-    "s": null,
-    "t": "Are \u2018zero-sugar\u2019 foods actually healthier? What nutrition experts say",
-    "u": "https://www.cnbc.com/make-it/2026/12/04/allulose-sugar-free-sweetener-health.html"
-   },
-   {
     "f": "Business",
     "p": "2026-12-04T19:44:58+00:00",
     "s": null,
@@ -262,7 +276,7 @@
     "u": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-04T17:38:35+00:00",
     "s": null,
     "t": "How cryptography guards what matters most: Visualization",
@@ -309,13 +323,6 @@
     "s": null,
     "t": "Brian Sullivan: Why oil could fall to $60 a barrel next year",
     "u": "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html"
-   },
-   {
-    "f": "International",
-    "p": "2026-12-04T15:02:30+00:00",
-    "s": null,
-    "t": "Bitcoin sell-off tests Trump Media\u2019s new $200 million loan",
-    "u": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html"
    },
    {
     "f": "Top News",
@@ -493,14 +500,7 @@
     "u": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
    },
    {
-    "f": "Tech",
-    "p": "2026-12-03T21:40:08+00:00",
-    "s": null,
-    "t": "Anthropic rises 8%, closing above $111.50 debut price",
-    "u": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html"
-   },
-   {
-    "f": "Tech",
+    "f": "Autos",
     "p": "2026-12-03T21:37:14+00:00",
     "s": null,
     "t": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
@@ -843,7 +843,7 @@
     "u": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
    },
    {
-    "f": "Politics",
+    "f": "Energy",
     "p": "2026-12-01T23:04:20+00:00",
     "s": null,
     "t": "House passes BAAJA permitting bill sought by energy, tech sectors",
@@ -2271,13 +2271,6 @@
     "u": "https://www.cnbc.com/2026/11/04/mortgage-rates-dropped-homebuyers-still-leaving.html"
    },
    {
-    "f": "Health & Science",
-    "p": "2026-11-04T10:40:51+00:00",
-    "s": null,
-    "t": "Novo shares jump as Wegovy pill sales impress, drugmaker hikes outlook",
-    "u": "https://www.cnbc.com/2026/11/04/novo-q3-earnings-wegovy-sales.html"
-   },
-   {
     "f": "Autos",
     "p": "2026-11-03T21:11:34+00:00",
     "s": null,
@@ -2636,5 +2629,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-06T02:59:56+00:00"
+ "fetched_at": "2026-12-06T12:56:22+00:00"
 }

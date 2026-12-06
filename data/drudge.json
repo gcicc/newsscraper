@@ -26,6 +26,13 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "seattletimes.com",
+    "t": "Joe Kent says wife being targeted for his views on Iran... 'Neurological incidents,' 'Havana Syndrome'...",
+    "u": "https://www.seattletimes.com/seattle-news/politics/joe-kent-says-wife-is-being-targeted-for-his-views-on-iran/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "telegraph.co.uk",
     "t": "Ex-adviser sacked for leaking war plans named press secretary...",
     "u": "https://www.telegraph.co.uk/us/politics/2026/12/05/trump-picks-mike-waltz-un-ambassador-press-secretary/"
@@ -33,9 +40,9 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "nytimes.com",
-    "t": "Antigovernment Leaflets Fall From Sky in Havana, Stoking Tensions...",
-    "u": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html?unlocked_article_code=1.VVE.W3lp.QGB4oYrM7_wh&smid=url-share"
+    "s": "wsj.com",
+    "t": "How Stephen Miller Learned to Bend Govt Bureaucracy to His Will...",
+    "u": "https://www.wsj.com/politics/policy/stephen-miller-trump-chief-of-staff-b178cf1f"
    },
    {
     "f": "Main splash",
@@ -47,23 +54,23 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "apnews.com",
-    "t": "Ukrainian soldier lost eyes, hands and much of face. His wife wants world to see...",
-    "u": "https://apnews.com/article/russia-ukraine-war-veterans-rehabilitation-wounded-soldiers-2cf5d02946b1531396bca68ab635b82d"
+    "s": "msn.com",
+    "t": "Ukraine finds weak spot in Russia military presence -- in Africa...",
+    "u": "https://www.msn.com/en-us/news/other/ar-AA2iWSNT"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "wsj.com",
-    "t": "F-16 Goes Down Near Iran...",
-    "u": "https://www.wsj.com/world/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05"
+    "t": "In Poland, War Feels Closer Than Ever...",
+    "u": "https://www.wsj.com/world/europe/in-poland-the-ukraine-war-feels-closer-than-ever-before-d4e379d6"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "france24.com",
-    "t": "Photo reveals STARLINK equipment in ranks of Guards...",
-    "u": "https://www.france24.com/en/middle-east/20261204-iran-revolutionary-guards-irgc-starlink-military-use"
+    "s": "apnews.com",
+    "t": "Soldier lost eyes, hands and much of face. His wife wants world to see...",
+    "u": "https://apnews.com/2cf5d02946b1531396bca68ab635b82d"
    },
    {
     "f": "Main splash",
@@ -103,6 +110,34 @@
    {
     "f": "Column 1",
     "p": null,
+    "s": "nytimes.com",
+    "t": "Schumer Retiring in '28, Ending Half-Century Run... 'Time to pass the torch'...",
+    "u": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html?unlocked_article_code=1.V1E.5lWC.9xtuwEBsgzQq&smid=url-share"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "telegraph.co.uk",
+    "t": "The Dems' new Obama was made in London...",
+    "u": "https://www.telegraph.co.uk/business/2026/12/06/how-jon-ossoff-the-democrats-new-obama-was-made-in-london/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "washingtonpost.com",
+    "t": "Debate rages as Vance embraces 'populist message'...",
+    "u": "https://www.washingtonpost.com/politics/2026/12/06/fight-rages-within-gop-vance-embraces-populist-message-ahead-2028/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "jpost.com",
+    "t": "Israel cyber chief warns internet no longer secure...",
+    "u": "https://www.jpost.com/defense-and-tech/article-917249"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
     "s": "cnbc.com",
     "t": "Bitcoin cut in half in month from encryption fears...",
     "u": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
@@ -110,16 +145,9 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "marketwatch.com",
-    "t": "FUNNY MONEY...",
-    "u": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "msn.com",
-    "t": "ORACLE ENTERS DANGER ZONE...",
-    "u": "https://www.msn.com/en-ca/news/other/oracles-five-year-cds-widens-to-new-peak-bond-yield-hits-record-high/ar-AA2iS9rZ"
+    "s": "nytimes.com",
+    "t": "CIA Chief Broadly Confirms Alice Huang Ties to Chinese Intelligence...",
+    "u": "https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html?unlocked_article_code=1.V1E.f4oM.1a4Zo6xq6OGC&smid=url-share"
    },
    {
     "f": "Column 1",
@@ -127,6 +155,13 @@
     "s": "youtube.com",
     "t": "ZITRON: AI BUILT ON LIES...",
     "u": "https://www.youtube.com/watch?v=mynUNfY875Y"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "msn.com",
+    "t": "ORACLE ENTERS DANGER ZONE...",
+    "u": "https://www.msn.com/en-ca/news/other/oracles-five-year-cds-widens-to-new-peak-bond-yield-hits-record-high/ar-AA2iS9rZ"
    },
    {
     "f": "Column 1",
@@ -173,16 +208,16 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "The best reality show of the year...",
-    "u": "https://www.washingtonpost.com/style/2026/12/06/aaron-rodgers-mike-mccarthy-best-reality-show-year/"
+    "s": "cbssports.com",
+    "t": "Belichick Back to NFL?",
+    "u": "https://www.cbssports.com/nfl/news/nfl-teams-have-expressed-interest-bill-belichick-landing-spots-cowboys-jets-titans/"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "cbssports.com",
-    "t": "Belichick Back to NFL?",
-    "u": "https://www.cbssports.com/nfl/news/nfl-teams-have-expressed-interest-bill-belichick-landing-spots-cowboys-jets-titans/"
+    "s": "wsj.com",
+    "t": "Fake Scholarship Offers Clouding Wild World of College Football Recruiting...",
+    "u": "https://www.wsj.com/sports/football/fake-scholarship-offers-college-football-recruiting-1de2d8f7"
    },
    {
     "f": "Column 2",
@@ -201,9 +236,23 @@
    {
     "f": "Column 2",
     "p": null,
+    "s": "dailymail.com",
+    "t": "Tornadoes wreak havoc across South... Homes ripped apart, giant hailstones rain down...",
+    "u": "https://www.dailymail.com/news/article-16348513"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
     "s": "usatoday.com",
     "t": "White Christmas? El Nino, polar vortex shape early forecast...",
     "u": "https://www.usatoday.com/story/news/weather/2026/12/05/early-white-christmas-forecast/93057921007/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "Like Humans, These Wasps Can Recognize Faces...",
+    "u": "https://www.nytimes.com/2026/12/06/science/paper-wasps-facial-recognition.html?unlocked_article_code=1.V1E.Y6qW.c_B_yu7qLbGD&smid=url-share"
    },
    {
     "f": "Column 2",
@@ -249,5 +298,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-06T02:59:53+00:00"
+ "fetched_at": "2026-12-06T12:56:17+00:00"
 }
