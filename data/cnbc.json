@@ -10,7 +10,7 @@
     "u": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-05T21:18:36+00:00",
     "s": null,
     "t": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
@@ -73,7 +73,7 @@
     "u": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-05T13:52:30+00:00",
     "s": null,
     "t": "Nvidia CEO Huang told House lawmakers he couldn\u2019t recall key details about Megaspeed, closed-hearing transcripts show",
@@ -129,7 +129,7 @@
     "u": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html"
    },
    {
-    "f": "Health & Science",
+    "f": "Top News",
     "p": "2026-12-05T00:25:32+00:00",
     "s": null,
     "t": "The Path: A mother's fight to treat Angelman Syndrome",
@@ -232,6 +232,13 @@
     "s": null,
     "t": "Options bulls flock to overlooked cybersecurity ETFs as tech stocks suffer",
     "u": "https://www.cnbc.com/2026/12/04/as-tech-stocks-tank-options-bulls-find-new-hero-in-overlooked-cyber-etfs.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-04T19:53:37+00:00",
+    "s": null,
+    "t": "Are \u2018zero-sugar\u2019 foods actually healthier? What nutrition experts say",
+    "u": "https://www.cnbc.com/make-it/2026/12/04/allulose-sugar-free-sweetener-health.html"
    },
    {
     "f": "Business",
@@ -2629,5 +2636,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-05T21:44:45+00:00"
+ "fetched_at": "2026-12-06T02:59:56+00:00"
 }
