@@ -5,51 +5,79 @@
    {
     "f": "Top left",
     "p": null,
+    "s": "finance.yahoo.com",
+    "t": "TRADE ALL NIGHT...",
+    "u": "https://finance.yahoo.com/markets/stocks/articles/wall-streets-23-hour-trading-034700288.html"
+   },
+   {
+    "f": "Top left",
+    "p": null,
     "s": "cnbc.com",
-    "t": "TONIGHT: Stock exchanges begin round the clock trading...",
+    "t": "Stock exchanges open around the clock!",
     "u": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
    },
    {
     "f": "Top left",
     "p": null,
     "s": "marketwatch.com",
-    "t": "Market never sleeps!",
+    "t": "The market will never sleep...",
     "u": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239"
    },
    {
-    "f": "Main splash",
+    "f": "Top left",
     "p": null,
-    "s": "msn.com",
-    "t": "CIA CHIEF APPLAUDS NVDA SCRUTINY",
-    "u": "https://www.msn.com/en-us/news/other/ar-AA2iWLic"
+    "s": "benzinga.com",
+    "t": "ORACLE Shares Near Death Cross...",
+    "u": "https://www.benzinga.com/markets/equities/26/12/63902342/oracle-stock-edges-toward-a-death-cross-will-earnings-help-to-turn-the-tide"
    },
    {
-    "f": "Main splash",
+    "f": "Top left",
     "p": null,
-    "s": "nytimes.com",
-    "t": "CONFIRMS CHINESE INTEL TIES",
-    "u": "https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html?unlocked_article_code=1.V1E.f4oM.1a4Zo6xq6OGC&smid=url-share"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "msn.com",
-    "t": "UNDERCUTS WHITE HOUSE",
-    "u": "https://www.msn.com/en-au/news/other/ar-AA2iXrTo"
+    "s": "archive.is",
+    "t": "ELLISON'S WARNER BROS HAVING TERRIBLE YEAR...",
+    "u": "https://archive.is/QDnw0"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "msn.com",
-    "t": "Republicans weigh final act in power: Restricting Iran war funding...",
-    "u": "https://www.msn.com/en-us/news/other/ar-AA2iXBJQ"
+    "t": "WASH POST: ARCH BUILT WITH TIKTOK CASH",
+    "u": "http://msn.com/en-us/news/other/officials-plan-to-tap-300m-tiktok-settlement-to-pay-for-trump-s-arch/ar-AA2iYIgS"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "thehill.com",
-    "t": "US military investigating if friendly fire downed F-16...",
-    "u": "https://thehill.com/policy/6261729"
+    "s": "x.com",
+    "t": "HEALTH SCARE: TRUMP GIVES DELAYED CAMPAIGN SPEECH MONTH AFTER MIDTERMS...",
+    "u": "https://x.com/sarrah_bellus/status/2129228968653991952"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "yahoo.com",
+    "t": "Audience Silent...",
+    "u": "https://www.yahoo.com/news/politics/articles/trump-latest-election-remarks-left-183428226.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "alternet.org",
+    "t": "'Shocking level of decline'...",
+    "u": "https://www.alternet.org/trump-dementia-2678637290/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "the-independent.com",
+    "t": "Pentagon running out of time in Iran as Dems vow to defund war...",
+    "u": "https://www.the-independent.com/news/world/americas/us-politics/trump-iran-war-government-shutdown-democrats-b3097352.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "apnews.com",
+    "t": "US military friendly fire downed F-16...",
+    "u": "https://apnews.com/article/iran-hormuz-f16-friendly-fire-e422e4a81b3ca927623fa991d94f8b6c"
    },
    {
     "f": "Main splash",
@@ -96,9 +124,16 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "Man in critical after shooting by ICE in San Antonio...",
-    "u": "https://www.washingtonpost.com/immigration/2026/12/04/man-critical-condition-after-shooting-by-ice-officer-san-antonio/"
+    "s": "nytimes.com",
+    "t": "BAKER: For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality...",
+    "u": "https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html?unlocked_article_code=1.V1E.GT-H.zDJJfGbSNgiA&smid=url-share"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "CIA CHIEF APPLAUDS NVDA SCRUTINY... CONFIRMS CHINESE INTEL TIES...",
+    "u": "https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html?unlocked_article_code=1.V1E.f4oM.1a4Zo6xq6OGC&smid=url-share"
    },
    {
     "f": "Main splash",
@@ -131,9 +166,23 @@
    {
     "f": "Column 1",
     "p": null,
+    "s": "archive.is",
+    "t": "Bankers fume about Big Tech's AI risk...",
+    "u": "https://archive.is/knbqS"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
     "s": "nytimes.com",
     "t": "Schumer Retiring in '28, Ending Half-Century Run... 'Time to pass the torch'...",
     "u": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html?unlocked_article_code=1.V1E.5lWC.9xtuwEBsgzQq&smid=url-share"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "washingtonpost.com",
+    "t": "Ocasio-Cortez draws speculation as contender to succeed...",
+    "u": "https://www.washingtonpost.com/politics/2026/12/06/aoc-draws-speculation-potential-contender-chuck-schumer-senate-seat/"
    },
    {
     "f": "Column 1",
@@ -201,23 +250,16 @@
    {
     "f": "Column 2",
     "p": null,
+    "s": "nytimes.com",
+    "t": "Netanyahu out within days?",
+    "u": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html?unlocked_article_code=1.V1E.yJvo.9gJyIZ2HgTnb&smid=url-share"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
     "s": "apnews.com",
-    "t": "Fort Hood Shooter Executed by Army Firing Squad...",
-    "u": "https://apnews.com/fort-hood-b51d6938e90e97eff319af229f0a2487"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "cbsnews.com",
-    "t": "Soldiers instructed to film multiple angles for social media...",
-    "u": "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hassan-execution-soldiers-filming/"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "wsj.com",
-    "t": "Mangione Says He's 'Truly Sorry' and 'Not a Hero' for Killing...",
-    "u": "https://www.wsj.com/us-news/law/luigi-mangione-says-hes-truly-sorry-and-not-a-hero-for-insurance-ceo-killing-91ee63cc"
+    "t": "Le Pen meets Meloni in Rome as Europe's conservatives weigh their next moves...",
+    "u": "https://apnews.com/article/italy-meloni-france-le-pen-meeting-rome-783d4eb6a576d706f24495d54b4cd1bb"
    },
    {
     "f": "Column 2",
@@ -249,5 +291,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-06T21:38:29+00:00"
+ "fetched_at": "2026-12-07T03:02:26+00:00"
 }
