@@ -5,44 +5,23 @@
    {
     "f": "Top left",
     "p": null,
-    "s": "finance.yahoo.com",
-    "t": "TRADE ALL NIGHT...",
-    "u": "https://finance.yahoo.com/markets/stocks/articles/wall-streets-23-hour-trading-034700288.html"
-   },
-   {
-    "f": "Top left",
-    "p": null,
-    "s": "cnbc.com",
-    "t": "Stock exchanges open around the clock!",
-    "u": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
-   },
-   {
-    "f": "Top left",
-    "p": null,
-    "s": "marketwatch.com",
-    "t": "The market will never sleep...",
-    "u": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239"
-   },
-   {
-    "f": "Top left",
-    "p": null,
-    "s": "benzinga.com",
-    "t": "ORACLE Shares Near Death Cross...",
-    "u": "https://www.benzinga.com/markets/equities/26/12/63902342/oracle-stock-edges-toward-a-death-cross-will-earnings-help-to-turn-the-tide"
-   },
-   {
-    "f": "Top left",
-    "p": null,
-    "s": "archive.is",
-    "t": "ELLISON'S WARNER BROS HAVING TERRIBLE YEAR...",
-    "u": "https://archive.is/QDnw0"
+    "s": "mediaite.com",
+    "t": "New White House Press Sec. Trashed The Don in Unearthed Clip... 'Hasn't served country a day in his life'...",
+    "u": "https://www.mediaite.com/media/news/new-wh-press-secretary-mike-waltz-absolutely-nuked-trump-in-an-unearthed-2016-ad-fed-with-a-silver-spoon-and-essentially-dodged-the-draft/"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "msn.com",
-    "t": "WASH POST: ARCH BUILT WITH TIKTOK CASH",
-    "u": "http://msn.com/en-us/news/other/officials-plan-to-tap-300m-tiktok-settlement-to-pay-for-trump-s-arch/ar-AA2iYIgS"
+    "t": "TRUMP TIKTOK ARCH",
+    "u": "http://msn.com/en-us/news/other/ar-AA2iYIgS"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "the-sun.com",
+    "t": "LINCOLN MEMORIAL NEXT?",
+    "u": "https://www.the-sun.com/news/17408917"
    },
    {
     "f": "Main splash",
@@ -69,22 +48,43 @@
     "f": "Main splash",
     "p": null,
     "s": "archive.ph",
-    "t": "MAG: Natalie Harp's Medical History Doesn't Add Up...",
+    "t": "MAG: Investigation Questions Natalie Harp's Cancer Survival Story...",
     "u": "https://archive.ph/NDKFh"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "nytimes.com",
-    "t": "Soldier Accused of Lucrative Betting on Maduro Capture Goes on Trial...",
-    "u": "https://www.nytimes.com/2026/12/07/nyregion/maduro-polymarket-bets-soldier.html?unlocked_article_code=1.WFE.y-Xp.2DiKzoOxqUBr&smid=url-share"
+    "s": "ms.now",
+    "t": "Interestingly timed Trump Tower project raising red flags 6,000 miles from DC...",
+    "u": "https://www.ms.now/news/trump-tower-tbilisi-georgia-iran"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "nytimes.com",
-    "t": "Musk Faceplants as His Megadeal Implodes...",
-    "u": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html?unlocked_article_code=1.WFE.ti7u.rcZyeLH-0QEB&smid=url-share"
+    "s": "msn.com",
+    "t": "Top US commander asks what 'victory' in Iran looks like... Confusion over strategy...",
+    "u": "https://www.msn.com/en-us/news/other/ar-AA2j3hzX"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "the-express.com",
+    "t": "White House warns Venezuelan opposition leader not to interfere with oil deal...",
+    "u": "https://www.the-express.com/news/221087"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "msn.com",
+    "t": "Germany to send military personnel to Ukraine...",
+    "u": "https://www.msn.com/en-us/news/other/ar-AA2j1r7T"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "telegraph.co.uk",
+    "t": "ZELENSKY: DON IS NOT MY FRIEND...",
+    "u": "https://www.telegraph.co.uk/world-news/2026/12/07/zelensky-trump-is-not-my-friend/"
    },
    {
     "f": "Main splash",
@@ -97,21 +97,35 @@
     "f": "Main splash",
     "p": null,
     "s": "dailymail.com",
-    "t": "World's safest destinations revealed... Middle Eastern spots dominate?",
-    "u": "https://www.dailymail.com/travel/article-16350545/worlds-safest-destinations-Middle-East.html"
+    "t": "Why did US government jet make stop in Moscow?",
+    "u": "https://www.dailymail.com/news/article-16351139"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "nytimes.com",
-    "t": "BAKER: For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality...",
-    "u": "https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html?unlocked_article_code=1.V1E.GT-H.zDJJfGbSNgiA&smid=url-share"
+    "s": "dnyuz.com",
+    "t": "MAGA feud turns 'ugly' over mysterious Qatar trips...",
+    "u": "https://dnyuz.com/2026/12/07/maga-feud-turns-ugly-over-mysterious-qatar-trips/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "yahoo.com",
+    "t": "Inside renaming bid that left Kennedy Center dark...",
+    "u": "https://www.yahoo.com/news/politics/articles/inside-trump-renaming-bid-left-124632152.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "dailymail.com",
+    "t": "World's SAFEST destinations revealed... Middle East spots dominate?",
+    "u": "https://www.dailymail.com/travel/article-16350545"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "wsj.com",
-    "t": "Third of EVERYTHING Now Made in China. It's Huge Problem for Everyone Else...",
+    "t": "Third of EVERYTHING Now Made in China!",
     "u": "https://www.wsj.com/world/china/china-manufacturing-dumping-tariffs-72e9794c"
    },
    {
@@ -122,11 +136,116 @@
     "u": "https://www.wsj.com/sports/football/brock-purdy-tom-brady-49ers-7797eb25"
    },
    {
+    "f": "Main splash",
+    "p": null,
+    "s": "nypost.com",
+    "t": "MLB All-Star found guilty on all counts in bombshell pitch-rigging scandal...",
+    "u": "https://nypost.com/2026/12/07/sports/guardians-emmanuel-clase-found-guilty-on-all-counts-in-pitch-rigging-scheme/"
+   },
+   {
     "f": "Column 1",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "Air pollution from data center power use linked to premature deaths...",
-    "u": "https://www.washingtonpost.com/health/2026/12/07/air-pollution-data-centers-power-use-linked-premature-deaths/"
+    "s": "msn.com",
+    "t": "State Dept hack shuts payment tool...",
+    "u": "https://www.msn.com/en-us/news/news/ar-AA2j3rWb"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "msn.com",
+    "t": "Italy warns: 'Tech bubble' parallels '08 financial crisis...",
+    "u": "https://www.msn.com/en-us/money/economy/ar-AA2j3yld"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "finance.yahoo.com",
+    "t": "Wall Street's 23-hr Trading Day Opens To Limited Enthusiasm...",
+    "u": "https://finance.yahoo.com/markets/stocks/articles/wall-streets-23-hr-trading-160348373.html"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "msn.com",
+    "t": "Feds quietly dumping massive stimulus into economy...",
+    "u": "https://www.msn.com/en-us/money/economy/ar-AA2j3D8Z"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "cbsnews.com",
+    "t": "Inside NVIDIA'S 'secret agreement' with Beijing...",
+    "u": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "marketwatch.com",
+    "t": "HIDES EARNINGS...",
+    "u": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "Jensen Tax Dodges Have Grown Along With His Wealth...",
+    "u": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html?unlocked_article_code=1.WFE.bw_-.3dRKg0crd6TK&smid=url-share"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "msn.com",
+    "t": "Unprecedented push for state ownership could soon include NVDA...",
+    "u": "https://www.msn.com/en-us/news/other/ar-AA2j1Al0"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "wsj.com",
+    "t": "Dems Ramp Up Scrutiny of Musk and Data Centers...",
+    "u": "https://www.wsj.com/politics/policy/congressional-democrats-ramp-up-scrutiny-of-elon-musk-and-data-centers-528b4110"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "SPACEXTESLA MEGADEAL IMPLODES...",
+    "u": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html?unlocked_article_code=1.WFE.ti7u.rcZyeLH-0QEB&smid=url-share"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "mediaite.com",
+    "t": "Elon questions democracy: King Would Be Awesome...",
+    "u": "https://www.mediaite.com/media/news/elon-musk-suggests-hes-open-to-ditching-democracy-a-super-confident-king-would-be-awesome/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "the-sun.com",
+    "t": "Billionaire slapped in face as he arrives for corruption trial...",
+    "u": "https://www.the-sun.com/news/17410595/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "finance.yahoo.com",
+    "t": "Defense Bill -- Could Legalize Nationwide Sports Gambling?",
+    "u": "https://finance.yahoo.com/markets/options/articles/intelligence-bill-raises-concerns-over-165912307.html"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "accuweather.com",
+    "t": "Freak December tornado damages hundreds of buildings in Arkansas...",
+    "u": "https://www.accuweather.com/en/severe-weather/arkansas-ef3-tornado-damages-more-than-200-buildings-injures-dozens/1969793"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "COLD AS ICE: Migrants Deported to Third Countries Report Trauma Abuse...",
+    "u": "https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html?unlocked_article_code=1.WFE.zNub.uHz7DzX8St31&smid=url-share"
    },
    {
     "f": "Column 1",
@@ -134,6 +253,13 @@
     "s": "archive.is",
     "t": "Bankers fume about Big Tech's AI risk...",
     "u": "https://archive.is/knbqS"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "msn.com",
+    "t": "NSA weighing restrictions...",
+    "u": "https://www.msn.com/en-us/news/other/ar-AA2j16k2"
    },
    {
     "f": "Column 1",
@@ -152,6 +278,13 @@
    {
     "f": "Column 1",
     "p": null,
+    "s": "wsj.com",
+    "t": "Unwilling Honeytrap: Dapper Dad's Photos Fueling Romance Scams...",
+    "u": "https://www.wsj.com/us-news/unwilling-honeytrap-how-a-dapper-alabama-dads-photos-are-fueling-romance-scams-50e3813c"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
     "s": "washingtonpost.com",
     "t": "All eyes on AOC amid Schumer retirement...",
     "u": "https://www.washingtonpost.com/politics/2026/12/06/aoc-draws-speculation-potential-contender-chuck-schumer-senate-seat/"
@@ -166,23 +299,23 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "msn.com",
-    "t": "SHOCK POLL: Don Jr. leads among young Republicans...",
-    "u": "https://www.msn.com/en-us/news/other/ar-AA2iXISd"
+    "s": "mediaite.com",
+    "t": "Republicans Fuming at Vance for Backing 'Healthcare for All'...",
+    "u": "https://www.mediaite.com/media/news/sounds-like-a-democrat-republican-senators-fuming-at-jd-vance-for-backing-healthcare-for-all/"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "There's life in 91-year-old Woody Allen yet...",
-    "u": "https://www.washingtonpost.com/opinions/2026/12/06/woody-allen-jazz-writing-afterlife-after-91-years/"
+    "s": "ms.now",
+    "t": "Subject of DOJ investigation visited Oval Office. Soon after, criminal case dropped...",
+    "u": "https://www.ms.now/news/the-subject-of-a-doj-investigation-visited-the-oval-office-soon-after-his-criminal-case-was-dropped"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "hollywoodreporter.com",
-    "t": "Film Shoots On NYC Streets Soaring...",
-    "u": "https://www.hollywoodreporter.com/business/business-news/film-shoots-new-york-city-streets-1236767433/"
+    "s": "npr.org",
+    "t": "He loved his public radio job. Then Alabama passed 'Gulf of America' law...",
+    "u": "https://www.npr.org/nx-s1-6027719"
    },
    {
     "f": "Column 1",
@@ -194,9 +327,9 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "wsj.com",
-    "t": "Unwilling Honeytrap: Dapper Dad's Photos Fueling Romance Scams...",
-    "u": "https://www.wsj.com/us-news/unwilling-honeytrap-how-a-dapper-alabama-dads-photos-are-fueling-romance-scams-50e3813c"
+    "s": "foxnews.com",
+    "t": "Massachusetts officials break up alleged 'fight club' with hundreds in attendance...",
+    "u": "https://www.foxnews.com/us/massachusetts-officials-break-up-alleged-fight-club-hundreds-attendance"
    },
    {
     "f": "Column 2",
@@ -210,7 +343,7 @@
     "p": null,
     "s": "apnews.com",
     "t": "'ODYSSEY' LEADS...",
-    "u": "https://apnews.com/article/golden-globes-nominations-odyssey-c24245013ad7f23bdd64613ce29187ee"
+    "u": "https://apnews.com/c24245013ad7f23bdd64613ce29187ee"
    },
    {
     "f": "Column 2",
@@ -222,30 +355,37 @@
    {
     "f": "Column 2",
     "p": null,
-    "s": "nytimes.com",
-    "t": "Netanyahu out within days?",
-    "u": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html?unlocked_article_code=1.WFE.nTyy.Zbp7wg27tDy5&smid=url-share"
+    "s": "msn.com",
+    "t": "Cuba scrambles fighter jet after Canadian pilot drops leaflets demanding freedom over Havana...",
+    "u": "https://www.msn.com/en-us/news/other/ar-AA2iSSMv"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "uk.news.yahoo.com",
-    "t": "Gaza doc streams worldwide for free after fierce Israeli response...",
-    "u": "https://uk.news.yahoo.com/gaza-documentary-naza-streams-online-091419172.html"
+    "s": "cbsnews.com",
+    "t": "NASA unveils stunning 'first light' images from Roman Space Telescope...",
+    "u": "https://www.cbsnews.com/news/nasa-first-images-roman-space-telescope/"
    },
    {
     "f": "Column 2",
     "p": null,
     "s": "apnews.com",
     "t": "Le Pen meets Meloni as Europe's conservatives weigh next moves...",
-    "u": "https://apnews.com/article/italy-meloni-france-le-pen-meeting-rome-783d4eb6a576d706f24495d54b4cd1bb"
+    "u": "https://apnews.com/783d4eb6a576d706f24495d54b4cd1bb"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "barrons.com",
+    "t": "Migrants In Spain Fear Future As Right Prepares To Take Power...",
+    "u": "https://www.barrons.com/news/migrants-in-spain-fear-future-as-right-prepares-to-take-power-ae0533c4"
    },
    {
     "f": "Column 2",
     "p": null,
     "s": "msn.com",
-    "t": "German parties hunt for consensus candidate to block AfD's Siegmund...",
-    "u": "https://www.msn.com/en-us/news/other/german-parties-hunt-for-consensus-candidate-to-block-afd-s-siegmund/ar-AA2j2pta"
+    "t": "German parties hunt for consensus candidate to block AfD...",
+    "u": "https://www.msn.com/en-us/news/other/ar-AA2j2pta"
    },
    {
     "f": "Column 2",
@@ -264,8 +404,22 @@
    {
     "f": "Column 2",
     "p": null,
+    "s": "nypost.com",
+    "t": "Entire California town sells for bargain price -- new owner reveals how he'll transform it...",
+    "u": "https://nypost.com/2026/12/07/us-news/california-town-of-campo-sells-for-4-9m-as-buyer-eyes-revamp/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "the-sun.com",
+    "t": "Return of the Covid mask?",
+    "u": "https://www.the-sun.com/health/17411324"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
     "s": "washingtonpost.com",
-    "t": "Why it seems everyone's sick with mystery virus that isn't covid or flu...",
+    "t": "Why everyone's sick with mystery virus...",
     "u": "https://www.washingtonpost.com/wellness/2026/12/06/why-it-seems-everyones-sick-with-mystery-virus-that-isnt-covid-or-flu/"
    },
    {
@@ -277,5 +431,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-07T14:46:55+00:00"
+ "fetched_at": "2026-12-08T04:50:46+00:00"
 }
