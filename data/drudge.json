@@ -5,23 +5,16 @@
    {
     "f": "Top left",
     "p": null,
-    "s": "nytimes.com",
-    "t": "Far-Right Party to Govern in Germany, First Time Since Hitler... Developing...",
-    "u": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right?unlocked_article_code=1.WVE.u6mH.HFi1KGpT_Fnu&smid=url-share"
+    "s": "washingtonpost.com",
+    "t": "Congress rejects Trump 'Dept of War' rebrand in Pentagon policy bill...",
+    "u": "https://www.washingtonpost.com/national-security/2026/12/08/congress-rejects-trumps-department-war-rebrand-pentagon-policy-bill/"
    },
    {
     "f": "Top left",
     "p": null,
-    "s": "dw.com",
-    "t": "Who is Ulrich Siegmund?",
-    "u": "https://www.dw.com/en/who-is-ulrich-siegmund-germanys-first-afd-premier/a-80164823"
-   },
-   {
-    "f": "Top left",
-    "p": null,
-    "s": "apnews.com",
-    "t": "France presidential vote may mark end to political center...",
-    "u": "https://apnews.com/article/paris-france-election-2027-center-far-right-961b382a7cc6d109e013cf9f9d96ef1a"
+    "s": "wsj.com",
+    "t": "ESCAPE: The Don to Florida for 23 Days, Longest Stretch of Presidency...",
+    "u": "https://www.wsj.com/politics/policy/trump-to-spend-23-days-in-florida-longest-stretch-of-his-presidency-daa2220d"
    },
    {
     "f": "Main splash",
@@ -33,6 +26,13 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "dailymail.com",
+    "t": "CHARGES IN SMUGGLING PLOT",
+    "u": "https://www.dailymail.com/news/article-16354513"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "apnews.com",
     "t": "MORE CHIPS TO CHINA!",
     "u": "https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5"
@@ -40,8 +40,36 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "the-independent.com",
+    "t": "WHITE HOUSE ATTACK DOG CHEUNG OUT...",
+    "u": "https://www.the-independent.com/news/world/americas/us-politics/steven-cheung-resigns-trump-white-house-b3099103.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "independent.co.uk",
+    "t": "Rubio to hold year-end news conference as '28 speculation mounts...",
+    "u": "https://www.independent.co.uk/b3099133.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "x.com",
+    "t": "FOX Names 'Patriot of Year'...",
+    "u": "https://x.com/foxnation/status/2130299429743739002"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "cbsnews.com",
+    "t": "Vietnam unveils plan for 86-story Trump Tower in Hanoi as it negotiates tariff deal...",
+    "u": "https://www.cbsnews.com/news/vietnam-trump-tower-trade-deal-tariffs/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "nytimes.com",
-    "t": "Trade Deficit Spikes, Defying Trump's Goals...",
+    "t": "Trade Deficit Spikes, Defying Don's Goals...",
     "u": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html?unlocked_article_code=1.WVE.rhk9.ZdmJXeYWpsCj&smid=url-share"
    },
    {
@@ -54,9 +82,9 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "the-express.com",
-    "t": "Hegseth plans Europe troop pullout as potential govt shutdown looms...",
-    "u": "https://www.the-express.com/news/politics/221139/hegseth-plans-europe-troop-pullout"
+    "s": "the-sun.com",
+    "t": "Brit troops dig trenches on vulnerable NATO border...",
+    "u": "https://www.the-sun.com/news/17417157"
    },
    {
     "f": "Main splash",
@@ -82,6 +110,13 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "federalnewsnetwork.com",
+    "t": "Army offers land to private companies for power plants, data centers...",
+    "u": "https://federalnewsnetwork.com/army/2026/12/army-offers-its-land-to-private-companies-for-power-plants-data-centers-at-9-installations/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "nytimes.com",
     "t": "Melania Takes White House's Gilded Aesthetic to Kennedy Center Honors...",
     "u": "https://www.nytimes.com/2026/12/08/style/melania-trump-gold-pantsuit-kennedy-center-honors.html?unlocked_article_code=1.WVE.VRgq.ZAecvZaf8nAg&smid=url-share"
@@ -89,9 +124,23 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "nytimes.com",
-    "t": "The Don Says He's Paying for DC Projects. He's Using Public Money...",
-    "u": "https://www.nytimes.com/2026/12/07/us/politics/trump-dc-projects-public-money.html?unlocked_article_code=1.WVE.1lI_.fSrkrjIlygei&smid=url-share"
+    "s": "cnbc.com",
+    "t": "Husband faced up to $104M in NVIDIA-linked stock losses before helping reinstate Huang...",
+    "u": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "finance.yahoo.com",
+    "t": "Board sued by investor for rehiring...",
+    "u": "https://finance.yahoo.com/technology/articles/nvidia-board-sued-investor-rehiring-165322800.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "mediaite.com",
+    "t": "CNBC Cramer Has Nuclear Meltdown, Hurls Pens Over Jensen...",
+    "u": "https://www.mediaite.com/media/tv/cnbcs-jim-cramer-has-nuclear-meltdown-hurls-pens-at-co-host-over-jensen-huangs-garbage-testimony-why-did-you-do-this/"
    },
    {
     "f": "Main splash",
@@ -110,9 +159,30 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "washingtonpost.com",
+    "t": "IRS awards $300M to whistleblowers in tax evasion scheme...",
+    "u": "https://www.washingtonpost.com/business/2026/12/08/irs-awards-300-million-whistleblowers-tax-evasion-scheme"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "dnyuz.com",
     "t": "New Research Suggests You Don't Choose Your Adventure During Near-Death Experience...",
     "u": "https://dnyuz.com/2026/12/08/new-research-suggests-you-dont-get-to-choose-your-own-adventure-during-a-near-death-experience/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "studyfinds.com",
+    "t": "STUDY: Eating More Fish Linked To Lower Risk Of Depression...",
+    "u": "https://studyfinds.com/eating-fish-lower-depression-risk/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nypost.com",
+    "t": "Biden presidential library to be in Delaware public library after donations dry up...",
+    "u": "https://nypost.com/2026/12/08/us-news/joe-biden-presidential-library-to-be-hosted-by-delaware-facility-after-donations-dry-up/"
    },
    {
     "f": "Column 1",
@@ -124,30 +194,16 @@
    {
     "f": "Column 1",
     "p": null,
+    "s": "wsj.com",
+    "t": "Blows '28 Dem Race Wide Open...",
+    "u": "https://www.wsj.com/politics/elections/how-aoc-blew-the-2028-democratic-race-wide-open-3383dbae"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
     "s": "axios.com",
     "t": "Liberals eye El-Sayed presidential bid?",
     "u": "https://www.axios.com/2026/12/08/abdul-el-sayed-president-aoc-2028"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "cnbc.com",
-    "t": "Trump faced up to $104 million in NVIDIA-linked stock losses before helping reinstate Huang...",
-    "u": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "finance.yahoo.com",
-    "t": "Board sued by investor for rehiring...",
-    "u": "https://finance.yahoo.com/technology/articles/nvidia-board-sued-investor-rehiring-165322800.html"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "msn.com",
-    "t": "State Dept hack shuts payment tool...",
-    "u": "https://www.msn.com/en-us/news/news/ar-AA2j3rWb"
    },
    {
     "f": "Column 1",
@@ -168,7 +224,14 @@
     "p": null,
     "s": "dailymail.com",
     "t": "MICROSOFT issues urgent warning to humanity as bots take disturbing turn...",
-    "u": "https://www.dailymail.com/sciencetech/article-16353801/microsoft-ai-warning-humanity.html"
+    "u": "https://www.dailymail.com/sciencetech/article-16353801"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "the-sun.com",
+    "t": "Rogue AI ALREADY defying instructions...",
+    "u": "https://www.the-sun.com/tech/17414701"
    },
    {
     "f": "Column 1",
@@ -181,8 +244,43 @@
     "f": "Column 1",
     "p": null,
     "s": "nytimes.com",
+    "t": "Pollution Surged at Giant Musk Data Center, Satellite Shows...",
+    "u": "https://www.nytimes.com/interactive/2026/12/08/climate/spacex-ai-data-center-memphis-pollution.html?unlocked_article_code=1.WVE.UHk_.H8nmXyBtxaf2&smid=url-share"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nyc.streetsblog.org",
+    "t": "NYC's Most Reckless Driver... Man With Thousand Speeding Tickets...",
+    "u": "https://nyc.streetsblog.org/2026/12/08/the-man-with-a-thousand-speeding-tickets"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "variety.com",
+    "t": "Jeffrey Epstein TV Series Rejected by 'Every Single' Studio, Streamer, Network...",
+    "u": "https://variety.com/2026/tv/news/adam-mckay-jeffrey-epstein-series-rejected-every-studio-1236968421/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "wsj.com",
+    "t": "Chess Kingpin Accused of Masterminding a $4 Billion Fraud...",
+    "u": "https://www.wsj.com/sports/timur-turlov-chess-fide-sec-fraud-4b0f94f2"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nytimes.com",
     "t": "House of Singer James Taylor Destroyed by Fire in Massachusetts...",
     "u": "https://www.nytimes.com/2026/12/08/us/james-taylor-house-fire.html?unlocked_article_code=1.WVE.V66Z.KQF3jfa0Dw_q&smid=url-share"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "dailymail.com",
+    "t": "Two girls shot dead outside elementary school in Ohio... Developing...",
+    "u": "https://www.dailymail.com/news/article-16355187"
    },
    {
     "f": "Column 2",
@@ -190,6 +288,27 @@
     "s": "nytimes.com",
     "t": "New Images of Attack Satellite Highlight China's Rapid Space Advances...",
     "u": "https://www.nytimes.com/2026/12/08/us/politics/china-attack-satellite-space.html?unlocked_article_code=1.WVE.JeRx._poKSaxfm2Uo&smid=url-share"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "dailymail.com",
+    "t": "Chilling CIA 'cover-up' of Havana Syndrome brain injuries revealed in bombshell report...",
+    "u": "https://www.dailymail.com/news/article-16354139"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "cnbc.com",
+    "t": "AMAZON testing four-legged delivery bots in Austin...",
+    "u": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "sfgate.com",
+    "t": "WAYMO rides spike, but 49% of miles driven had no passenger...",
+    "u": "https://www.sfgate.com/article/22569532.php"
    },
    {
     "f": "Column 2",
@@ -215,9 +334,37 @@
    {
     "f": "Column 2",
     "p": null,
+    "s": "cbsnews.com",
+    "t": "Record-breaking 2,215-pound shark tracked off N Carolina coast...",
+    "u": "https://www.cbsnews.com/news/record-breaking-shark-magnus-north-carolina-ocearch/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
     "s": "theguardian.com",
     "t": "El Nino brings weird weather to east coast...",
     "u": "https://www.theguardian.com/environment/2026/dec/08/el-nino-brings-warm-weather-us-east-coast"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "Far-Right Party to Govern in Germany, First Time Since Hitler...",
+    "u": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right?unlocked_article_code=1.WVE.u6mH.HFi1KGpT_Fnu&smid=url-share"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "dw.com",
+    "t": "Who is Ulrich Siegmund?",
+    "u": "https://www.dw.com/en/a-80164823"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "apnews.com",
+    "t": "France presidential vote may mark end to political center...",
+    "u": "https://apnews.com/961b382a7cc6d109e013cf9f9d96ef1a"
    },
    {
     "f": "Column 2",
@@ -236,18 +383,18 @@
    {
     "f": "Column 2",
     "p": null,
-    "s": "apnews.com",
-    "t": "NASA Roman Space Telescope reveals vast beauty of universe...",
-    "u": "https://apnews.com/article/roman-space-telescope-nasa-stars-0168a7b1b98840cdd6f7f073f278fd6c"
+    "s": "hindustantimes.com",
+    "t": "Kids Still Scrolling Year After Australia's Social Media Ban...",
+    "u": "https://www.hindustantimes.com/world-news/us-news/101796704024008.html"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "hindustantimes.com",
-    "t": "Kids Still Scrolling Year After Australia's Social Media Ban...",
-    "u": "https://www.hindustantimes.com/world-news/us-news/one-year-into-australia-s-social-media-ban-a-new-study-suggests-most-teens-are-still-scrolling-101796704024008.html"
+    "s": "theguardian.com",
+    "t": "Genetic quirk allows horses to harness fart chemical for stamina...",
+    "u": "https://www.theguardian.com/lifeandstyle/2026/dec/08/horses-energy-from-sulphur-study"
    }
   ]
  },
- "fetched_at": "2026-12-08T17:47:18+00:00"
+ "fetched_at": "2026-12-09T03:20:48+00:00"
 }
