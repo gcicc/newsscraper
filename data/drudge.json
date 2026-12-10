@@ -5,23 +5,23 @@
    {
     "f": "Top left",
     "p": null,
-    "s": "wsj.com",
-    "t": "HOME SALES PLUNGE...",
-    "u": "https://www.wsj.com/economy/housing/homes-sales-in-november-plunged-to-their-lowest-level-since-2010-0c3844a7"
+    "s": "futurism.com",
+    "t": "OPENAI Shopping Around Replacement for Sam Altman...",
+    "u": "https://futurism.com/artificial-intelligence/openai-replacement-sam-altman"
    },
    {
     "f": "Top left",
     "p": null,
-    "s": "finance.yahoo.com",
-    "t": "WORST YEAR SINCE 1995!",
-    "u": "https://finance.yahoo.com/economy/article/the-whole-country-is-frustrated-november-home-sales-sink-tracking-toward-the-worst-year-since-1995-153013104.html"
+    "s": "cnbc.com",
+    "t": "NVDA discloses investigations from SEC, DOJ, Commerce, multiple states... Developing...",
+    "u": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
    },
    {
     "f": "Top left",
     "p": null,
-    "s": "apnews.com",
-    "t": "NIGHTMARE...",
-    "u": "https://apnews.com/article/home-sales-federal-reserve-interest-rates-0fa99c8ae5e6fcb3600b8ed7f3c9cc72"
+    "s": "washingtonpost.com",
+    "t": "May owe large fines... May revise past financial statements...",
+    "u": "https://www.washingtonpost.com/technology/2026/12/09/nvidia-says-it-may-owe-large-fines-it-reviews-chip-shipments-taiwan"
    },
    {
     "f": "Main splash",
@@ -33,9 +33,9 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "marketwatch.com",
-    "t": "FATE OF THE RATE",
-    "u": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808"
+    "s": "nytimes.com",
+    "t": "WARSH IGNORES LAME DUCK MORE INCREASES AHEAD",
+    "u": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html?unlocked_article_code=1.WlE.cO6r.5GoYsG5XdYAQ&smid=url-share"
    },
    {
     "f": "Main splash",
@@ -47,6 +47,34 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "axios.com",
+    "t": "REPORT: FBI director Kash Patel makes unusual visit to Moscow...",
+    "u": "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "cbsnews.com",
+    "t": "WHY?",
+    "u": "https://www.cbsnews.com/news/kash-patel-russia-fbi/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "nypost.com",
+    "t": "Rubio rips Zelensky's 'ungrateful' remarks...",
+    "u": "https://nypost.com/2026/12/09/us-news/rubio-rips-zelenskys-ungrateful-remarks-says-ukraine-wouldnt-exist-without-us-support/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "politico.com",
+    "t": "Marco leaves door open for White House bid...",
+    "u": "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "washingtonpost.com",
     "t": "Inside DOJ, judges describe threats, orders to lie, pressure to deport...",
     "u": "https://www.washingtonpost.com/nation/2026/12/09/inside-trumps-doj-judges-describe-threats-orders-lie-pressure-deport/"
@@ -54,9 +82,23 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "mediaite.com",
+    "t": "MCCONNELL GOODBYE... Struggles Through Last Senate Speech...",
+    "u": "https://www.mediaite.com/politics/mitch-mcconnell-struggles-through-speech-on-senate-floor-after-months-of-recovery/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "barrons.com",
     "t": "Pelosi Urges Sweeping Change In Farewell To Congress...",
     "u": "https://www.barrons.com/news/pelosi-urges-sweeping-change-in-farewell-to-us-congress-caabc710"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "usatoday.com",
+    "t": "Nancy said she asked Biden to take cognitive test...",
+    "u": "https://www.usatoday.com/story/news/politics/2026/12/09/93158403007/"
    },
    {
     "f": "Main splash",
@@ -75,13 +117,6 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "the-independent.com",
-    "t": "WHITE HOUSE ATTACK DOG CHEUNG OUT...",
-    "u": "https://www.the-independent.com/news/world/americas/us-politics/steven-cheung-resigns-trump-white-house-b3099103.html"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
     "s": "washingtonpost.com",
     "t": "Crossing The Don cost him his House seat. He's still on warpath...",
     "u": "https://www.washingtonpost.com/politics/2026/12/09/trumps-main-republican-antagonist-house-takes-his-last-stand/"
@@ -91,7 +126,7 @@
     "p": null,
     "s": "apnews.com",
     "t": "Canada unveils new foreign policy to cut US reliance...",
-    "u": "https://apnews.com/article/canada-foreign-policy-carney-trump-davos-anand-19c5f4b44bedcc568ab3fa7093ba4fa8"
+    "u": "https://apnews.com/19c5f4b44bedcc568ab3fa7093ba4fa8"
    },
    {
     "f": "Main splash",
@@ -99,6 +134,13 @@
     "s": "nytimes.com",
     "t": "Houthis Attack Iconic Saudi Skyscraper... 13 Injured...",
     "u": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html?unlocked_article_code=1.WlE.fPh2.h2KFmexqbeDp&smid=url-share"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "ynetnews.com",
+    "t": "Red Sea's hidden threat to global internet...",
+    "u": "https://www.ynetnews.com/opinions-analysis/article/sy001nmvxqg"
    },
    {
     "f": "Main splash",
@@ -113,6 +155,13 @@
     "s": "wsj.com",
     "t": "$220,000 VIP Service Offering Exclusive Access at Sporting Events and Concerts...",
     "u": "https://www.wsj.com/business/media/the-220-000-vip-service-offering-exclusive-access-at-sporting-events-and-concerts-9665002a"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "studyfinds.com",
+    "t": "STUDY: Herpes Infection Linked To Dementia...",
+    "u": "https://studyfinds.com/herpes-tied-to-dementia/"
    },
    {
     "f": "Column 1",
@@ -132,8 +181,15 @@
     "f": "Column 1",
     "p": null,
     "s": "barrons.com",
-    "t": "Hollywood Stars, Nostalgia And Politics: SUNDANCE Unveils Its Film Line-up...",
+    "t": "Hollywood Stars, Nostalgia And Politics: SUNDANCE 2027 Unveils Film Line-up...",
     "u": "https://www.barrons.com/news/hollywood-stars-nostalgia-and-politics-sundance-unveils-its-film-line-up-81b2c372"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "moviemaker.com",
+    "t": "Mamdani Doc...",
+    "u": "https://www.moviemaker.com/sundance-2027-mamdani-teletubbies/"
    },
    {
     "f": "Column 1",
@@ -159,9 +215,9 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "nytimes.com",
-    "t": "Pollution Surge at Musk Data Center...",
-    "u": "https://www.nytimes.com/interactive/2026/12/08/climate/spacex-ai-data-center-memphis-pollution.html?unlocked_article_code=1.WVE.UHk_.H8nmXyBtxaf2&smid=url-share"
+    "s": "kctv5.com",
+    "t": "Republican Sen. proposes 1-year moratorium on data centers nationwide...",
+    "u": "https://www.kctv5.com/2026/12/09/sen-josh-hawley-proposes-1-year-moratorium-data-centers-nationwide/"
    },
    {
     "f": "Column 1",
@@ -176,6 +232,20 @@
     "s": "nypost.com",
     "t": "Lonely bros flocking to brothels for 'system reboot'...",
     "u": "https://nypost.com/2026/12/08/tech/lonely-tech-bros-flocking-to-nevada-brothels-for-a-system-reboot-but-not-all-of-them-are-there-for-sex/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "dailycaller.com",
+    "t": "REPORT: Fauci Shared Intimate Secrets With Special Assistant He Nicknamed 'Bellissima'...",
+    "u": "https://dailycaller.com/2026/12/09/exclusive-anthony-fauci-messages-special-assistant-patricia-conrad/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "mediaite.com",
+    "t": "Kimmel Says He Nearly Retired But Stayed Because He Loves 'Sticking It Up' Trump's 'A*s Every Night'...",
+    "u": "https://www.mediaite.com/media/tv/jimmy-kimmel-says-he-nearly-retired-but-stayed-because-he-loves-sticking-it-up-trumps-as-every-night/"
    },
    {
     "f": "Column 1",
@@ -203,7 +273,7 @@
     "p": null,
     "s": "dailymail.com",
     "t": "Magic mushroom boom among young people as use triples...",
-    "u": "https://www.dailymail.com/news/article-16356441/Magic-mushroom-drugs-young-people-ketamine-cannabis.html"
+    "u": "https://www.dailymail.com/news/article-16356441"
    },
    {
     "f": "Column 1",
@@ -234,25 +304,81 @@
     "u": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate"
    },
    {
+    "f": "Column 1",
+    "p": null,
+    "s": "washingtonpost.com",
+    "t": "Alleged double life of DC embassy assistant sparks scandal in Colombia...",
+    "u": "https://www.washingtonpost.com/world/2026/12/08/alleged-double-life-dc-embassy-assistant-sparks-scandal-colombia/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "wsj.com",
+    "t": "HOME SALES PLUNGE...",
+    "u": "https://www.wsj.com/economy/housing/homes-sales-in-november-plunged-to-their-lowest-level-since-2010-0c3844a7"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "finance.yahoo.com",
+    "t": "WORST YEAR SINCE 1995!",
+    "u": "https://finance.yahoo.com/economy/article/the-whole-country-is-frustrated-november-home-sales-sink-tracking-toward-the-worst-year-since-1995-153013104.html"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "apnews.com",
+    "t": "BUYER, SELLER, NIGHTMARE...",
+    "u": "https://apnews.com/article/home-sales-federal-reserve-interest-rates-0fa99c8ae5e6fcb3600b8ed7f3c9cc72"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "thenewsground.com",
+    "t": "REPORT: UFC's Deal With the Russian Mafia...",
+    "u": "https://thenewsground.com/ufc-russian-mafia/"
+   },
+   {
     "f": "Column 2",
     "p": null,
     "s": "apnews.com",
     "t": "PARADISE LOST: Relentless blackouts hit US Virgin Islands as residents demand emergency declaration...",
-    "u": "https://apnews.com/article/us-virgin-islands-power-blackouts-wapa-bryan-dba8cbbf923bcaed565bd2753e04b3a5"
+    "u": "https://apnews.com/dba8cbbf923bcaed565bd2753e04b3a5"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "msn.com",
+    "t": "Wearing disguise, special forces commander reveals details of Maduro mission...",
+    "u": "https://www.msn.com/en-us/news/other/ar-AA2jdA2m"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "the-express.com",
+    "t": "Iran orders nationwide shutdown over gas shortages, flu outbreak...",
+    "u": "https://www.the-express.com/news/221232"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "ynetnews.com",
+    "t": "Israel right rallies against Eisenkot govt as Netanyahu vows political comeback...",
+    "u": "https://www.ynetnews.com/article/r1171bwx7x"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "jpost.com",
+    "t": "Musk agreed to grant Hamas STARLINK access...",
+    "u": "https://www.jpost.com/international/article-917602"
    },
    {
     "f": "Column 2",
     "p": null,
     "s": "nytimes.com",
-    "t": "Israel one vote away from post-Netanyahu era...",
-    "u": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html?unlocked_article_code=1.WlE.aZ1d.vM7Ru3VPvYdK&smid=url-share"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "washingtonpost.com",
-    "t": "Political vitriol intensifies as loss of power looms...",
-    "u": "https://www.washingtonpost.com/world/2026/12/09/israeli-right-political-vitriol-intensifies-loss-power-looms/"
+    "t": "He Invited Neighbors Over to Pray. Now Supremes Will Weigh In...",
+    "u": "https://www.nytimes.com/2026/12/09/us/ohio-prayer-gathering-supreme-court.html?unlocked_article_code=1.WlE.NOmC.pXwSQPT_D8NR&smid=url-share"
    },
    {
     "f": "Column 2",
@@ -285,16 +411,16 @@
    {
     "f": "Column 2",
     "p": null,
-    "s": "cbsnews.com",
-    "t": "Record 2,215-pound shark tracked off N Carolina...",
-    "u": "https://www.cbsnews.com/news/record-breaking-shark-magnus-north-carolina-ocearch/"
+    "s": "theguardian.com",
+    "t": "5 mins of vigorous activity day linked to 50% lower risk of dementia!",
+    "u": "https://www.theguardian.com/society/2026/dec/09/dementia-risk-vigorous-activity-exercise-study"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "theguardian.com",
-    "t": "5 mins of vigorous activity day linked to 50% lower risk of dementia!",
-    "u": "https://www.theguardian.com/society/2026/dec/09/dementia-risk-vigorous-activity-exercise-study"
+    "s": "usatoday.com",
+    "t": "Shoppers scramble as THC ban deadline nears...",
+    "u": "https://www.usatoday.com/story/money/2026/12/08/93132541007/"
    },
    {
     "f": "Column 2",
@@ -312,5 +438,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-09T17:41:58+00:00"
+ "fetched_at": "2026-12-10T07:24:31+00:00"
 }
