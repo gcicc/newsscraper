@@ -19,23 +19,23 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "telegraph.co.uk",
-    "t": "BIBI: TAKE TO THE STREETS!",
-    "u": "https://www.telegraph.co.uk/world-news/2026/12/11/israel-benjamin-netanyahu-election-gadi-eisenkot/"
+    "s": "dailymail.com",
+    "t": "MILWAUKEE MOSQUE SHOOTER LIVESTREAMS ATTACK",
+    "u": "https://www.dailymail.com/news/article-16363681"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "yahoo.com",
-    "t": "OUSTED PM FACES RECKONING",
-    "u": "https://www.yahoo.com/news/politics/articles/netanyahu-may-face-october-7-040454393.html"
+    "s": "the-sun.com",
+    "t": "26 SECONDS OF TERROR",
+    "u": "https://www.the-sun.com/news/17431791"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "nytimes.com",
-    "t": "EISENKOT PLANS SHARP COURSE CHANGE",
-    "u": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html?unlocked_article_code=1.XFE.98ux.4VhvlUu6oY-W&smid=url-share"
+    "s": "washingtonpost.com",
+    "t": "U.S. military issues, then abruptly rescinds, wartime order restricting uniform wear...",
+    "u": "https://www.washingtonpost.com/national-security/2026/12/11/military-issues-then-abruptly-rescinds-wartime-order-restricting-uniform-wear/"
    },
    {
     "f": "Main splash",
@@ -76,8 +76,22 @@
     "f": "Main splash",
     "p": null,
     "s": "yahoo.com",
-    "t": "Loomer escalates attacks on JD Vance as he eyes White House...",
+    "t": "Loomer escalates attacks on Vance as he eyes White House...",
     "u": "https://www.yahoo.com/news/articles/trump-loyalist-laura-loomer-escalates-110247415.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "vanityfair.com",
+    "t": "JD Crashed 'EMILY IN PARIS' Event at French Ambassador's Manse...",
+    "u": "https://www.vanityfair.com/story/jd-vance-crashed-an-emily-in-paris-event-at-the-french-ambassadors-manse"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "wsj.com",
+    "t": "The Bitter Feud Among That Gripped Mike Waltz's UN Outpost...",
+    "u": "https://www.wsj.com/politics/policy/the-bitter-feud-among-top-trump-appointees-that-gripped-mike-waltzs-u-n-outpost-f8eb10ff"
    },
    {
     "f": "Main splash",
@@ -105,7 +119,7 @@
     "p": null,
     "s": "apnews.com",
     "t": "Court rules Pentagon lacks authority to punish Sen. Mark Kelly for video to troops...",
-    "u": "https://apnews.com/article/pentagon-senator-hegseth-4c7bd35654b515da25f87e9050306ea4"
+    "u": "https://apnews.com/4c7bd35654b515da25f87e9050306ea4"
    },
    {
     "f": "Main splash",
@@ -113,6 +127,13 @@
     "s": "aei.org",
     "t": "Will 2027 Produce Global Debt Crisis?",
     "u": "https://www.aei.org/commentary/will-2027-produce-a-global-crisis/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "wsj.com",
+    "t": "Giant 401(k) Provider's Tech Outage Blocks Customer Access for 9 Days...",
+    "u": "https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51"
    },
    {
     "f": "Main splash",
@@ -140,14 +161,14 @@
     "p": null,
     "s": "apnews.com",
     "t": "Celebs, politicians, tech leaders caught up in huge passport breach...",
-    "u": "https://apnews.com/article/nigeria-immigration-breach-a82c296bab52506a727f79530b0c07d3"
+    "u": "https://apnews.com/a82c296bab52506a727f79530b0c07d3"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "nytimes.com",
-    "t": "Australia Under Siege as Hacks Spread to Banking, Retail and Government...",
-    "u": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html?unlocked_article_code=1.XFE.Gifw.C0SihcOrT7Xk&smid=url-share"
+    "s": "msn.com",
+    "t": "Hemp gummies now banned, as Congress ignores president...",
+    "u": "https://www.msn.com/en-us/money/general/ar-AA2jnJ9y"
    },
    {
     "f": "Main splash",
@@ -155,6 +176,13 @@
     "s": "wsj.com",
     "t": "Musk Building 64-Foot Wall Around His Data Center to Stop Noise...",
     "u": "https://www.wsj.com/tech/elon-musk-is-building-a-64-foot-wall-around-his-data-center-to-stop-the-noise-d5bd04d3"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "dailymail.com",
+    "t": "Elon bitter custody battle with blue-haired baby mama erupts in NYC courtroom showdown...",
+    "u": "https://www.dailymail.com/news/article-16362841"
    },
    {
     "f": "Column 1",
@@ -173,16 +201,9 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "nytimes.com",
-    "t": "Palestinians Express Cautious Optimism Under New Israeli Government...",
-    "u": "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html?unlocked_article_code=1.XFE.7BJu.NcYgrxuntulc&smid=url-share"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "thenationalnews.com",
-    "t": "Netanyahu Already Planning His Return to Power...",
-    "u": "https://www.thenationalnews.com/news/mena/2026/12/11/ousted-by-eisenkot-netanyahu-turns-focus-to-regaining-power/"
+    "s": "wsj.com",
+    "t": "Lutnick Slams Bessent Ahead of Senate Hearing...",
+    "u": "https://www.wsj.com/politics/national-security/lutnick-slams-bessent-to-senators-ahead-of-nvidia-hearing-next-week-6d0a52cc"
    },
    {
     "f": "Column 1",
@@ -201,9 +222,37 @@
    {
     "f": "Column 1",
     "p": null,
+    "s": "mediaite.com",
+    "t": "Architectural Firms Flee Lincoln Memorial Project: 'Holy Sh*t'...",
+    "u": "https://www.mediaite.com/media/news/architectural-firms-flee-trumps-lincoln-memorial-promenade-project-holy-shtits-so-overwrought-and-unthoughtful/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "msn.com",
+    "t": "ANTHROPIC insiders building sprawling bunkers with newfound wealth...",
+    "u": "https://www.msn.com/en-us/money/general/ar-AA2jmsrU"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "talkingpointsmemo.com",
+    "t": "Kristi Noem Tattooed at Rodeo...",
+    "u": "https://talkingpointsmemo.com/news/kristi-noem-tattoo-rodeo"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
     "s": "wsj.com",
     "t": "Behind Risky World of 'Looksmaxxing' Is 20-Year-Old Facing Criminal Charges...",
     "u": "https://www.wsj.com/health/clavicular-looksmaxxing-profile-824f2f5a"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "TROUBLES: Inside Tumult at New York Public Radio...",
+    "u": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html?unlocked_article_code=1.XFE.Gg3o.hzskzf_7NdrB&smid=url-share"
    },
    {
     "f": "Column 1",
@@ -215,16 +264,23 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "theatlantic.com",
-    "t": "19 Years Old and Suddenly In Charge... Runs Superior Court in AZ...",
-    "u": "https://www.theatlantic.com/politics/2026/12/sebastian-matta-teenager-arizona-clerk/689598/"
+    "s": "telegraph.co.uk",
+    "t": "BIBI: TAKE TO THE STREETS!",
+    "u": "https://www.telegraph.co.uk/world-news/2026/12/11/israel-benjamin-netanyahu-election-gadi-eisenkot/"
    },
    {
     "f": "Column 1",
     "p": null,
     "s": "nytimes.com",
-    "t": "Meet the New Movie Supervillain. His Power Is Money, and His Lair Is Silicon Valley...",
-    "u": "https://www.nytimes.com/2026/12/11/magazine/movie-supervillain-tech-bros.html?unlocked_article_code=1.XFE.72M7.pKyBhS4XhVOH&smid=url-share"
+    "t": "EISENKOT PLANS SHARP COURSE CHANGE...",
+    "u": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html?unlocked_article_code=1.XFE.98ux.4VhvlUu6oY-W&smid=url-share"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "theatlantic.com",
+    "t": "19 Years Old and Suddenly In Charge... Runs Superior Court in AZ...",
+    "u": "https://www.theatlantic.com/politics/2026/12/sebastian-matta-teenager-arizona-clerk/689598/"
    },
    {
     "f": "Column 1",
@@ -237,15 +293,15 @@
     "f": "Column 1",
     "p": null,
     "s": "washingtonpost.com",
-    "t": "Most revealing moments...",
-    "u": "https://www.washingtonpost.com/style/2026/12/11/four-most-revealing-moments-justin-timberlake-documentary/"
+    "t": "Is it cheating to take a GLP-1 drug?",
+    "u": "https://www.washingtonpost.com/health/2026/12/11/is-it-cheating-take-glp-1-drug/"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "Is it cheating to take a GLP-1 drug?",
-    "u": "https://www.washingtonpost.com/health/2026/12/11/is-it-cheating-take-glp-1-drug/"
+    "s": "ynetnews.com",
+    "t": "Hidden risks of animal organ supplements...",
+    "u": "https://www.ynetnews.com/health_science/article/bkh0uy9lxx"
    },
    {
     "f": "Column 1",
@@ -253,6 +309,13 @@
     "s": "studyfinds.com",
     "t": "Pets Replacing Children: 1 In 4 Millennials Prefer Animals...",
     "u": "https://studyfinds.com/childless-pet-owners-say-pet-beats-people/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "archive.is",
+    "t": "Cat overpopulation crisis in America. Housing feral cats could help...",
+    "u": "https://archive.is/rKdKh"
    },
    {
     "f": "Column 1",
@@ -273,7 +336,14 @@
     "p": null,
     "s": "independent.co.uk",
     "t": "California governor-elect urged to halt mass killing of Catalina Island deer...",
-    "u": "https://www.independent.co.uk/news/world/americas/catalina-island-deer-eradication-xavier-becerra-b3100659.html"
+    "u": "https://www.independent.co.uk/b3100659.html"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "pagesix.com",
+    "t": "Tarantino issues withering criticism of Hollywood's leading men...",
+    "u": "https://pagesix.com/2026/12/11/entertainment/quentin-tarantino-issues-withering-criticism-of-hollywoods-leading-men/"
    },
    {
     "f": "Column 2",
@@ -299,6 +369,20 @@
    {
     "f": "Column 2",
     "p": null,
+    "s": "cbsnews.com",
+    "t": "New Files: Mysterious 'smoke-like object' flying close to ground...",
+    "u": "https://www.cbsnews.com/news/ufo-files-9th-release-pentagon/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "telegraph.co.uk",
+    "t": "Burnham: I'm stockpiling dog food, water...",
+    "u": "https://www.telegraph.co.uk/news/2026/12/11/burnham-exclusive-interview-decade-threats/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
     "s": "nytimes.com",
     "t": "Italy's Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way...",
     "u": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html?unlocked_article_code=1.XFE.le2m.x65nX4ubrviF&smid=url-share"
@@ -307,15 +391,8 @@
     "f": "Column 2",
     "p": null,
     "s": "apnews.com",
-    "t": "'Mussolini'soccer chants for dictator's great-grandson stir debate over fascist legacy...",
-    "u": "https://apnews.com/article/romano-floriani-mussolini-lazio-soccer-e34aa8c6ae3da906594c0cfa921fe773"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "The Shadowy Operator Who Helped Bring MAGA to Latin America...",
-    "u": "https://www.nytimes.com/2026/12/11/world/americas/fernando-cerimedo-trump-latin-america.html?unlocked_article_code=1.XFE.Z2q_.SOH7p4OzGbFT&smid=url-share"
+    "t": "'Mussolini' soccer chants for dictator's great-grandson stir debate over fascist legacy...",
+    "u": "https://apnews.com/e34aa8c6ae3da906594c0cfa921fe773"
    },
    {
     "f": "Column 2",
@@ -330,8 +407,15 @@
     "s": "nytimes.com",
     "t": "Car Bomb Explodes in Kyiv, a New Type of Attack in Ukraine Capital...",
     "u": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html?unlocked_article_code=1.XFE.sVPP.Fr-BYY5g2dn8&smid=url-share"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "dailymail.com",
+    "t": "Russia's 'Doomsday Radio' broadcasts 23 mysterious messages with weapon of war buried in code...",
+    "u": "https://www.dailymail.com/sciencetech/article-16362687"
    }
   ]
  },
- "fetched_at": "2026-12-11T17:43:54+00:00"
+ "fetched_at": "2026-12-12T09:13:22+00:00"
 }
