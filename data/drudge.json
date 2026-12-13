@@ -3,38 +3,59 @@
   "failed_feeds": {},
   "items": [
    {
-    "f": "Top left",
-    "p": null,
-    "s": "theatlantic.com",
-    "t": "CUBAN COUP FOR THE HOLIDAYS?",
-    "u": "https://www.theatlantic.com/national-security/2026/12/cuba-regime-venezuela-trump/689758/"
-   },
-   {
     "f": "Main splash",
     "p": null,
     "s": "washingtonpost.com",
-    "t": "TRUMP TARGETS LINCOLN MEMORIAL",
-    "u": "https://www.washingtonpost.com/politics/2026/12/12/look-trumps-proposed-redesign-area-around-lincoln-memorial/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "telegraph.co.uk",
-    "t": "ARCHITECTS HORRIFIED",
-    "u": "https://www.telegraph.co.uk/us/news/2026/12/11/trumps-ai-makeover-lincoln-memorial-horrifies-architects/"
+    "t": "WHITE HOUSE EXODUS",
+    "u": "https://www.washingtonpost.com/politics/2026/12/13/white-house-has-seen-significant-turnover-staff-since-midterms/"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "msn.com",
-    "t": "The Don invited world leaders to his Doral resort. Many said no...",
-    "u": "https://www.msn.com/en-us/news/other/trump-invited-world-leaders-to-his-doral-resort-many-said-no/ar-AA2jq7bQ"
+    "t": "Trump, defying corruption concerns, to host G-20 at his private club...",
+    "u": "https://www.msn.com/en-us/news/other/ar-AA2jrJIV"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "washingtonpost.com",
+    "t": "To influence diplomacy, nothing beats a trip to Florida...",
+    "u": "https://www.washingtonpost.com/politics/2026/12/13/trumps-florida-diplomacy-happens-over-dinner/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "nypost.com",
+    "t": "Putin praises Melania, courts first lady to 'come to Russia'...",
+    "u": "https://nypost.com/2026/12/13/us-news/putin-praises-melania-trumps-humanitarian-work"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "cbsnews.com",
+    "t": "Did Republican efforts to redistrict House turn into dummymander?",
+    "u": "https://www.cbsnews.com/news/dummymander-republican-redistricting-congress-trump"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "Midterms End With GOP Victories in Louisiana House Runoffs...",
+    "u": "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html?unlocked_article_code=1.XlE.dvH9.zvwp52LrNzFA&smid=url-share"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "wsj.com",
+    "t": "Markets Freaking Out -- and That's Fine With Kevin Warsh...",
+    "u": "https://www.wsj.com/finance/stocks/markets-are-freaking-outand-thats-fine-with-kevin-warsh-4af86bf2"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "finance.yahoo.com",
-    "t": "Plunging Bank Stocks Dangerous Sign for Market...",
+    "t": "Plunging Bank Stocks Dangerous Sign...",
     "u": "https://finance.yahoo.com/markets/stocks/articles/plunging-bank-stocks-dangerous-sign-143000946.html"
    },
    {
@@ -61,6 +82,20 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "forbes.com",
+    "t": "How Eric Trump Lost $1 Billion...",
+    "u": "https://www.forbes.com/sites/danalexander/2026/12/11/how-eric-trump-lost-1-billion/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "How Epstein Built Web of Elite Men and Women He Exploited: 'Jeffreyland'...",
+    "u": "https://www.nytimes.com/interactive/2026/12/12/us/jeffrey-epstein-network.html?unlocked_article_code=1.XlE.2KCV.g-BHkfX4sZzd&smid=url-share"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "futurism.com",
     "t": "Sports Betting Linked to Staggering Increase in Bankruptcy and Suicide...",
     "u": "https://futurism.com/future-society/sports-betting-gambling-jp-morgan-mental-health"
@@ -68,30 +103,9 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "nytimes.com",
-    "t": "In Washington, FBI Agents Chafe at Endless Street Patrols...",
-    "u": "https://www.nytimes.com/2026/12/12/us/politics/dc-fbi-street-patrol.html?unlocked_article_code=1.XVE._8ZG.Aas38RPZBxl0&smid=url-share"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "theguardian.com",
-    "t": "NYC braces for another year of SantaCon... 'Run for the hills'...",
-    "u": "https://www.theguardian.com/us-news/2026/dec/12/new-york-city-santacon"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "the-sun.com",
-    "t": "Pitchers of urine, street brawls...",
-    "u": "https://www.the-sun.com/news/17425576/santacon-dark-underbelly-brawls-fraud-arrests/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "wsj.com",
-    "t": "After Merger Talks Fail, Musk's Biggest Fans Feeling Betrayed...",
-    "u": "https://www.wsj.com/business/autos/tesla-spacex-merger-elon-musk-investors-3e7b8f0a"
+    "s": "apnews.com",
+    "t": "Social Security cuts off some computer connections amid cyberattacks...",
+    "u": "https://apnews.com/90ae60c2ee614593815484c1bacf6930"
    },
    {
     "f": "Main splash",
@@ -110,79 +124,86 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "nytimes.com",
-    "t": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward...",
-    "u": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html?unlocked_article_code=1.XVE.5bcz.UEAI9bA3M1Nt&smid=url-share"
+    "s": "msn.com",
+    "t": "Judge blocks DC golf course redo, in latest setback for president's DC revamp...",
+    "u": "https://www.msn.com/en-us/news/other/ar-AA2jrD4w"
    },
    {
     "f": "Main splash",
+    "p": null,
+    "s": "dailymail.com",
+    "t": "Chicago moves to strip iconic park of name; Honor JESSE Jackson, not Andrew...",
+    "u": "https://www.dailymail.com/news/article-16365691"
+   },
+   {
+    "f": "Column 1",
     "p": null,
     "s": "wsj.com",
-    "t": "Glitch Disrupts Affordable Care Act Sign-Ups in Nine States...",
-    "u": "https://www.wsj.com/health/healthcare/tech-outage-disrupts-affordable-care-act-sign-ups-in-nine-states-b0ec0b1e"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "The Lavish Company Holiday Party is Back. $20,000 Tuna Anyone?",
-    "u": "https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html?unlocked_article_code=1.XVE.xzis.oS8yXCtQwswh&smid=url-share"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "theguardian.com",
-    "t": "Death Valley gleams as ancient lake reappears after record rainfall...",
-    "u": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "apnews.com",
-    "t": "UPDATE: 19-year-old man kills 1 and wounds another in 'targeted attack' at Milwaukee mosque...",
-    "u": "https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "afp.com",
-    "t": "Ballistic armor with swastika on it...",
-    "u": "https://www.afp.com/en/gunman-swastika-kills-one-us-mosque-being-shot"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "aol.de",
-    "t": "White nationalist screed...",
-    "u": "https://www.aol.de/articles/investigators-probing-white-nationalist-screed-011927000.html"
+    "t": "Wall Street Crusader Carl Icahn Fighting to Save Crumbling Empire...",
+    "u": "https://www.wsj.com/articles/wall-street-crusader-carl-icahn-is-fighting-to-save-his-crumbling-empire-d545cfa1"
    },
    {
     "f": "Column 1",
     "p": null,
     "s": "mediaite.com",
-    "t": "Video Shows Downed Gunman...",
-    "u": "https://www.mediaite.com/crime/video-appears-to-show-mosque-gunman-after-being-mortally-wounded/"
+    "t": "ICE Vows to Deport President of the Islamic Society of Milwaukee After Mosque Shooting...",
+    "u": "https://www.mediaite.com/media/ice-vows-to-deport-president-of-the-islamic-society-of-milwaukee-after-mosque-shooting/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "dailymail.com",
+    "t": "Far-right activist taken into custody after police officer struck by vehicle...",
+    "u": "https://www.dailymail.com/news/article-16365667"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "aol.de",
+    "t": "Attacker's white nationalist screed...",
+    "u": "https://www.aol.de/articles/investigators-probing-white-nationalist-screed-011927000.html"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "telegraph.co.uk",
+    "t": "Flee or face invasion, USA warns Cuba leaders...",
+    "u": "https://www.telegraph.co.uk/world-news/2026/12/12/flee-or-face-invasion-us-warns-cuba-leaders/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "wsj.com",
+    "t": "Europe On Brink of War. Nobody Wants To Admit It...",
+    "u": "https://www.wsj.com/world/europe/russia-shadow-war-europe-ukraine-4889acdf"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "telegraph.co.uk",
+    "t": "Putin plan to become Europe's overlord and disband NATO...",
+    "u": "https://www.telegraph.co.uk/world-news/2026/12/13/putins-plan-to-become-europes-overlord-and-disband-nato/"
    },
    {
     "f": "Column 1",
     "p": null,
     "s": "nytimes.com",
-    "t": "As Muslims Reach New Civic and Social Heights, Threats and Attacks Follow...",
-    "u": "https://www.nytimes.com/2026/12/12/us/muslims-reaction-violence-milwaukee-shooting.html?unlocked_article_code=1.XVE.cP4l.p5IILxf5Su0y&smid=url-share"
+    "t": "Quirk of Russian Geography Suddenly Becomes Flashpoint...",
+    "u": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html?unlocked_article_code=1.XVE.gEkV.j31kyPHiZQII&smid=url-share"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "apnews.com",
-    "t": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,700...",
-    "u": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d"
+    "s": "cbsnews.com",
+    "t": "13 killed, 1,700 injured after huge blasts at explosives factory in Serbia...",
+    "u": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "nytimes.com",
-    "t": "Explosion Comes as Nation Awaits New Govt...",
-    "u": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-student-movement-deciding-government.html?unlocked_article_code=1.XVE.Rpwr.Ez0JI6njvPMp&smid=url-share"
+    "s": "msn.com",
+    "t": "'As if atomic bomb had hit'...",
+    "u": "https://www.msn.com/en-us/news/other/ar-AA2jq4XG"
    },
    {
     "f": "Column 1",
@@ -195,29 +216,22 @@
     "f": "Column 1",
     "p": null,
     "s": "telegraph.co.uk",
-    "t": "Student party rises from ashes of protests to oust Trump ally...",
-    "u": "https://www.telegraph.co.uk/world-news/2026/12/12/kushner-albania-rama-kosova-thunberg-dua-lipa/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "wsj.com",
-    "t": "Europe On Brink of War. Nobody Wants To Admit It...",
-    "u": "https://www.wsj.com/world/europe/russia-shadow-war-europe-ukraine-4889acdf"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "Quirk of Russian Geography Suddenly Becomes Flashpoint...",
-    "u": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html?unlocked_article_code=1.XVE.gEkV.j31kyPHiZQII&smid=url-share"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "telegraph.co.uk",
     "t": "Eisenkot orders detention for violent Israeli settlers...",
     "u": "https://www.telegraph.co.uk/world-news/2026/12/11/israel-orders-detention-violent-settlers-west-bank/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "msn.com",
+    "t": "Inside shadowy LAPD unit sending officers deep undercover -- to bust fellow cops...",
+    "u": "https://www.msn.com/en-us/news/other/ar-AA2joVGb"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "dailymail.com",
+    "t": "Police force in Oklahoma town resigns after video of cop pepper-spraying 70-year-old sparks outrage...",
+    "u": "https://www.dailymail.com/news/article-16365511"
    },
    {
     "f": "Column 1",
@@ -231,21 +245,28 @@
     "p": null,
     "s": "dailymail.com",
     "t": "Study reveals how erotic fantasies can be 'rehearsal' for real-life affairs...",
-    "u": "https://www.dailymail.com/sciencetech/article-16353371/sex-dreams-study-erotic-fantasies-affairs.html"
+    "u": "https://www.dailymail.com/sciencetech/article-16353371"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "foxnews.com",
+    "t": "American woman, 116, becomes world's oldest living person, credits God for longevity...",
+    "u": "https://www.foxnews.com/lifestyle/american-woman-116-becomes-worlds-oldest-living-person-credits-god-longevity"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "irishstar.com",
-    "t": "ROSIE RETURNS TO USA...",
-    "u": "https://www.irishstar.com/culture/entertainment/rosie-odonnell-ireland-nyc-return-37971417"
+    "s": "breitbart.com",
+    "t": "LA Mayor-Elect Goes Full Girlboss, Selects All-Female Staff...",
+    "u": "https://www.breitbart.com/politics/2026/12/12/los-angeles-mayor-elect-nithya-raman-goes-full-girlboss-selects-all-female-staff/"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "nytimes.com",
-    "t": "From the Riviera, Mayor of Cannes Shakes Up France's Election...",
-    "u": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html?unlocked_article_code=1.XVE.9ayW.T_zhaprC9cQ0&smid=url-share"
+    "s": "wsj.com",
+    "t": "The Women Driving Europe's Rightward Shift...",
+    "u": "https://www.wsj.com/world/europe/these-two-women-are-driving-europes-rightward-shift-da052af5"
    },
    {
     "f": "Column 2",
@@ -257,9 +278,9 @@
    {
     "f": "Column 2",
     "p": null,
-    "s": "france24.com",
-    "t": "Catalan separatist renews call for independence after return to Spain...",
-    "u": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile"
+    "s": "the-sun.com",
+    "t": "Allied bombing of Germany in WWII was 'crime against humanity,' AfD leader...",
+    "u": "https://www.the-sun.com/news/17437497"
    },
    {
     "f": "Column 2",
@@ -271,43 +292,29 @@
    {
     "f": "Column 2",
     "p": null,
-    "s": "nytimes.com",
-    "t": "The Electrical Grid That Couldn't Stay Current...",
-    "u": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html?unlocked_article_code=1.XVE.-Gka.OBfJ2AmMyPmf&smid=url-share"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "hollywoodreporter.com",
-    "t": "Tarantino Says It's Hard to Find 'Real Men' to Cast in Modern Hollywood...",
-    "u": "https://www.hollywoodreporter.com/movies/movie-news/quentin-tarantino-real-men-cast-hollywood-1236775315/"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "wsj.com",
-    "t": "Murder, Trust Fund and Bitter Battle Over Defending Nick Reiner...",
-    "u": "https://www.wsj.com/us-news/rob-reiner-murder-case-nick-michele-trust-inheritance-f9236828"
+    "s": "yahoo.com",
+    "t": "Four men tied to sovereign-citizen group charged after 'kill' list names congressman...",
+    "u": "https://www.yahoo.com/news/us/articles/four-men-tied-sovereign-citizen-213740802.html"
    },
    {
     "f": "Column 2",
     "p": null,
     "s": "nytimes.com",
-    "t": "ICE Claims Authority to Investigate Own Shootings...",
-    "u": "https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html?unlocked_article_code=1.XVE.87HY.ffZN2biAeHaT&smid=url-share"
+    "t": "TMZ Humanizing Congress, iPhone Interview at a Time...",
+    "u": "https://www.nytimes.com/2026/12/13/us/politics/tmz-dc-congress.html?unlocked_article_code=1.XlE.XKVT.syTWTxmbbD5N&smid=url-share"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "Detainees staging hunger strikes, protests to decry conditions...",
-    "u": "https://www.washingtonpost.com/immigration/2026/12/12/ice-detainees-staging-hunger-strikes-protests-decry-conditions-advocates-say/"
+    "s": "msn.com",
+    "t": "Gen Z real estate agents crash into harsh reality...",
+    "u": "https://www.msn.com/en-us/news/other/ar-AA2jruMS"
    },
    {
     "f": "Column 2",
     "p": null,
     "s": "realtor.com",
-    "t": "Affordable East Coast Cities Emerge as Top Housing Markets for 2027...",
+    "t": "Affordable East Coast Cities Emerge as Top Markets...",
     "u": "https://www.realtor.com/news/trends/affordable-east-coast-cities-top-housing-markets-2027/"
    },
    {
@@ -320,11 +327,18 @@
    {
     "f": "Column 2",
     "p": null,
-    "s": "wsj.com",
-    "t": "It Takes Five Seconds to RSVP. Why Has Everyone Stopped Doing It?",
-    "u": "https://www.wsj.com/lifestyle/it-takes-five-seconds-to-rsvp-why-has-everyone-stopped-doing-it-6fa9b8fb"
+    "s": "theguardian.com",
+    "t": "Inside Bali anaesthesia tattoo tourism boom: 'Whole body, finished pain-free while you sleep'...",
+    "u": "https://www.theguardian.com/fashion/ng-interactive/2026/dec/13/your-whole-body-finished-pain-free-while-you-sleep-inside-balis-anaesthesia-tattoo-tourism-boom"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "cbsnews.com",
+    "t": "LA home of KILLERS guitarist hit by burglars while wife, baby inside: 'Jumped out of window to escape'...",
+    "u": "https://www.cbsnews.com/losangeles/news/brentwood-los-angeles-the-killers-dave-keuning-wife-baby-home-burglary/"
    }
   ]
  },
- "fetched_at": "2026-12-13T01:50:55+00:00"
+ "fetched_at": "2026-12-13T15:39:10+00:00"
 }
