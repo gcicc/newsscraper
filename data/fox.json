@@ -4,178 +4,577 @@
   "items": [
    {
     "f": "Latest",
+    "p": "2026-12-13T01:13:49+00:00",
+    "s": null,
+    "t": "LAPD investigating after break-in at The Killers guitarist Dave Keuning's $17M Brentwood home",
+    "u": "https://www.foxnews.com/entertainment/lapd-investigating-break-in-at-the-killers-guitarist-dave-keunings-17m-brentwood-home"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-13T01:02:06+00:00",
+    "s": null,
+    "t": "Ohio State superstar wide receiver Jeremiah Smith wins the 2026 Heisman Trophy",
+    "u": "https://www.foxnews.com/outkick-sports/ohio-state-superstar-wide-receiver-jeremiah-smith-wins-2026-heisman-trophy"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-12T23:55:07+00:00",
+    "s": null,
+    "t": "Army defeats Navy 27-24 in thriller featuring Trump, Air Force One flyover and record field goal",
+    "u": "https://www.foxnews.com/outkick-sports/army-defeats-navy-27-24-thriller-featuring-trump-air-force-one-flyover-record-field-goal"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-12T23:47:36+00:00",
+    "s": null,
+    "t": "Netanyahu vows political comeback as supporters rally against Israel's new government: 'We will return'",
+    "u": "https://www.foxnews.com/world/netanyahu-vows-political-comeback-supporters-rally-against-israels-new-government-we-will-return"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-12T23:31:06+00:00",
+    "s": null,
+    "t": "Jennifer Lopez and her kids 'were sobbing' together after their emotions \u2018exploded\u2019 during Ben Affleck split",
+    "u": "https://www.foxnews.com/entertainment/jennifer-lopez-kids-sobbing-emotions-exploded-ben-affleck-split"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-12T23:25:06+00:00",
+    "s": null,
+    "t": "Missing Texas mom may have been pushed off bridge after crash and eaten by alligators, prosecutor says",
+    "u": "https://www.foxnews.com/us/missing-texas-mom-pushed-off-bridge-crash-eaten-alligators-prosecutor-says"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-12T23:18:53+00:00",
+    "s": null,
+    "t": "Elizabeth Hurley stuns in new bikini photos on Instagram from her recent 'little beach escape'",
+    "u": "https://www.foxnews.com/entertainment/elizabeth-hurley-stuns-new-bikini-photos-instagram-little-beach-escape"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-12T23:10:11+00:00",
+    "s": null,
+    "t": "'If you can play, they will find you': Veteran recruiting analyst talks changes, similarities in industry",
+    "u": "https://www.foxnews.com/outkick-sports/if-you-can-play-they-will-find-you-veteran-recruiting-analyst-talks-changes-similarities-industry"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-12T22:40:29+00:00",
+    "s": null,
+    "t": "Luka Doncic plays Santa Claus by dishing out an absurd number of high-end coffee machines",
+    "u": "https://www.foxnews.com/outkick-sports/luka-doncic-plays-santa-claus-dishing-absurd-number-high-end-coffee-machines"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-12T22:12:57+00:00",
+    "s": null,
+    "t": "EXCLUSIVE: Christian school worker loses job over Bible verse, says she forgives officials who fired her",
+    "u": "https://www.foxnews.com/lifestyle/exclusive-christian-school-worker-loses-job-over-bible-verse-says-forgives-officials-fired-her"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-12T22:12:54+00:00",
+    "s": null,
+    "t": "Brian Kelly returns to college football, gets hired by Western Michigan a year after being fired by LSU",
+    "u": "https://www.foxnews.com/outkick-sports/brian-kelly-returns-college-football-hired-western-michigan-year-after-fired-lsu"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-12T21:55:32+00:00",
+    "s": null,
+    "t": "Eileen Gu accuses influencer of bullying, harassment after backlash for delayed Jacky Liang response",
+    "u": "https://www.foxnews.com/outkick-sports/eileen-gu-accuses-influencer-bullying-harassment-backlash-delayed-jacky-liang-response"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-12T21:54:01+00:00",
+    "s": null,
+    "t": "\u2018White Lotus\u2019 star Alexandra Daddario rejects grueling Hollywood workouts at 40 for routines that \u2018feel good\u2019",
+    "u": "https://www.foxnews.com/entertainment/white-lotus-star-alexandra-daddario-rejects-grueling-hollywood-workouts-40-routines-feel-good"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-12T21:35:26+00:00",
+    "s": null,
+    "t": "Soaring airline bag fees fuel booming $250M travel trend that skips check-in lines",
+    "u": "https://www.foxnews.com/travel/soaring-airline-bag-fees-fuel-booming-250m-travel-trend-skips-check-in-lines"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-12T21:05:14+00:00",
+    "s": null,
+    "t": "Charlie Sheen and Denise Richards recall armed agents searching their plane for drugs with guns drawn",
+    "u": "https://www.foxnews.com/entertainment/charlie-sheen-denise-richards-recall-armed-agents-searching-plane-drugs-guns-drawn"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-12T20:45:13+00:00",
+    "s": null,
+    "t": "Trump cheered at Army-Navy game ahead of coin toss",
+    "u": "https://www.foxnews.com/outkick-sports/trump-cheered-army-navy-game-ahead-coin-toss"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-12T20:39:59+00:00",
+    "s": null,
+    "t": "Killed NYC chef's family believes 'the system has failed them,' says 18-month max sentence is 'hard to accept'",
+    "u": "https://www.foxnews.com/media/killed-nyc-chefs-family-believes-system-failed-them-says-18-month-max-sentence-hard-accept"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-12T20:12:57+00:00",
+    "s": null,
+    "t": "Ryan Lee, top golf prospect who verbally committed to Oklahoma State, dead at 17",
+    "u": "https://www.foxnews.com/outkick-sports/ryan-lee-top-golf-prospect-verbally-committed-oklahoma-state-dead-17"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-12T20:12:55+00:00",
+    "s": null,
+    "t": "Robert Pattinson laments the death of classic masculinity and 'virile heroism' in modern Hollywood",
+    "u": "https://www.foxnews.com/media/robert-pattinson-laments-death-classic-masculinity-virile-heroism-modern-hollywood"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-12T20:00:26+00:00",
+    "s": null,
+    "t": "Dean McDermott admits addiction made Tori Spelling and their kids \u2018afraid\u2019 of him",
+    "u": "https://www.foxnews.com/entertainment/dean-mcdermott-admits-addiction-made-tori-spelling-kids-afraid"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-12T19:43:00+00:00",
+    "s": null,
+    "t": "Drinking for two specific reasons carries major addiction risks across adulthood",
+    "u": "https://www.foxnews.com/health/drinking-two-specific-reasons-carries-major-addiction-risks-across-adulthood"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-12T19:30:48+00:00",
+    "s": null,
+    "t": "Venezuelan opposition leader backs Trump admin's 2027 'transition to democracy' timeline",
+    "u": "https://www.foxnews.com/media/venezuelan-opposition-leader-backs-trump-admin-2027-transition-democracy-timeline"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-12T19:29:02+00:00",
+    "s": null,
+    "t": "Army cadets display hysterical 'communism' sign ahead of game against Navy on College GameDay",
+    "u": "https://www.foxnews.com/outkick-sports/army-cadets-display-hysterical-communism-sign-ahead-game-navy-college-gameday"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-12T19:00:26+00:00",
+    "s": null,
+    "t": "Etiquette expert calls out Nicky Hilton for judging her nanny\u2019s lobster salad order",
+    "u": "https://www.foxnews.com/media/etiquette-expert-calls-out-nicky-hilton-judging-her-nannys-lobster-salad-order"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-12T19:00:23+00:00",
+    "s": null,
+    "t": "Man allegedly confessed to Navy vet\u2019s killing and walked free \u2013 until old recording caught up with him",
+    "u": "https://www.foxnews.com/us/man-allegedly-confessed-navy-vets-killing-walked-free-until-old-recording-caught-him"
+   },
+   {
+    "f": "Opinion",
+    "p": "2026-12-12T18:24:06+00:00",
+    "s": null,
+    "t": "DAVID MARCUS: Blue Virginia\u2019s new gun restrictions have West Virginia seeing red.",
+    "u": "https://www.foxnews.com/opinion/david-marcus-blue-virginias-new-gun-restrictions-west-virginia-seeing-red"
+   },
+   {
+    "f": "Media",
+    "p": "2026-12-12T18:23:27+00:00",
+    "s": null,
+    "t": "El-Sayed warns Democrats not to 'stand in the way' of healthcare deal bearing Trump's name",
+    "u": "https://www.foxnews.com/media/el-sayed-warns-democrats-not-stand-way-health-care-deal-bearing-trumps-name"
+   },
+   {
+    "f": "Entertainment",
+    "p": "2026-12-12T18:00:36+00:00",
+    "s": null,
+    "t": "Taylor Swift pregnancy rumors heat up as her past warning against \u2018invasive\u2019 speculation resurfaces",
+    "u": "https://www.foxnews.com/entertainment/taylor-swift-pregnancy-rumors-heat-past-warning-against-invasive-speculation-resurfaces"
+   },
+   {
+    "f": "Tech",
+    "p": "2026-12-12T17:47:00+00:00",
+    "s": null,
+    "t": "What scammers can learn about retirees in minutes",
+    "u": "https://www.foxnews.com/tech/what-scammers-can-learn-about-retirees-minutes"
+   },
+   {
+    "f": "Entertainment",
+    "p": "2026-12-12T17:40:26+00:00",
+    "s": null,
+    "t": "Rosie O'Donnell ditches Ireland, moves back to US permanently nearly two years after fleeing Trump",
+    "u": "https://www.foxnews.com/entertainment/rosie-odonnell-ditches-ireland-moves-back-us-permanently-nearly-two-years-after-fleeing-trump"
+   },
+   {
+    "f": "Opinion",
+    "p": "2026-12-12T17:38:37+00:00",
+    "s": null,
+    "t": "JONATHAN TURLEY: Democrats' agenda shifts from affordability to accountability",
+    "u": "https://www.foxnews.com/opinion/jonathan-turley-democrats-agenda-shifts-affordability-accountability"
+   },
+   {
+    "f": "U.S.",
+    "p": "2026-12-12T17:26:23+00:00",
+    "s": null,
+    "t": "Fox News True Crime Newsletter: Socialite killed, Mangione murder case, Kohberger takes aim at judge",
+    "u": "https://www.foxnews.com/us/fox-news-true-crime-newsletter-socialite-killed-mangione-murder-case-kohberger-takes-aim-judge"
+   },
+   {
+    "f": "Media",
+    "p": "2026-12-12T17:00:29+00:00",
+    "s": null,
+    "t": "Jimmy Stewart nearly quit Hollywood after WWII until 'It's a Wonderful Life' co-star changed his mind",
+    "u": "https://www.foxnews.com/media/jimmy-stewart-nearly-quit-hollywood-after-wwii-wonderful-life-co-star-changed-his-mind"
+   },
+   {
+    "f": "Entertainment",
+    "p": "2026-12-12T16:30:50+00:00",
+    "s": null,
+    "t": "Test your pop culture: From Hollywood to the Heartland",
+    "u": "https://www.foxnews.com/entertainment/test-your-pop-culture-from-hollywood-heartland-35"
+   },
+   {
+    "f": "U.S.",
+    "p": "2026-12-12T16:20:37+00:00",
+    "s": null,
+    "t": "Federal prosecutors compare Mangione's murder to terrorism, call him 'profoundly dangerous'",
+    "u": "https://www.foxnews.com/us/federal-prosecutors-compare-mangione-murder-terrorism-call-profoundly-dangerous"
+   },
+   {
+    "f": "Entertainment",
+    "p": "2026-12-12T15:27:53+00:00",
+    "s": null,
+    "t": "Jamie Kennedy blasts Hollywood stars as \u2018f---ing liars\u2019 for turning on Trump after kissing up to him for years",
+    "u": "https://www.foxnews.com/entertainment/jamie-kennedy-blasts-hollywood-stars-f-ing-liars-turning-trump-after-kissing-up-him-years"
+   },
+   {
+    "f": "Travel",
+    "p": "2026-12-12T15:04:53+00:00",
+    "s": null,
+    "t": "Cruise passengers erupt when entitled vacationer hoards prime poolside deck space",
+    "u": "https://www.foxnews.com/travel/cruise-passengers-erupt-entitled-vacationer-hoards-prime-poolside-deck-space"
+   },
+   {
+    "f": "World",
+    "p": "2026-12-12T15:00:33+00:00",
+    "s": null,
+    "t": "Inside Israel\u2019s diplomatic reset: Eisenkot government looks to rebuild US ties, reshape Middle East alliances",
+    "u": "https://www.foxnews.com/world/inside-israels-diplomatic-reset-eisenkot-government-looks-rebuild-us-ties-reshape-middle-east-alliances"
+   },
+   {
+    "f": "Media",
+    "p": "2026-12-12T15:00:27+00:00",
+    "s": null,
+    "t": "Riley Gaines calls out left's body positivity hypocrisy after Susan Dell mocked over White House visit",
+    "u": "https://www.foxnews.com/media/riley-gaines-calls-out-lefts-body-positivity-hypocrisy-susan-dell-mocked-white-house-visit"
+   },
+   {
+    "f": "Entertainment",
+    "p": "2026-12-12T15:00:23+00:00",
+    "s": null,
+    "t": "Jacky Liang Day: Asian Hollywood actors condemn subway attackers who killed Chinese chef",
+    "u": "https://www.foxnews.com/entertainment/jacky-liang-day-asian-hollywood-actors-condemn-subway-attackers-who-killed-chinese-chef"
+   },
+   {
+    "f": "Politics",
+    "p": "2026-12-12T15:00:15+00:00",
+    "s": null,
+    "t": "Biden was \u2018proud\u2019 of his clemency record; now, inmates he freed are accused of returning to their old crimes",
+    "u": "https://www.foxnews.com/politics/biden-proud-clemency-record-inmates-freed-accused-returning-old-crimes"
+   },
+   {
+    "f": "World",
+    "p": "2026-12-12T14:52:57+00:00",
+    "s": null,
+    "t": "Massive factory blasts kill at least 11, injure more than 1,700 as officials refuse to rule out 'sabotage'",
+    "u": "https://www.foxnews.com/world/massive-factory-blasts-kill-least-11-injure-more-1600-officials-refuse-rule-out-sabotage"
+   },
+   {
+    "f": "Lifestyle",
+    "p": "2026-12-12T14:35:30+00:00",
+    "s": null,
+    "t": "Built from Scratch: How apartment-baked brownies grew into a nationwide business",
+    "u": "https://www.foxnews.com/lifestyle/built-scratch-apartment-baked-brownies-grew-nationwide-business"
+   },
+   {
+    "f": "Media",
+    "p": "2026-12-12T14:01:49+00:00",
+    "s": null,
+    "t": "Joy Behar goes to bat for Vance as \u2018The View\u2019 co-hosts debate whether VP is \u2018likable\u2019",
+    "u": "https://www.foxnews.com/media/joy-behar-goes-bat-vance-view-co-hosts-debate-whether-vp-likable"
+   },
+   {
+    "f": "Politics",
+    "p": "2026-12-12T14:00:55+00:00",
+    "s": null,
+    "t": "Outgoing GOP senators jeopardize key Trump diplomatic picks as Dem majority looms",
+    "u": "https://www.foxnews.com/politics/outgoing-gop-senators-jeopardize-key-trump-diplomatic-picks-dem-majority-looms"
+   },
+   {
+    "f": "Opinion",
+    "p": "2026-12-12T13:50:24+00:00",
+    "s": null,
+    "t": "AOC hasn\u2019t quit the presidential race; she\u2019s just found a smarter way to run in it",
+    "u": "https://www.foxnews.com/opinion/aoc-hasnt-quit-presidential-race-shes-just-found-smarter-way-run-it"
+   },
+   {
+    "f": "Politics",
+    "p": "2026-12-12T13:44:13+00:00",
+    "s": null,
+    "t": "AOC pushes back on Trump\u2019s National Guard approach in wake of deadly NYC subway attack: \u2018Challenging dynamic\u2019",
+    "u": "https://www.foxnews.com/politics/aoc-pushes-back-trumps-national-guard-approach-wake-deadly-nyc-subway-attack-challenging-dynamic"
+   },
+   {
+    "f": "Entertainment",
+    "p": "2026-12-12T13:00:59+00:00",
+    "s": null,
+    "t": "Jessica Biel admits Justin Timberlake's tours leave her 'pissed off,' worried about their kids",
+    "u": "https://www.foxnews.com/entertainment/jessica-biel-admits-justin-timberlake-tours-leave-her-pissed-off-worried-about-their-kids"
+   },
+   {
+    "f": "Health",
+    "p": "2026-12-12T13:00:48+00:00",
+    "s": null,
+    "t": "What Warren Buffett\u2019s decades-long \u2018throuple\u2019 reveals about modern marriage",
+    "u": "https://www.foxnews.com/health/warren-buffett-decades-long-throuple-reveals-modern-marriage"
+   },
+   {
+    "f": "U.S.",
+    "p": "2026-12-12T13:00:19+00:00",
+    "s": null,
+    "t": "Florida police officer accused of misusing Flock cameras hundreds of times to track women he dated",
+    "u": "https://www.foxnews.com/us/florida-police-officer-accused-misusing-flock-cameras-hundreds-times-track-women-he-dated"
+   },
+   {
+    "f": "Opinion",
+    "p": "2026-12-12T13:00:19+00:00",
+    "s": null,
+    "t": "Broadcast networks can't resist censoring how Biden\u2019s USAID targeted Americans",
+    "u": "https://www.foxnews.com/opinion/broadcast-networks-cant-resist-censoring-biden-usaid-targeted-americans"
+   },
+   {
+    "f": "Lifestyle",
+    "p": "2026-12-12T12:54:28+00:00",
+    "s": null,
+    "t": "Wacky waving inflatable tube guy and other fun, quirky stocking stuffers",
+    "u": "https://www.foxnews.com/lifestyle/wacky-waving-inflatable-tube-guy-fun-quirky-stocking-stuffers"
+   },
+   {
+    "f": "Tech",
+    "p": "2026-12-12T12:39:16+00:00",
+    "s": null,
+    "t": "How AI could affect your holiday return refunds",
+    "u": "https://www.foxnews.com/tech/how-ai-could-affect-holiday-return-refunds"
+   },
+   {
+    "f": "U.S.",
+    "p": "2026-12-12T12:00:42+00:00",
+    "s": null,
+    "t": "Kidnapping survivor Elizabeth Smart exposes predator 'red flags,' warns women to stop being polite to survive",
+    "u": "https://www.foxnews.com/us/kidnapping-survivor-elizabeth-smart-exposes-predator-red-flags-warns-women-stop-being-polite-survive"
+   },
+   {
+    "f": "Media",
+    "p": "2026-12-12T12:00:33+00:00",
+    "s": null,
+    "t": "Andy Richter reveals how 'Elf' was almost a very different movie \u2014 and nearly wasn't made at all",
+    "u": "https://www.foxnews.com/media/andy-richter-reveals-elf-almost-very-different-movie-nearly-wasnt-made"
+   },
+   {
+    "f": "Politics",
+    "p": "2026-12-12T12:00:27+00:00",
+    "s": null,
+    "t": "Watch: Far-left 2028 hopeful backs Congress stock ban, faces questions on shady trade allegations",
+    "u": "https://www.foxnews.com/politics/watch-far-left-2028-hopeful-backs-congress-stock-ban-faces-questions-shady-trade-allegations"
+   },
+   {
+    "f": "Opinion",
+    "p": "2026-12-12T12:00:21+00:00",
+    "s": null,
+    "t": "Two teams, one flag: The enduring significance of the Army-Navy football game",
+    "u": "https://www.foxnews.com/opinion/two-teams-one-flag-enduring-significance-army-navy-football-game"
+   },
+   {
+    "f": "Politics",
+    "p": "2026-12-12T11:31:43+00:00",
+    "s": null,
+    "t": "Chicago moves to cancel President Andrew Jackson, rename park for civil rights leader",
+    "u": "https://www.foxnews.com/politics/chicago-moves-cancel-president-andrew-jackson-rename-park-civil-rights-leader"
+   },
+   {
+    "f": "Politics",
+    "p": "2026-12-12T11:30:17+00:00",
+    "s": null,
+    "t": "Stephen Miller\u2019s lifelong conservative fight and rise to White House chief of staff: \u2018Unwaveringly loyal\u2019",
+    "u": "https://www.foxnews.com/politics/stephen-miller-lifelong-conservative-fight-rise-white-house-chief-staff-unwaveringly-loyal"
+   },
+   {
+    "f": "World",
+    "p": "2026-12-12T11:00:48+00:00",
+    "s": null,
+    "t": "EXCLUSIVE: Former Balkan leader delivers grim Ukraine war prediction as Trump pushes for peace",
+    "u": "https://www.foxnews.com/world/exclusive-former-balkan-leader-delivers-grim-ukraine-war-prediction-trump-pushes-peace"
+   },
+   {
+    "f": "Politics",
+    "p": "2026-12-12T11:00:09+00:00",
+    "s": null,
+    "t": "Anti-White racism, rape allegation, residency questions cloud final two midterm races to decide House split",
+    "u": "https://www.foxnews.com/politics/anti-white-racism-rape-allegation-residency-questions-cloud-final-two-midterm-races-decide-house-split"
+   },
+   {
+    "f": "U.S.",
+    "p": "2026-12-12T11:00:09+00:00",
+    "s": null,
+    "t": "From decorated military career to accused murderer: Who is the husband charged in Arkansas socialite's death?",
+    "u": "https://www.foxnews.com/us/decorated-military-career-accused-murderer-husband-charged-arkansas-socialite-death"
+   },
+   {
+    "f": "Politics",
+    "p": "2026-12-12T11:00:06+00:00",
+    "s": null,
+    "t": "Who goes next? Trump\u2019s Cabinet faces exit pressure before Dem Senate takeover",
+    "u": "https://www.foxnews.com/politics/trump-cabinet-faces-exit-pressure-dem-senate-takeover"
+   },
+   {
+    "f": "Media",
+    "p": "2026-12-12T11:00:01+00:00",
+    "s": null,
+    "t": "DEPROGRAMMED: She thought pro-lifers were \u2018rabid, nasty, horrible, angry people.\u2019 Then she became one",
+    "u": "https://www.foxnews.com/media/deprogrammed-she-thought-pro-lifers-rabid-nasty-horrible-angry-people-then-she-became-one"
+   },
+   {
+    "f": "Politics",
+    "p": "2026-12-12T10:00:42+00:00",
+    "s": null,
+    "t": "Why 'building a wall around the welfare state' won't stop massive immigrant cost exposed by new study: expert",
+    "u": "https://www.foxnews.com/politics/why-building-wall-welfare-state-wont-stop-massive-immigrant-cost-exposed-new-study-expert"
+   },
+   {
+    "f": "Politics",
     "p": "2026-12-12T09:00:52+00:00",
     "s": null,
     "t": "Parents' attorneys warn Washington gender-transition law blocks legal challenges until it's 'too late'",
     "u": "https://www.foxnews.com/politics/parents-attorneys-warn-washington-gender-transition-law-blocks-legal-challenges-until-too-late"
    },
    {
-    "f": "Latest",
+    "f": "Lifestyle",
+    "p": "2026-12-12T09:00:08+00:00",
+    "s": null,
+    "t": "Wives are buying their own Christmas gifts due to \u2018deep-rooted\u2019 marriage issue",
+    "u": "https://www.foxnews.com/lifestyle/wives-buying-own-christmas-gifts-deep-rooted-marriage-issue"
+   },
+   {
+    "f": "U.S.",
     "p": "2026-12-12T06:38:46+00:00",
     "s": null,
     "t": "Bodycam video shows Boston police mocking Ben Franklin impersonator during arrest: 'Got any colonial weapons?'",
     "u": "https://www.foxnews.com/us/bodycam-video-shows-boston-police-mocking-ben-franklin-impersonator-during-arrest-got-any-colonial-weapons"
    },
    {
-    "f": "Latest",
-    "p": "2026-12-12T04:12:46+00:00",
-    "s": null,
-    "t": "NFL MVP candidate Jahmyr Gibbs returns to practice: 'I want to play'",
-    "u": "https://www.foxnews.com/outkick-sports/nfl-mvp-candidate-jahmyr-gibbs-returns-practice-i-want-play"
-   },
-   {
-    "f": "Latest",
-    "p": "2026-12-12T03:46:36+00:00",
-    "s": null,
-    "t": "Anthony Joshua upsets Tyson Fury, dominates to win the WBA 'super' heavyweight world title",
-    "u": "https://www.foxnews.com/outkick-sports/anthony-joshua-upsets-tyson-fury-dominates-win-wba-super-heavyweight-world-title"
-   },
-   {
-    "f": "Latest",
+    "f": "Health",
     "p": "2026-12-12T02:51:23+00:00",
     "s": null,
     "t": "World-famous \u2018blue zone\u2019 may be vanishing, and researchers blame 3 changes",
     "u": "https://www.foxnews.com/health/world-famous-blue-zone-may-be-vanishing-researchers-blame-3-changes"
    },
    {
-    "f": "Latest",
+    "f": "Politics",
     "p": "2026-12-12T02:49:28+00:00",
     "s": null,
     "t": "A high school prank: 'That's the plan,' McClintock says as Congress rams through spending bill",
     "u": "https://www.foxnews.com/politics/high-school-prank-thats-plan-mcclintock-says-congress-rams-through-spending-bill"
    },
    {
-    "f": "Latest",
-    "p": "2026-12-12T02:40:46+00:00",
-    "s": null,
-    "t": "Georgia legend Buck Belue quits Heisman voting, blasts 'rigged' process after Gunner Stockton omission",
-    "u": "https://www.foxnews.com/outkick-sports/georgia-legend-buck-belue-quits-heisman-voting-blasts-rigged-process-gunner-stockton-omission"
-   },
-   {
-    "f": "Latest",
+    "f": "Politics",
     "p": "2026-12-12T02:24:55+00:00",
     "s": null,
     "t": "Letitia James passes on 2028 Senate run, avoiding primary clash with AOC",
     "u": "https://www.foxnews.com/politics/letitia-james-passes-2028-senate-run-avoiding-primary-clash-aoc"
    },
    {
-    "f": "Latest",
-    "p": "2026-12-12T02:15:43+00:00",
-    "s": null,
-    "t": "Florida forward Brad Marchand says he's trying to get Sidney Crosby to come to the Panthers",
-    "u": "https://www.foxnews.com/outkick-sports/florida-forward-brad-marchand-trying-get-sidney-crosby-panthers"
-   },
-   {
-    "f": "Latest",
+    "f": "World",
     "p": "2026-12-12T02:07:09+00:00",
     "s": null,
     "t": "Members of Cuban regime turn to Trump for 'safe passage' amid US intervention threat, official says",
     "u": "https://www.foxnews.com/world/members-cuban-regime-turn-trump-safe-passage-official-says-us-intervention-threat"
    },
    {
-    "f": "Latest",
-    "p": "2026-12-12T01:52:11+00:00",
-    "s": null,
-    "t": "Gamers can't stop showing up, gawking at 'real life' locations from 'Grand Theft Auto VI'",
-    "u": "https://www.foxnews.com/outkick-culture/gamers-cant-stop-showing-up-gawking-real-life-locations-grand-theft-auto-vi"
-   },
-   {
-    "f": "Latest",
+    "f": "Media",
     "p": "2026-12-12T01:35:25+00:00",
     "s": null,
     "t": "Carville and Al Hunt applaud AOC not running for president: 'She would have caused problems'",
     "u": "https://www.foxnews.com/media/carville-al-hunt-applaud-aoc-not-running-president-would-have-caused-problems"
    },
    {
-    "f": "Latest",
-    "p": "2026-12-12T01:20:10+00:00",
-    "s": null,
-    "t": "Lakers fan has wild meltdown after Utah's Keyonte George sinks buzzer beater to complete comeback",
-    "u": "https://www.foxnews.com/outkick-sports/lakers-fan-wild-meltdown-utah-keyonte-george-sinks-buzzer-beater-complete-comeback"
-   },
-   {
-    "f": "Latest",
-    "p": "2026-12-12T01:00:41+00:00",
-    "s": null,
-    "t": "NBA hopes $1 million trading card prize can revive once-great All-Star Slam Dunk Contest",
-    "u": "https://www.foxnews.com/outkick-sports/nba-hopes-1-million-trading-card-prize-revive-once-great-all-star-slam-dunk-contest"
-   },
-   {
-    "f": "Latest",
+    "f": "U.S.",
     "p": "2026-12-12T00:55:25+00:00",
     "s": null,
     "t": "Top NYC chefs rally to raise money for family of Jie Cai 'Jacky' Liang, Chinese chef fatally beaten in subway",
     "u": "https://www.foxnews.com/us/nyc-chefs-rally-raise-money-family-jie-cai-jacky-liang-chinese-chef-fatally-beaten-subway"
    },
    {
-    "f": "Latest",
+    "f": "World",
     "p": "2026-12-12T00:53:12+00:00",
     "s": null,
     "t": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
     "u": "https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report"
    },
    {
-    "f": "Latest",
+    "f": "Sports",
+    "p": "2026-12-12T00:47:51+00:00",
+    "s": null,
+    "t": "The Last Full-Time WR To Win The Heisman: Comparing DeVonta Smith To Jeremiah Smith",
+    "u": "https://www.foxnews.com/sports/comparing-jeremiah-smith-to-devonta-smith-whos-better"
+   },
+   {
+    "f": "World",
     "p": "2026-12-12T00:23:59+00:00",
     "s": null,
     "t": "Zelenskyy invites Trump to war-torn Ukraine during phone call: 'See and hear for himself'",
     "u": "https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself"
    },
    {
-    "f": "Latest",
+    "f": "U.S.",
     "p": "2026-12-12T00:10:13+00:00",
     "s": null,
     "t": "Family of slain subway victim Jacky Liang arrives in NYC after Trump approves visas, Mamdani says",
     "u": "https://www.foxnews.com/us/family-slain-subway-victim-jacky-liang-arrives-nyc-trump-approves-visas-mamdani-says"
    },
    {
-    "f": "Latest",
+    "f": "Politics",
     "p": "2026-12-12T00:00:30+00:00",
     "s": null,
     "t": "Trump plays Santa, gives federal workers an early Christmas present with executive order",
     "u": "https://www.foxnews.com/politics/trump-plays-santa-gives-federal-workers-early-christmas-present-executive-order"
    },
    {
-    "f": "Latest",
+    "f": "Entertainment",
     "p": "2026-12-12T00:00:17+00:00",
     "s": null,
     "t": "Denise Richards hunting for \u2018friends with benefits\u2019 amid divorce: \u2018I just want to sleep with someone\u2019",
     "u": "https://www.foxnews.com/entertainment/denise-richards-hunting-friends-benefits-amid-divorce-i-just-want-sleep-someone"
    },
    {
-    "f": "Latest",
+    "f": "Media",
     "p": "2026-12-12T00:00:11+00:00",
     "s": null,
     "t": "Mamdani calls out Musk and demands tax hikes, dismisses 'fiction' of wealthy exodus from NYC",
     "u": "https://www.foxnews.com/media/mamdani-calls-out-musk-demands-tax-hikes-dismisses-fiction-wealthy-exodus-from-nyc"
    },
    {
-    "f": "Latest",
-    "p": "2026-12-11T23:50:21+00:00",
-    "s": null,
-    "t": "New dad, new deal: Lions star Sam LaPorta reportedly lands $76M extension shortly after birth of baby girl",
-    "u": "https://www.foxnews.com/outkick-sports/new-dad-new-deal-lions-star-sam-laporta-reportedly-lands-76m-extension-shortly-after-birth-baby-girl"
-   },
-   {
-    "f": "Latest",
-    "p": "2026-12-11T23:30:19+00:00",
-    "s": null,
-    "t": "Former tennis star Patrick McEnroe pushes American roster protections as college sports bill stalls in House",
-    "u": "https://www.foxnews.com/outkick-sports/former-tennis-star-patrick-mcenroe-pushes-american-roster-protections-college-sports-bill-stalls-house"
-   },
-   {
-    "f": "Latest",
+    "f": "Media",
     "p": "2026-12-11T23:00:10+00:00",
     "s": null,
     "t": "Incoming GOP congressman berates reporter with profane rant in audio released by New York newspaper",
     "u": "https://www.foxnews.com/media/incoming-gop-congressman-berates-reporter-profane-rant-audio-released-new-york-newspaper"
-   },
-   {
-    "f": "Latest",
-    "p": "2026-12-11T22:51:30+00:00",
-    "s": null,
-    "t": "Rob Gronkowski shocks Menasha High School with $1M stadium upgrade as Wisconsin town rallies after tornado",
-    "u": "https://www.foxnews.com/outkick-sports/rob-gronkowski-shocks-menasha-high-school-1m-stadium-upgrade-wisconsin-town-rallied-tornado"
    },
    {
     "f": "U.S.",
@@ -190,6 +589,13 @@
     "s": null,
     "t": "Obama called out by Chinese social media users for silence on Jacky Liang's death",
     "u": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death"
+   },
+   {
+    "f": "Sports",
+    "p": "2026-12-11T22:14:30+00:00",
+    "s": null,
+    "t": "Tough Road For The USA? Top Questions After 2027 Women's World Cup Draw",
+    "u": "https://www.foxnews.com/sports/womens-world-cup-2027-uswnt-spain-england-germany-japan"
    },
    {
     "f": "Politics",
@@ -549,13 +955,6 @@
     "u": "https://www.foxnews.com/tech/cyberattack-disrupts-major-financial-company"
    },
    {
-    "f": "Politics",
-    "p": "2026-12-11T10:00:54+00:00",
-    "s": null,
-    "t": "DC leaders urge incoming Dem governors to pull National Guard troops as White House touts 20,000 arrests",
-    "u": "https://www.foxnews.com/politics/dc-leaders-urge-incoming-dem-governors-pull-national-guard-troops-white-house-touts-20000-arrests"
-   },
-   {
     "f": "Opinion",
     "p": "2026-12-11T10:00:47+00:00",
     "s": null,
@@ -577,32 +976,11 @@
     "u": "https://www.foxnews.com/world/world-powers-remain-divided-next-un-secretary-general-guterres-term-nears-end"
    },
    {
-    "f": "Politics",
-    "p": "2026-12-11T10:00:21+00:00",
-    "s": null,
-    "t": "Accidental IRS group text to wrong lawyer fuels debate over policy critics say unfairly crushed landowners",
-    "u": "https://www.foxnews.com/politics/accidental-irs-group-text-wrong-lawyer-fuels-debate-policy-critics-say-unfairly-crushed-landowners"
-   },
-   {
     "f": "Opinion",
     "p": "2026-12-11T10:00:05+00:00",
     "s": null,
     "t": "California\u2019s $25 billion housing gamble has echoes of the 2008 financial crisis",
     "u": "https://www.foxnews.com/opinion/californias-25-billion-housing-gamble-echoes-2008-financial-crisis"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-12-11T07:16:43+00:00",
-    "s": null,
-    "t": "Trump bestowed with honorary FBI special agent title at National Academy graduation",
-    "u": "https://www.foxnews.com/politics/trump-bestowed-honorary-fbi-special-agent-title-national-academy-graduation"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-12-11T04:13:26+00:00",
-    "s": null,
-    "t": "Marco Rubio celebrates America\u2019s love of an underdog in 'Patriot of the Year' speech",
-    "u": "https://www.foxnews.com/politics/marco-rubio-celebrates-americas-love-underdog-patriot-year-speech"
    },
    {
     "f": "Media",
@@ -661,20 +1039,6 @@
     "u": "https://www.foxnews.com/media/stephen-smith-says-he-cant-wait-leave-new-york-city-after-jacky-liang-subway-murder"
    },
    {
-    "f": "Politics",
-    "p": "2026-12-11T00:59:15+00:00",
-    "s": null,
-    "t": "Rep Haley Stevens declares, 'Long live capital markets,' calls El-Sayed book deal a 'slap in the face'",
-    "u": "https://www.foxnews.com/politics/rep-haley-stevens-declares-long-live-capital-markets-calls-el-sayed-book-deal-slap-face"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-12-11T00:46:06+00:00",
-    "s": null,
-    "t": "Trump administration asks Supreme Court to block 9th Circuit ruling restoring Venezuelan TPS",
-    "u": "https://www.foxnews.com/politics/trump-administration-asks-supreme-court-block-9th-circuit-ruling-restoring-venezuelan-tps"
-   },
-   {
     "f": "Travel",
     "p": "2026-12-11T00:42:40+00:00",
     "s": null,
@@ -703,34 +1067,6 @@
     "u": "https://www.foxnews.com/media/quentin-tarantino-says-its-hard-find-real-men-cast-movies-unlike-actors-previous-generations"
    },
    {
-    "f": "Media",
-    "p": "2026-12-10T23:30:35+00:00",
-    "s": null,
-    "t": "Pre-Hanukkah bomb threat drives NYC Jewish school to add K-9 patrols, facial recognition, parent says",
-    "u": "https://www.foxnews.com/media/pre-hanukkah-bomb-threat-drives-nyc-jewish-school-add-k9-patrols-facial-recognition-parent-says"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-12-10T23:23:06+00:00",
-    "s": null,
-    "t": "US citizen killed in Florida crash after illegal immigrants flee ICE traffic stop: DHS",
-    "u": "https://www.foxnews.com/politics/us-citizen-killed-florida-crash-illegal-immigrants-flee-ice-traffic-stop-dhs"
-   },
-   {
-    "f": "Media",
-    "p": "2026-12-10T23:00:01+00:00",
-    "s": null,
-    "t": "Joy Behar claims the right wing of America 'usurped patriotism,' vows to buy a red, white and blue bra",
-    "u": "https://www.foxnews.com/media/joy-behar-claims-right-wing-america-usurped-patriotism-vows-buy-red-white-blue-bra"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-12-10T22:53:40+00:00",
-    "s": null,
-    "t": "House passes fourth Iran war powers resolution in effort to limit Trump's authority",
-    "u": "https://www.foxnews.com/politics/house-passes-fourth-iran-war-powers-resolution-effort-limit-trumps-authority"
-   },
-   {
     "f": "U.S.",
     "p": "2026-12-10T22:31:15+00:00",
     "s": null,
@@ -743,13 +1079,6 @@
     "s": null,
     "t": "Undercooked bear meat leaves California man fighting to breathe in ICU",
     "u": "https://www.foxnews.com/health/undercooked-bear-meat-leaves-california-man-fighting-breathe-icu"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-12-10T22:02:26+00:00",
-    "s": null,
-    "t": "Michelle Obama suggests frustrated kids commit robberies because they feel 'none of this belongs to me'",
-    "u": "https://www.foxnews.com/politics/michelle-obama-suggests-frustrated-kids-commit-robberies-because-feel-none-this-belongs-me"
    },
    {
     "f": "World",
@@ -773,32 +1102,11 @@
     "u": "https://www.foxnews.com/entertainment/don-mclean-american-pie-singer-songwriter-dead-81"
    },
    {
-    "f": "Media",
-    "p": "2026-12-10T21:17:08+00:00",
-    "s": null,
-    "t": "T-Mobile manager says company is forcing her to work Sundays after honoring her faith for 13 years",
-    "u": "https://www.foxnews.com/media/t-mobile-manager-says-company-forcing-work-sundays-honoring-faith-13-years"
-   },
-   {
     "f": "World",
     "p": "2026-12-10T20:15:51+00:00",
     "s": null,
     "t": "Netanyahu era ends for now as Gadi Eisenkot becomes Israel\u2019s new prime minister",
     "u": "https://www.foxnews.com/world/netanyahu-era-ends-gadi-eisenkot-becomes-israels-new-prime-minister"
-   },
-   {
-    "f": "Media",
-    "p": "2026-12-10T20:00:29+00:00",
-    "s": null,
-    "t": "Harvard Catholic conversion classes more than triple as students search for lasting meaning on campus",
-    "u": "https://www.foxnews.com/media/harvard-catholic-conversion-classes-triple-students-search-lasting-meaning-campus"
-   },
-   {
-    "f": "U.S.",
-    "p": "2026-12-10T19:48:24+00:00",
-    "s": null,
-    "t": "Dual US-Ecuadorian citizen charged with training Chinese military pilots",
-    "u": "https://www.foxnews.com/us/dual-us-ecuadorian-citizen-charged-training-chinese-military-pilots"
    },
    {
     "f": "Tech",
@@ -815,13 +1123,6 @@
     "u": "https://www.foxnews.com/entertainment/fyre-festival-comeback-planned-next-year-fiji-decade-after-failed-event-led-fraud-conviction"
    },
    {
-    "f": "Media",
-    "p": "2026-12-10T18:52:54+00:00",
-    "s": null,
-    "t": "NY magazine's 'racial hierarchy' rhetoric draws backlash in wake of fatal NYC subway beating",
-    "u": "https://www.foxnews.com/media/ny-magazines-racial-hierarchy-rhetoric-draws-backlash-wake-fatal-nyc-subway-beating"
-   },
-   {
     "f": "Opinion",
     "p": "2026-12-10T18:35:59+00:00",
     "s": null,
@@ -834,13 +1135,6 @@
     "s": null,
     "t": "Carly Simon shares the early Parkinson\u2019s symptom she first noticed",
     "u": "https://www.foxnews.com/health/carly-simon-shares-early-parkinsons-symptom-she-first-noticed"
-   },
-   {
-    "f": "Media",
-    "p": "2026-12-10T18:26:16+00:00",
-    "s": null,
-    "t": "Trump Education Dept pulls federal backing from American Bar Association accreditor",
-    "u": "https://www.foxnews.com/media/trump-education-dept-pulls-federal-backing-from-american-bar-association-accreditor"
    },
    {
     "f": "Travel",
@@ -864,20 +1158,6 @@
     "u": "https://www.foxnews.com/tech/ai-newsletter-quantum-threat-rising"
    },
    {
-    "f": "U.S.",
-    "p": "2026-12-10T17:04:58+00:00",
-    "s": null,
-    "t": "East Carolina fraternity suspended after hazing claim, 12 aggravated assault allegations",
-    "u": "https://www.foxnews.com/us/east-carolina-fraternity-suspended-hazing-claim-12-aggravated-assault-allegations"
-   },
-   {
-    "f": "U.S.",
-    "p": "2026-12-10T17:01:17+00:00",
-    "s": null,
-    "t": "New York judge denies Luigi Mangione's double jeopardy motion, clearing way for state murder trial",
-    "u": "https://www.foxnews.com/us/new-york-judge-denies-luigi-mangione-double-jeopardy-motion-clearing-way-state-murder-trial"
-   },
-   {
     "f": "Health",
     "p": "2026-12-10T16:54:32+00:00",
     "s": null,
@@ -890,20 +1170,6 @@
     "s": null,
     "t": "Huckabee presses Israel on settler violence but warns of distorted figures as Democrats ramp up scrutiny",
     "u": "https://www.foxnews.com/world/huckabee-presses-israel-settler-violence-warns-distorted-figures-democrats-ramp-up-scrutiny"
-   },
-   {
-    "f": "U.S.",
-    "p": "2026-12-10T16:13:59+00:00",
-    "s": null,
-    "t": "Former Pfizer headquarters evacuated for second time this year after basement fire",
-    "u": "https://www.foxnews.com/us/former-pfizer-headquarters-evacuated-second-time-year-basement-fire"
-   },
-   {
-    "f": "Media",
-    "p": "2026-12-10T15:51:23+00:00",
-    "s": null,
-    "t": "Nicky Hilton Rothschild apologizes for 'insensitive' podcast story about nanny's lobster salad order",
-    "u": "https://www.foxnews.com/media/nicky-hilton-rothschild-apologizes-insensitive-podcast-story-nanny-lobster-salad-order"
    },
    {
     "f": "Lifestyle",
@@ -941,39 +1207,11 @@
     "u": "https://www.foxnews.com/entertainment/jackie-kennedy-didnt-mince-words-frank-sinatra-unearthed-interview-not-very-savoury-character"
    },
    {
-    "f": "U.S.",
-    "p": "2026-12-10T13:49:10+00:00",
-    "s": null,
-    "t": "Fox News \u2018Antisemitism Exposed\u2019 Newsletter: Jews fight for right to pray at home",
-    "u": "https://www.foxnews.com/us/fox-news-antisemitism-exposed-newsletter-jews-fight-right-pray-home"
-   },
-   {
-    "f": "Media",
-    "p": "2026-12-10T13:40:20+00:00",
-    "s": null,
-    "t": "Hillary Clinton predicts AOC's Senate race will be 'more contested' despite rush of Dem support behind her",
-    "u": "https://www.foxnews.com/media/hillary-clinton-predicts-aocs-senate-race-more-contested-despite-rush-dem-support"
-   },
-   {
-    "f": "U.S.",
-    "p": "2026-12-10T13:28:16+00:00",
-    "s": null,
-    "t": "Man stabbed in NYC subway weeks after Jacky Liang's attack",
-    "u": "https://www.foxnews.com/us/man-stabbed-nyc-subway-weeks-after-jacky-liang-killing"
-   },
-   {
     "f": "Travel",
     "p": "2026-12-10T13:27:49+00:00",
     "s": null,
     "t": "Notre Dame's stained glass windows called 'disgraceful' by critics, 'beautiful' by fans",
     "u": "https://www.foxnews.com/travel/notre-dame-stained-glass-windows-called-disgraceful-critics-beautiful-fans"
-   },
-   {
-    "f": "U.S.",
-    "p": "2026-12-10T13:00:18+00:00",
-    "s": null,
-    "t": "Former college wrestler convicted in fatal shooting of gymnast girlfriend",
-    "u": "https://www.foxnews.com/us/former-college-wrestler-takes-stand-claims-self-defense-fatal-shooting-gymnast-girlfriend"
    },
    {
     "f": "Travel",
@@ -1002,13 +1240,6 @@
     "s": null,
     "t": "Disabling back pain suffered by one group more than others \u2014 and everyday mistakes worsen it",
     "u": "https://www.foxnews.com/health/disabling-back-pain-suffered-one-group-more-than-others-everyday-mistakes-worsen-it"
-   },
-   {
-    "f": "Media",
-    "p": "2026-12-10T11:00:57+00:00",
-    "s": null,
-    "t": "DEPROGRAMMED: The unlikely redemption of a feminist revolutionary",
-    "u": "https://www.foxnews.com/media/deprogrammed-unlikely-redemption-feminist-revolutionary"
    },
    {
     "f": "World",
@@ -1044,13 +1275,6 @@
     "s": null,
     "t": "Spain\u2019s right-wing party vows to end new citizenship law after over 600,000 applications are approved",
     "u": "https://www.foxnews.com/world/spains-right-wing-party-vows-end-new-citizenship-law-600000-applications-approved"
-   },
-   {
-    "f": "Media",
-    "p": "2026-12-10T02:08:39+00:00",
-    "s": null,
-    "t": "Former Obama aide admits country isn't ready for far-left president after AOC skips 2028 White House race",
-    "u": "https://www.foxnews.com/media/former-obama-aide-admits-country-isnt-ready-far-left-president-after-aoc-skips-2028-white-house-race"
    },
    {
     "f": "World",
@@ -1116,13 +1340,6 @@
     "u": "https://www.foxnews.com/entertainment/dean-cain-fires-back-teri-hatcher-lois-clark-co-star-labels-politics-cruelty"
    },
    {
-    "f": "World",
-    "p": "2026-12-09T20:43:13+00:00",
-    "s": null,
-    "t": "US warns deadly Somalia clashes could embolden terrorists as NATO member denies F-16 strikes",
-    "u": "https://www.foxnews.com/world/us-warns-deadly-somalia-clashes-embolden-terrorists-nato-member-denies-f-16-strikes"
-   },
-   {
     "f": "Travel",
     "p": "2026-12-09T20:36:23+00:00",
     "s": null,
@@ -1158,39 +1375,11 @@
     "u": "https://www.foxnews.com/travel/tsa-bans-english-christmas-crackers-checked-carry-on-bags"
    },
    {
-    "f": "World",
-    "p": "2026-12-09T18:57:15+00:00",
-    "s": null,
-    "t": "Cuban opposition secretly prepares for regime\u2019s fall as Rubio turns attention to Havana",
-    "u": "https://www.foxnews.com/world/cuban-opposition-secretly-prepares-regimes-fall-rubio-turns-attention-havana"
-   },
-   {
-    "f": "World",
-    "p": "2026-12-09T18:35:32+00:00",
-    "s": null,
-    "t": "Radioactive material in Iran poses troubling mystery as Trump seeks deal, UN nuclear chief warns",
-    "u": "https://www.foxnews.com/world/radioactive-material-iran-poses-troubling-mystery-trump-seeks-deal-un-nuclear-chief-warns"
-   },
-   {
     "f": "Opinion",
     "p": "2026-12-09T16:51:05+00:00",
     "s": null,
     "t": "Democrats keep treating the rich like an ATM -- but the cash will run out",
     "u": "https://www.foxnews.com/opinion/democrats-keep-treating-rich-like-atm-cash-will-run-out"
-   },
-   {
-    "f": "World",
-    "p": "2026-12-09T16:46:51+00:00",
-    "s": null,
-    "t": "Online antisemitism surged after Bondi Beach terror attack, new report reveals as anniversary nears",
-    "u": "https://www.foxnews.com/world/online-antisemitism-surged-after-bondi-beach-terror-attack-new-report-reveals-anniversary-nears"
-   },
-   {
-    "f": "Entertainment",
-    "p": "2026-12-09T15:08:10+00:00",
-    "s": null,
-    "t": "Presley Gerber boasted of 'last hurrah' in chilling video hours before suspected overdose death",
-    "u": "https://www.foxnews.com/entertainment/presley-gerber-boasted-last-hurrah-chilling-video-hours-before-suspected-overdose-death"
    },
    {
     "f": "Tech",
@@ -1212,13 +1401,6 @@
     "s": null,
     "t": "Man facing triple Alzheimer\u2019s risk practices 6 key steps to protect brain",
     "u": "https://www.foxnews.com/health/man-facing-triple-alzheimers-risk-practices-5-key-steps-protect-brain"
-   },
-   {
-    "f": "Entertainment",
-    "p": "2026-12-09T12:00:26+00:00",
-    "s": null,
-    "t": "Prince Harry called out for \u2018inability to keep his mouth shut\u2019 as he begs for royal reconciliation: experts",
-    "u": "https://www.foxnews.com/entertainment/prince-harry-called-out-inability-keep-mouth-shut-begs-royal-reconciliation-experts"
    },
    {
     "f": "Opinion",
@@ -1263,13 +1445,6 @@
     "u": "https://www.foxnews.com/travel/nauseous-airline-captain-apologizes-flight-passengers-stranded-major-delay"
    },
    {
-    "f": "Entertainment",
-    "p": "2026-12-08T23:00:51+00:00",
-    "s": null,
-    "t": "Country star Ella Langley gives relationship update months after fueling romance rumors with Tucker Wetmore",
-    "u": "https://www.foxnews.com/entertainment/country-star-ella-langley-gives-relationship-update-months-after-fueling-romance-rumors-tucker-wetmore"
-   },
-   {
     "f": "Sports",
     "p": "2026-12-08T21:51:07+00:00",
     "s": null,
@@ -1289,13 +1464,6 @@
     "s": null,
     "t": "5 heart attack and stroke red flags may appear decades before an emergency",
     "u": "https://www.foxnews.com/health/5-heart-attack-stroke-red-flags-may-appear-decades-before-emergency"
-   },
-   {
-    "f": "Entertainment",
-    "p": "2026-12-08T20:52:49+00:00",
-    "s": null,
-    "t": "Michelle Pfeiffer admits to \u2018creepy\u2019 childhood habit she compares to Charles Manson\u2019s followers",
-    "u": "https://www.foxnews.com/entertainment/michelle-pfeiffer-admits-creepy-childhood-habit-compares-charles-manson-followers"
    },
    {
     "f": "Travel",
@@ -1326,27 +1494,6 @@
     "u": "https://www.foxnews.com/sports/a-day-after-complaining-about-being-sent-on-the-road-indianas-cignetti-says-hes-focused-on-byu"
    },
    {
-    "f": "Entertainment",
-    "p": "2026-12-08T16:22:48+00:00",
-    "s": null,
-    "t": "Pink files for divorce from Carey Hart after 20 years of marriage and months of speculation",
-    "u": "https://www.foxnews.com/entertainment/pink-files-divorce-from-carey-hart-after-20-years-marriage-months-speculation"
-   },
-   {
-    "f": "Entertainment",
-    "p": "2026-12-08T15:33:44+00:00",
-    "s": null,
-    "t": "James Taylor's Massachusetts estate destroyed by fire, home called a 'total loss'",
-    "u": "https://www.foxnews.com/entertainment/james-taylor-massachusetts-estate-destroyed-fire-home-total-loss"
-   },
-   {
-    "f": "Entertainment",
-    "p": "2026-12-08T15:00:23+00:00",
-    "s": null,
-    "t": "\u2018The Office\u2019 star Kate Flannery says living apart is the \u2018secret\u2019 to 20-year relationship",
-    "u": "https://www.foxnews.com/entertainment/office-star-kate-flannery-says-living-apart-secret-20-year-relationship"
-   },
-   {
     "f": "Opinion",
     "p": "2026-12-08T14:50:21+00:00",
     "s": null,
@@ -1359,13 +1506,6 @@
     "s": null,
     "t": "TSA officers spot suspicious coffee can, foil $28,000 drug smuggling plot",
     "u": "https://www.foxnews.com/travel/tsa-officers-spot-suspicious-coffee-can-foil-28000-drug-smuggling-plot"
-   },
-   {
-    "f": "Entertainment",
-    "p": "2026-12-08T13:00:07+00:00",
-    "s": null,
-    "t": "Princess Diana\u2019s \u2018revenge dress\u2019 goes up for auction as expert warns against it becoming a \u2018celebrity trophy\u2019",
-    "u": "https://www.foxnews.com/entertainment/princess-diana-revenge-dress-auction-expert-warns-celebrity-trophy"
    },
    {
     "f": "Opinion",
@@ -1389,13 +1529,6 @@
     "u": "https://www.foxnews.com/opinion/north-koreas-nuclear-weapons-danger-to-the-usa"
    },
    {
-    "f": "Entertainment",
-    "p": "2026-12-08T11:00:11+00:00",
-    "s": null,
-    "t": "Meghan Markle accused of copying Kate Middleton with kids' voice notes in 'height of hypocrisy': expert",
-    "u": "https://www.foxnews.com/entertainment/meghan-markle-accused-copying-kate-middleton-kids-voice-notes-height-hypocrisy-expert"
-   },
-   {
     "f": "Opinion",
     "p": "2026-12-08T10:00:39+00:00",
     "s": null,
@@ -1403,39 +1536,11 @@
     "u": "https://www.foxnews.com/opinion/rising-quantum-threat-poses-danger-banking-national-security"
    },
    {
-    "f": "Opinion",
-    "p": "2026-12-08T10:00:36+00:00",
-    "s": null,
-    "t": "Schumer is retiring. Will he work with Trump or surrender to the far left?",
-    "u": "https://www.foxnews.com/opinion/schumer-retiring-work-trump-surrender-far-left"
-   },
-   {
-    "f": "Opinion",
-    "p": "2026-12-08T09:50:18+00:00",
-    "s": null,
-    "t": "Democrat shutdown chaos is coming \u2014 troops will be left without a paycheck",
-    "u": "https://www.foxnews.com/opinion/democrat-shutdown-chaos-coming-troops-left-without-paycheck"
-   },
-   {
-    "f": "Entertainment",
-    "p": "2026-12-08T01:37:15+00:00",
-    "s": null,
-    "t": "Beach Boys co-founder Mike Love's cause of death revealed: report",
-    "u": "https://www.foxnews.com/entertainment/beach-boys-co-founder-mike-loves-cause-death-revealed-report"
-   },
-   {
     "f": "Travel",
     "p": "2026-12-08T00:21:55+00:00",
     "s": null,
     "t": "Bold black bear sidles up to Dollywood ride in front of stunned guests",
     "u": "https://www.foxnews.com/travel/bold-black-bear-sidles-up-dollywood-ride-front-stunned-guests"
-   },
-   {
-    "f": "Entertainment",
-    "p": "2026-12-07T23:32:54+00:00",
-    "s": null,
-    "t": "Country star Riley Green calls out rowdy fan after pausing Las Vegas concert",
-    "u": "https://www.foxnews.com/entertainment/country-star-riley-green-calls-out-rowdy-fan-after-pausing-las-vegas-concert"
    },
    {
     "f": "Science",
@@ -1450,13 +1555,6 @@
     "s": null,
     "t": "Fed-up locals lash out as tourists overrun quaint village: 'Time to fight back'",
     "u": "https://www.foxnews.com/travel/fed-up-locals-lash-out-tourists-overrun-quaint-village-time-fight-back"
-   },
-   {
-    "f": "Entertainment",
-    "p": "2026-12-07T20:26:14+00:00",
-    "s": null,
-    "t": "Cindy Crawford feels 'shattered' two months after son Presley Gerber's overdose death",
-    "u": "https://www.foxnews.com/entertainment/cindy-crawford-feels-shattered-two-months-after-son-presley-gerber-overdose-death"
    },
    {
     "f": "Tech",
@@ -1501,20 +1599,6 @@
     "u": "https://www.foxnews.com/tech/tiny-brainbots-change-treat-brain-cancer"
    },
    {
-    "f": "Opinion",
-    "p": "2026-12-07T14:00:30+00:00",
-    "s": null,
-    "t": "AR-15 debate a reminder Founders could own a cannon during the Revolutionary War",
-    "u": "https://www.foxnews.com/opinion/ar-15-debate-reminder-founders-could-own-cannon-revolutionary-war"
-   },
-   {
-    "f": "Opinion",
-    "p": "2026-12-07T12:00:47+00:00",
-    "s": null,
-    "t": "Nearly a million students\u2019 education is at risk as states reconsider school choice",
-    "u": "https://www.foxnews.com/opinion/nearly-million-students-education-risk-states-reconsider-school-choice"
-   },
-   {
     "f": "Health",
     "p": "2026-12-07T12:00:07+00:00",
     "s": null,
@@ -1527,13 +1611,6 @@
     "s": null,
     "t": "Metal detectorist unearths 'bucket list' 3,000-year-old relic in ordinary field",
     "u": "https://www.foxnews.com/travel/metal-detectorist-unearths-bucket-list-3000-year-old-relic-ordinary-field"
-   },
-   {
-    "f": "Opinion",
-    "p": "2026-12-07T10:50:37+00:00",
-    "s": null,
-    "t": "DR MARC SIEGEL: Why angels still guide and heal us at Hanukkah and Christmas",
-    "u": "https://www.foxnews.com/opinion/dr-marc-siegel-why-angels-guide-heal-us-hanukkah-christmas"
    },
    {
     "f": "Health",
@@ -1641,13 +1718,6 @@
     "u": "https://www.foxnews.com/lifestyle/american-culture-quiz-test-yourself-midnight-munchies-tipping-traditions"
    },
    {
-    "f": "Travel",
-    "p": "2026-12-06T01:19:46+00:00",
-    "s": null,
-    "t": "WEIGH IN! Man grabs first class for himself, leaves family behind in economy: Would you do that?",
-    "u": "https://www.foxnews.com/travel/weigh-in-man-grabs-first-class-himself-leaves-family-behind-economy-would-you-do-that"
-   },
-   {
     "f": "Lifestyle",
     "p": "2026-12-05T21:55:46+00:00",
     "s": null,
@@ -1695,13 +1765,6 @@
     "s": null,
     "t": "Manchester United Chaos As Game Delayed, Pochettino Talks Down Protesting Fans",
     "u": "https://www.foxnews.com/sports/man-united-match-in-premier-league-game-delayed-after-chaotic-trainingground-protest-by-fans"
-   },
-   {
-    "f": "Travel",
-    "p": "2026-12-05T16:42:44+00:00",
-    "s": null,
-    "t": "Millions flocking to Las Vegas even amid skyrocketing room rates",
-    "u": "https://www.foxnews.com/travel/millions-flocking-las-vegas-even-amid-skyrocketing-room-rates"
    },
    {
     "f": "Sports",
@@ -1837,13 +1900,6 @@
     "u": "https://www.foxnews.com/sports/chiefs-rams-takeaways"
    },
    {
-    "f": "Health",
-    "p": "2026-12-03T19:58:28+00:00",
-    "s": null,
-    "t": "Whole milk is back, fake sweeteners out in major school lunch shake-up for America\u2019s kids",
-    "u": "https://www.foxnews.com/health/whole-milk-back-fake-sweeteners-out-major-school-lunch-shake-up-americas-kids"
-   },
-   {
     "f": "Tech",
     "p": "2026-12-03T19:30:17+00:00",
     "s": null,
@@ -1854,22 +1910,8 @@
     "f": "Sports",
     "p": "2026-12-03T18:32:15+00:00",
     "s": null,
-    "t": "College Football Coaching Carousel Tracker: Ohio State DC Matt Patricia Resigns",
+    "t": "College Football Coaching Carousel Tracker: Western Michigan Hires Brian Kelly",
     "u": "https://www.foxnews.com/sports/coaching-carousel-tracker-fired-list"
-   },
-   {
-    "f": "Health",
-    "p": "2026-12-03T18:25:34+00:00",
-    "s": null,
-    "t": "US measles surge tops 6,000 cases and 12 deaths as \u2018cracks\u2019 in immunity fuel outbreaks",
-    "u": "https://www.foxnews.com/health/us-measles-surge-tops-6000-cases-12-deaths-cracks-immunity-fuel-outbreaks"
-   },
-   {
-    "f": "Sports",
-    "p": "2026-12-03T15:57:33+00:00",
-    "s": null,
-    "t": "Georgia Wins Again? 1st Big 12 Title For Utah? Klatt's Conference Title Picks",
-    "u": "https://www.foxnews.com/sports/georgia-bulldogs-sec-championship-big-12-championship-joel-klatt-show-picks"
    },
    {
     "f": "Tech",
@@ -1879,32 +1921,11 @@
     "u": "https://www.foxnews.com/tech/new-space-armor-stops-debris-traveling-16100-mph"
    },
    {
-    "f": "Sports",
-    "p": "2026-12-03T14:58:35+00:00",
-    "s": null,
-    "t": "What We Know About Barcelona, Spain Star Lamine Yamal's Hamstring Injury",
-    "u": "https://www.foxnews.com/sports/lamine-yamal-injury-update-barcelona-news-spain-world-cup"
-   },
-   {
     "f": "Lifestyle",
     "p": "2026-12-03T09:11:51+00:00",
     "s": null,
     "t": "Cyber Monday shipping rush kicks off holiday delivery season",
     "u": "https://www.foxnews.com/lifestyle/inside-fedex-memphis-hub-holiday-shipping-rush"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-12-02T19:30:50+00:00",
-    "s": null,
-    "t": "College Board data breach puts students at risk",
-    "u": "https://www.foxnews.com/tech/college-board-data-breach-puts-students-risk"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-12-02T15:42:47+00:00",
-    "s": null,
-    "t": "Flock cameras tracked innocent driver for days",
-    "u": "https://www.foxnews.com/tech/flock-cameras-tracked-innocent-driver-days"
    },
    {
     "f": "Lifestyle",
@@ -1975,34 +1996,6 @@
     "s": null,
     "t": "American Culture Quiz: Test yourself on fast-food face-offs and Oklahoma origins",
     "u": "https://www.foxnews.com/lifestyle/american-culture-quiz-test-yourself-fast-food-face-offs-oklahoma-origins"
-   },
-   {
-    "f": "Lifestyle",
-    "p": "2026-11-14T20:17:21+00:00",
-    "s": null,
-    "t": "Built from Scratch: How a meteorologist built a better umbrella",
-    "u": "https://www.foxnews.com/lifestyle/weatherman-umbrellas-meteorologist"
-   },
-   {
-    "f": "Lifestyle",
-    "p": "2026-11-14T17:00:58+00:00",
-    "s": null,
-    "t": "Why everything your spouse says irritates you \u2014 and what it could mean for your marriage",
-    "u": "https://www.foxnews.com/lifestyle/why-everything-spouse-says-irritates-you-what-it-could-mean-your-marriage"
-   },
-   {
-    "f": "Lifestyle",
-    "p": "2026-11-13T11:00:43+00:00",
-    "s": null,
-    "t": "Fox News Digital's News Quiz: November 13, 2026",
-    "u": "https://www.foxnews.com/lifestyle/fox-news-digital-news-quiz-november-13-2026"
-   },
-   {
-    "f": "Lifestyle",
-    "p": "2026-11-12T01:46:11+00:00",
-    "s": null,
-    "t": "Tunnel to Towers pays off mortgages for 30 military families in Veterans Day tribute: 'A great sacrifice'",
-    "u": "https://www.foxnews.com/lifestyle/tunnel-towers-pays-mortgages-30-military-families-veterans-day-tribute-great-sacrifice"
    },
    {
     "f": "Science",
@@ -2174,5 +2167,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-12T09:13:24+00:00"
+ "fetched_at": "2026-12-13T01:50:57+00:00"
 }
