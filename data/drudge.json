@@ -5,30 +5,16 @@
    {
     "f": "Top left",
     "p": null,
-    "s": "nytimes.com",
-    "t": "Top Russian diplomat feted by MAGA at Mar-a-Lago...",
-    "u": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html?unlocked_article_code=1.YFE.1pGm.5Xo5AJ0YY01L&smid=url-share"
+    "s": "wsj.com",
+    "t": "Lutnick's Enemies Turn the Screws Ahead of High-Stakes Congressional Hearing...",
+    "u": "https://www.wsj.com/politics/policy/lutnicks-enemies-turn-the-screws-ahead-of-high-stakes-congressional-hearing-ceef64d8"
    },
    {
     "f": "Top left",
     "p": null,
-    "s": "nypost.com",
-    "t": "The Don says Zelensky should resign...",
-    "u": "https://nypost.com/2026/12/15/us-news/trump-slams-zelensky-as-not-a-good-president-urges-him-to-step-down-or-hold-election/"
-   },
-   {
-    "f": "Top left",
-    "p": null,
-    "s": "the-independent.com",
-    "t": "UK memo says 'angry bird' Trump blocking peace...",
-    "u": "https://www.the-independent.com/bulletin/news/trump-leak-us-ambassador-christian-turner-b3103265.html"
-   },
-   {
-    "f": "Top left",
-    "p": null,
-    "s": "uk.finance.yahoo.com",
-    "t": "Brazil, Canada, Mexico Form Group to Counter USA...",
-    "u": "https://uk.finance.yahoo.com/news/brazil-canada-mexico-form-group-131427959.html"
+    "s": "mediaite.com",
+    "t": "Republican Senator Receives Anonymous Opposition Research on Cabinet Secretary...",
+    "u": "https://www.mediaite.com/media/news/republican-senator-received-anonymous-message-with-opposition-research-on-trump-cabinet-secretary-report/"
    },
    {
     "f": "Main splash",
@@ -61,8 +47,43 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "nytimes.com",
+    "t": "Top Russian diplomat feted by MAGA at Mar-a-Lago...",
+    "u": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html?unlocked_article_code=1.YFE.1pGm.5Xo5AJ0YY01L&smid=url-share"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "nypost.com",
+    "t": "The Don says Zelensky should resign...",
+    "u": "https://nypost.com/2026/12/15/us-news/trump-slams-zelensky-as-not-a-good-president-urges-him-to-step-down-or-hold-election/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "the-independent.com",
+    "t": "UK memo: 'Angry bird' Trump blocking peace...",
+    "u": "https://www.the-independent.com/bulletin/news/trump-leak-us-ambassador-christian-turner-b3103265.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "thehill.com",
+    "t": "President faces down veto deadline on Epstein files bill...",
+    "u": "https://thehill.com/homenews/administration/6283153-trump-epstein-files-act-deadline/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "theatlantic.com",
+    "t": "MAG: HEGSETH'S WAR ON ARMED FORCES... GENERATIONAL DAMAGE...",
+    "u": "https://www.theatlantic.com/magazine/2027/02/pentagon-defense-generals-firings-iran/689774/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "apnews.com",
-    "t": "Border Patrol Agent Charged In Death Of Minnesota Protester...",
+    "t": "Border Agent Charged In Death Of Minnesota Protester...",
     "u": "https://apnews.com/article/immigration-shooting-charges-pretti-13f220fdaea462e9448726674133181d"
    },
    {
@@ -75,114 +96,51 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "theguardian.com",
-    "t": "Migrant children detained for exponentially longer periods...",
-    "u": "https://www.theguardian.com/us-news/2026/dec/15/trump-administration-orr-unaccompanied-immigrant-children-custody"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "themirror.com",
-    "t": "Boy held for 73 days!",
-    "u": "https://www.themirror.com/news/us-news/boy-detained-ice-dilley-texas-2135645"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "foxnews.com",
-    "t": "W Bush credits Pelosi with 'patriotism,' 'faith' and 'compassion'...",
-    "u": "https://www.foxnews.com/politics/former-president-george-w-bush-credits-pelosi-patriotism-faith-compassion"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "youtube.com",
-    "t": "VIDEO: Clinton, Biden and Obama Tributes...",
-    "u": "https://www.youtube.com/watch?v=KGmoyzvUs_g"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "mediaite.com",
-    "t": "Mike Johnson Admits to 'Countless' Mistakes in Final Floor Speech...",
-    "u": "https://www.mediaite.com/politics/mike-johnson-admits-to-countless-mistakes-in-final-floor-speech-as-house-speaker/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "politico.com",
-    "t": "Pentagon policy bill goes down in flames...",
-    "u": "https://www.politico.com/news/2026/12/15/pentagon-ndaa-fail-01212915"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "marketwatch.com",
-    "t": "BUBBLE TROUBLE: NVIDIA reportedly gives AMAZON extra time to pay billions...",
-    "u": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "cbsnews.com",
-    "t": "Banned chips powering Chinese defense projects...",
-    "u": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns...",
-    "u": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.nNie.A9CfTQqQvG7A&smid=url-share"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "yahoo.com",
-    "t": "PRESIDENT GRINCH: TRUMP APPROVAL 32% AS CHRISTMAS NEARS...",
-    "u": "https://www.yahoo.com/news/articles/trump-approval-holds-near-career-221455701.html"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "mediaite.com",
-    "t": "Will Face January Deposition in His Own $10B Lawsuit Against BBC...",
-    "u": "https://www.mediaite.com/media/news/just-in-trump-will-face-january-deposition-in-his-own-10b-lawsuit-against-bbc/"
+    "s": "washingtonpost.com",
+    "t": "Child migrants ordered deported at record speed...",
+    "u": "https://www.washingtonpost.com/immigration/2026/12/16/under-trump-child-migrants-ordered-deported-record-speed-scale/"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "washingtonpost.com",
-    "t": "DOJ asks appeals court to allow arch, citing 'risks of harm and death'...",
-    "u": "https://www.washingtonpost.com/politics/2026/12/15/justice-dept-asks-appeals-court-allow-trumps-arch-citing-risks-harm-death/"
+    "t": "Talarico revives old debate: Was Jesus an immigrant?",
+    "u": "https://www.washingtonpost.com/politics/2026/12/16/sen-elect-talarico-revives-an-old-debate-was-jesus-an-immigrant/"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "archive.is",
-    "t": "Grand jury refused to indict Comey, but Justice didn't tell the court...",
-    "u": "https://archive.is/fReBf"
+    "s": "cbsnews.com",
+    "t": "USA planning to send hundreds of troops to Cuba...",
+    "u": "https://www.cbsnews.com/news/u-s-troops-guantanamo-bay-training-cuba/"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "apnews.com",
-    "t": "'DUNESDAY' BIGGEST MOVIEGOING WEEKEND IN HISTORY?",
-    "u": "https://apnews.com/5e3ebdd116ec2bdeeca98af529776035"
+    "s": "nytimes.com",
+    "t": "Takeover of Economy Has Already Begun...",
+    "u": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html?unlocked_article_code=1.YVE.wpe2.rpI1xcHEoOk0&smid=url-share"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "indiewire.com",
-    "t": "'AVENGERS' Mixed First Reactions...",
-    "u": "https://www.indiewire.com/news/breaking-news/avengers-doomsday-first-reactions-downey-praised-darker-marvel-film-1235236523/"
+    "s": "marketwatch.com",
+    "t": "BUBBLE TROUBLE: NVIDIA gives AMAZON extra time to pay billions...",
+    "u": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "studyfinds.com",
-    "t": "STUDY: Testosterone Levels Among American Men Rising After Years Of Decline...",
-    "u": "https://studyfinds.com/testosterone-higher-usa-men/"
+    "s": "washingtonpost.com",
+    "t": "China's military sought banned chips for shadowy air base...",
+    "u": "https://www.washingtonpost.com/world/2026/12/16/chinas-military-sought-banned-nvidia-chips-shadowy-air-base-records-show/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "Huang Admits Sex With More Foreign Women...",
+    "u": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.nNie.A9CfTQqQvG7A&smid=url-share"
    },
    {
     "f": "Column 1",
@@ -194,9 +152,9 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "wsj.com",
-    "t": "Biotech Company Bringing Magic Mushrooms to Big Pharma...",
-    "u": "https://www.wsj.com/health/pharma/the-biotech-company-bringing-magic-mushrooms-to-big-pharma-8f8c92c5"
+    "s": "nytimes.com",
+    "t": "Hackers Stealing Your Deepest Secrets...",
+    "u": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html?unlocked_article_code=1.YVE.UNDt.0anxFvax0O_6&smid=url-share"
    },
    {
     "f": "Column 1",
@@ -208,144 +166,74 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "POLL: Dem voters say Kamala SHOULD NOT run in '28...",
-    "u": "https://www.washingtonpost.com/politics/2026/12/15/most-democratic-voters-say-kamala-harris-shouldnt-run-2028-poll-finds/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "thehill.com",
-    "t": "Rubio tops Vance...",
-    "u": "https://thehill.com/homenews/6278862"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "dailymail.com",
-    "t": "Hamas hostage reveals extraordinary new romance with ex-CNN anchor...",
-    "u": "https://www.dailymail.com/media/article-16370925"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "mediaite.com",
-    "t": "Israeli-American Rabbi Praises Fuentes... 'Truth in Him'...",
-    "u": "https://www.mediaite.com/politics/he-has-some-truth-in-him-israeli-american-rabbi-praises-nick-fuentes-while-knocking-male-prostitute-tucker-carlson/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "msn.com",
-    "t": "USA weighs military action in Cuba, pushes Havana leaders to flee...",
-    "u": "https://www.msn.com/en-us/news/other/ar-AA2jCQ9E"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "washingtonpost.com",
-    "t": "Many flee to Florida for mild winter. This year won't be same...",
-    "u": "https://www.washingtonpost.com/weather/2026/12/15/this-year-winter-florida-wont-be-same/"
+    "s": "yahoo.com",
+    "t": "Republicans' newest 2028 problem: Texas...",
+    "u": "https://www.yahoo.com/news/politics/articles/republicans-newest-2028-problem-texas-105500787.html"
    },
    {
     "f": "Column 1",
     "p": null,
     "s": "nytimes.com",
-    "t": "ANOTHER Soaking Storm Dumps Month of Rain in Day...",
-    "u": "https://www.nytimes.com/2026/12/15/weather/storm-florida-rainfall-totals-set-records.html?unlocked_article_code=1.YFE.UlO1.tSpcvyVvzMiu&smid=url-share"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "reason.com",
-    "t": "MAG: Was Legalizing Sports Betting a Mistake?",
-    "u": "https://reason.com/2026/12/15/was-legalizing-sports-betting-a-mistake/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "yahoo.com",
-    "t": "Lisnard blows open French presidential race with war on bureaucracy...",
-    "u": "https://www.yahoo.com/news/articles/lisnard-blows-open-french-presidential-113846579.html"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "france24.com",
-    "t": "Germany's first far-right premier since Nazi era to set up 'remigration' office...",
-    "u": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "cbsnews.com",
-    "t": "Pet raccoon kills 4-month-old baby at daycare...",
-    "u": "https://www.cbsnews.com/news/raccoon-kills-baby-girl-home-daycare-florida-deputy-wife-charged/"
+    "t": "Beshear Brings Allies to Kentucky for War Room as Bid Looms...",
+    "u": "https://www.nytimes.com/2026/12/15/us/politics/andy-beshear-2028-presidential-race.html?unlocked_article_code=1.YVE.rOwr.-QLrI-fKCD6Z&smid=url-share"
    },
    {
     "f": "Column 1",
     "p": null,
     "s": "washingtonpost.com",
-    "t": "Broadway actress jumps into reptile-inhabited river to save struggling dog...",
-    "u": "https://www.washingtonpost.com/lifestyle/2026/12/15/broadway-actress-jumps-into-reptile-inhabited-river-save-struggling-dog/"
+    "t": "Stock trading hangs over Dem populist preparing presidential run...",
+    "u": "https://www.washingtonpost.com/politics/2026/12/16/stock-trading-hangs-over-democratic-populist-preparing-presidential-bid/"
    },
    {
     "f": "Column 1",
-    "p": null,
-    "s": "sfgate.com",
-    "t": "Massive fuel leak sparks concern for Hawaii coastline...",
-    "u": "https://www.sfgate.com/article/22581556.php"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "nj.com",
-    "t": "Mafia hitman with 6 kills became NJ councilman. No one in town will talk...",
-    "u": "https://www.nj.com/news/2026/12/a-life-of-violence.html"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "abcnews.com",
-    "t": "Oversight Dems vow to continue Epstein probe...",
-    "u": "https://abcnews.com/US/story?id=138922073"
-   },
-   {
-    "f": "Column 2",
     "p": null,
     "s": "wsj.com",
-    "t": "NYC HOT: Manhattan's High-End Office Market Entering New Golden Era...",
-    "u": "https://www.wsj.com/real-estate/commercial/manhattans-high-end-office-market-is-entering-a-new-golden-era-f06f790e"
+    "t": "Miami's Tallest Skyscraper Sends 1,049-Foot Message About City's Future...",
+    "u": "https://www.wsj.com/real-estate/luxury-homes/miami-florida-waldorf-astoria-residences-a871b219"
    },
    {
-    "f": "Column 2",
+    "f": "Column 1",
     "p": null,
-    "s": "npr.org",
-    "t": "Fake job offer led couple into world of scam compounds...",
-    "u": "https://www.npr.org/nx-s1-6079597"
+    "s": "washingtonpost.com",
+    "t": "More raw sewage could spill into waterways this winter. Blame El Nino...",
+    "u": "https://www.washingtonpost.com/climate-environment/2026/12/16/more-raw-sewage-could-spill-into-waterways-this-winter-blame-el-nio/"
    },
    {
     "f": "Column 2",
     "p": null,
     "s": "nytimes.com",
-    "t": "The Breakout Stars of '26...",
-    "u": "https://www.nytimes.com/2026/12/15/arts/breakout-stars-2026-music-tv-movies.html?unlocked_article_code=1.YFE.gATP.D41dw152f-Fg&smid=url-share"
+    "t": "TURNING POINT -- at Its Own Turning Point?",
+    "u": "https://www.nytimes.com/2026/12/16/us/politics/turning-point-usa-americafest.html?unlocked_article_code=1.YVE.Erq6.QPKOD_beM0wo&smid=url-share"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "the-sun.com",
-    "t": "End of hangovers? New pill turns alcohol into SALT...",
-    "u": "https://www.the-sun.com/health/17447117"
+    "s": "telegraph.co.uk",
+    "t": "People fell in love with dating apps -- and out of love with each other...",
+    "u": "https://www.telegraph.co.uk/business/2026/12/16/how-people-fell-love-with-dating-apps-and-out-of-love-other/"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "theeagleonline.com",
-    "t": "Vaseline-covered 'Goon Cave' found in university apartments...",
-    "u": "https://www.theeagleonline.com/article/2026/12/vaseline-covered-goon-cave-found-in-frequency-apartments"
+    "s": "telegraph.co.uk",
+    "t": "Broken heart can be fatal. Now, scientists want to find out why...",
+    "u": "https://www.telegraph.co.uk/news/2026/12/15/broken-heart-can-be-fatal-scientists-want-to-find-out-why/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "washingtonpost.com",
+    "t": "Men and women in their 60s, 70s and 80s taking sex-ed classes...",
+    "u": "https://www.washingtonpost.com/lifestyle/2026/12/16/why-people-their-60s-70s-80s-are-now-taking-sex-ed-classes/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "telegraph.co.uk",
+    "t": "The Hollywood playboy who became unlikely billionaire...",
+    "u": "https://www.telegraph.co.uk/news/2026/12/16/hollywood-playboy-unlikely-billionaire/"
    }
   ]
  },
- "fetched_at": "2026-12-16T01:58:43+00:00"
+ "fetched_at": "2026-12-16T13:24:04+00:00"
 }
