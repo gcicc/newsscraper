@@ -6,57 +6,106 @@
     "f": "Top left",
     "p": null,
     "s": "apnews.com",
-    "t": "LUTNICK HOT SEAT... DEVELOPING...",
-    "u": "https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57"
+    "t": "HILL GRILL... DEVELOPING...",
+    "u": "https://apnews.com/live/trump-lutnick-nvidia-politics-updates-12-17-2026"
+   },
+   {
+    "f": "Top left",
+    "p": null,
+    "s": "c-span.org",
+    "t": "WATCH LIVE...",
+    "u": "https://www.c-span.org/event/senate-committee/secretary-lutnick-faces-congress/450216"
    },
    {
     "f": "Top left",
     "p": null,
     "s": "nytimes.com",
-    "t": "NYT: Commerce Sec. Stalled Chip Smuggling Crackdowns...",
+    "t": "Lutnick Blames Everyone but Self for Chips Sold to China...",
+    "u": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html?unlocked_article_code=1.YlE.ajow.At55z_hR1w_C&smid=url-share"
+   },
+   {
+    "f": "Top left",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "NYT: Howard Stalled Smuggling Crackdowns...",
     "u": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html?unlocked_article_code=1.YlE.a2J8.75Wv4xBox-N0&smid=url-share"
    },
    {
     "f": "Top left",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "WASH POST: Fast-tracked NVIDIA licenses; Delayed others...",
-    "u": "https://www.washingtonpost.com/business/2026/12/16/inside-commerce-dept-it-fast-tracked-nvidia-while-delaying-others/"
+    "s": "nytimes.com",
+    "t": "CANTOR FITZGERALD Gets Defensive on Ties...",
+    "u": "https://www.nytimes.com/2026/12/17/technology/cantor-fitzgerald-howard-lutnick.html?unlocked_article_code=1.YlE.DCmm.ezcNY9G37T_N&smid=url-share"
    },
    {
     "f": "Top left",
     "p": null,
-    "s": "mediaite.com",
-    "t": "FT: HOWARD WANTED 13% OF SAMSUNG FOR TRUMP ADMIN...",
-    "u": "https://www.mediaite.com/online/howard-lutnick-demands-financial-times-retract-baseless-samsung-stake-bombshell-atrocious-article/"
+    "s": "apnews.com",
+    "t": "ALICE Huang expected to be indicted...",
+    "u": "https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57"
    },
    {
     "f": "Top left",
     "p": null,
-    "s": "vanityfair.com",
-    "t": "Leaked Messages Show How He Helped Family Firm...",
-    "u": "https://www.vanityfair.com/story/howard-lutnick-cz-cantor-fitzgerald"
+    "s": "politico.com",
+    "t": "BLANCHE: DON'T KNOW ABOUT THAT...",
+    "u": "https://www.politico.com/live-updates/2026/12/17/congress/todd-blanche-howard-lutnick-alice-huang-indictment-01218245"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "cnbc.com",
+    "t": "HOUSE OVERRIDES TRUMP EPSTEIN VETO",
+    "u": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "pbs.org",
+    "t": "DOJ SCRUBS DAMNING DOCS",
+    "u": "https://www.pbs.org/newshour/politics/at-least-16-files-disappear-from-doj-site-for-epstein-documents-including-trump-photo"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "thijs.net",
+    "t": "REPORT: SHREDDED EPSTEIN FILES, RECONSTRUCTED...",
+    "u": "https://thijs.net/posts/epstein-files-unshredded"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "x.com",
+    "t": "AI LIPREADS 1992 CONVERSATION...",
+    "u": "https://x.com/SaraDiscovers/status/2133480363389534293"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "apnews.com",
-    "t": "SHOWDOWN: TRUMP VETOES EPSTEIN BILL",
+    "t": "PRESIDENT VETOES BILL...",
     "u": "https://apnews.com/article/trump-epstein-records-release-congress-14fa6bd167f3d963478b39b570112299"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "mediaite.com",
-    "t": "BIPARTISAN FURY",
+    "t": "BIPARTISAN FURY...",
     "u": "https://www.mediaite.com/online/impeach-now-trump-ignites-bipartisan-fury-after-bombshell-epstein-bill-veto/"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "yahoo.com",
-    "t": "'PROTECTING PEDOPHILES'",
+    "t": "'PROTECTING PEDOPHILES'...",
     "u": "https://www.yahoo.com/news/politics/articles/trump-hit-instant-revolt-over-095051330.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "realtor.com",
+    "t": "Home Sales Fall to Record Low for THIRD Straight Month...",
+    "u": "https://www.realtor.com/news/trends/pending-home-sales-fall-november-2026-housing-update/"
    },
    {
     "f": "Main splash",
@@ -68,29 +117,50 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "cnbc.com",
-    "t": "THE DON CRYPTO CRISIS; WEALTH EVAPORATING... CNBC BLOCKBUSTER INVESTIGATION: BILLIONS LOST...",
-    "u": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html"
+    "s": "washingtonpost.com",
+    "t": "How intern captured striking photo of Trump watching the press...",
+    "u": "https://www.washingtonpost.com/business/2026/12/17/how-an-intern-captured-striking-photo-trump-watching-press/"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "marketwatch.com",
-    "t": "He talks up fusion's potential -- day after Trump Media fusion merger...",
-    "u": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8"
+    "s": "yahoo.com",
+    "t": "President and inner circle party nearly nonstop since December 1!",
+    "u": "https://www.yahoo.com/news/politics/articles/trump-maga-14-day-champagne-092120958.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "finance.yahoo.com",
+    "t": "The Don's Stablecoin Sheds $3 Billion in Latest Hit to Crypto Empire...",
+    "u": "https://finance.yahoo.com/markets/crypto/articles/cz-sold-2-billion-trump-135331538.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "apnews.com",
+    "t": "TURNING POINT opens AmericaFest as it confronts a post-MAGA Republican Party...",
+    "u": "https://apnews.com/article/turning-point-americafest-conference-republicans-trump-cfddd5f48e10059fb0702b055d1d7c08"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "washingtonpost.com",
+    "t": "COLD AS ICE: Sick or elderly immigrants less likely to be spared detention...",
+    "u": "https://www.washingtonpost.com/immigration/2026/12/17/sick-or-elderly-immigrants-less-likely-be-spared-detention-under-trump/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "theatlantic.com",
+    "t": "A Day in Sex Life of Jensen Huang...",
+    "u": "https://www.theatlantic.com/newsletters/2026/12/jensen-huang-sex-diaries/689806/"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "nytimes.com",
-    "t": "NY OPENS PROBE INTO NVIDIA...",
-    "u": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html?unlocked_article_code=1.YVE.xd2_.jsOdVLXS81uP&smid=url-share"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules...",
+    "t": "NVIDIA Secretive Influence Campaign Reshaped AI Rules...",
     "u": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html?unlocked_article_code=1.YlE.Jk31.uZu5zERm7-_p&smid=url-share"
    },
    {
@@ -110,30 +180,72 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "yahoo.com",
-    "t": "Italy joins global crackdown on children's social media use...",
-    "u": "https://www.yahoo.com/news/world/articles/italy-joins-global-crackdown-childrens-201257010.html"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
     "s": "nytimes.com",
     "t": "Ebola Inches Toward Megacity, and Nightmare Scenario Looms...",
     "u": "https://www.nytimes.com/2026/12/17/world/africa/ebola-inches-toward-a-megacity-and-a-nightmare-scenario-looms.html?unlocked_article_code=1.YlE.CYPQ.2giEOzWvtJEA&smid=url-share"
    },
    {
+    "f": "Main splash",
+    "p": null,
+    "s": "washingtonpost.com",
+    "t": "Scientists test whether airborne DNA can become crime-solving tool...",
+    "u": "https://www.washingtonpost.com/science/2026/12/17/scientists-test-whether-airborne-dna-can-become-crime-solving-tool/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "USA Population Grows at Slowest Rate in History...",
+    "u": "https://www.nytimes.com/2026/12/17/us/census-us-population.html?unlocked_article_code=1.YlE.aV8H.OWq_y3W7ClpA&smid=url-share"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "dailymail.com",
+    "t": "State of emergency declared as National Guard mobilizes in response to anticipated cyberattacks...",
+    "u": "https://www.dailymail.com/sciencetech/article-16377047/state-emergency-national-guard-cyberattack-america.html"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "yahoo.com",
+    "t": "State Dept takes some systems offline following 'security incident'...",
+    "u": "https://www.yahoo.com/news/articles/exclusive-us-state-department-takes-173215575.html"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "ynetnews.com",
+    "t": "Iran strikes 8 oil tankers in 24 hours in biggest single-day assault on shipping since war...",
+    "u": "https://www.ynetnews.com/article/bytct911b7g"
+   },
+   {
     "f": "Column 1",
     "p": null,
     "s": "wsj.com",
-    "t": "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats...",
+    "t": "Hits Vessels Carrying Everything From Gas to Goats...",
     "u": "https://www.wsj.com/world/middle-east/iran-widens-strikes-to-hit-vessels-carrying-everything-from-gas-to-goats-7fbb234b"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "barrons.com",
-    "t": "Macron Vows Interceptors For Ukraine, Jabs At Trump Over Peace Talks...",
-    "u": "https://www.barrons.com/news/macron-vows-interceptors-for-ukraine-jabs-at-trump-over-peace-talks-f4dfaa57"
+    "s": "nytimes.com",
+    "t": "Tehran Using Billions in Gold to Elude Trump 'Stranglehold'...",
+    "u": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html?unlocked_article_code=1.YlE.C3Fy.djQt6YyWQNVo&smid=url-share"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "telegraph.co.uk",
+    "t": "Race to pull paranoid Putin back from the brink...",
+    "u": "https://www.telegraph.co.uk/world-news/2026/12/17/plan-to-stop-vladimir-putin-before-its-too-late/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "yahoo.com",
+    "t": "Kremlin Polls Russians on Using Nuclear Weapons...",
+    "u": "https://www.yahoo.com/news/world/articles/russia-tests-public-appetite-nuking-180854558.html"
    },
    {
     "f": "Column 1",
@@ -153,8 +265,22 @@
     "f": "Column 1",
     "p": null,
     "s": "devdiscourse.com",
-    "t": "SMILE: London police to scan faces in tourist hotspot in search of wanted criminals...",
+    "t": "SMILE: London police to scan faces in tourist hotspot...",
     "u": "https://www.devdiscourse.com/article/international/4022460-london-police-to-scan-faces-in-tourist-hotspot-in-search-of-wanted-criminals"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "TIKTOK Fined Record $2 Billion Over 'Addictive Design'...",
+    "u": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html?unlocked_article_code=1.YlE.IsSR.UYyYue2mHRnY&smid=url-share"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "She Made $120 Million on ONLYFANS. Will AI Take Her Job?",
+    "u": "https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html?unlocked_article_code=1.YlE.i9Za.ieiJGq4Dpnrh&smid=url-share"
    },
    {
     "f": "Column 1",
@@ -166,13 +292,6 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "deseret.com",
-    "t": "In his first interview since disappearing, suffering Jordan Peterson makes case for belief...",
-    "u": "https://www.deseret.com/politics/2026/12/16/jordan-peterson-emerges-for-first-interview-in-17-months-to-talk-about-faith-nick-fuentes-and-suffering/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
     "s": "archive.is",
     "t": "Mystic meaning of JPMORGAN Pyramid...",
     "u": "https://archive.is/l6ksM"
@@ -180,37 +299,30 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "tomshardware.com",
-    "t": "OPENAI GUESSES PIN # FROM HAND TYPING...",
-    "u": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam"
+    "s": "yahoo.com",
+    "t": "Stray dogs a growing menace in Egypt as human and canine populations rise...",
+    "u": "https://www.yahoo.com/news/world/articles/stray-dogs-growing-menace-egypt-144136865.html"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "techradar.com",
-    "t": "RECONSTRUCTS SHREDDED SOCIAL SECURITY CARD...",
-    "u": "https://www.techradar.com/ai-platforms-assistants/chatgpt/think-your-paper-shredder-keeps-your-personal-information-safe-gpt-6-3-astra-reconstructed-4-shredded-documents-from-a-pile-of-paper-fragments-in-just-20-minutes"
+    "s": "wsvn.com",
+    "t": "Bicyclist stops TESLA Cybercab that drove onto busy Miami Beach Beachwalk...",
+    "u": "https://wsvn.com/news/local/miami-dade/tesla-cybercab-miami-beach-walkway/"
    },
    {
-    "f": "Column 1",
+    "f": "Column 2",
     "p": null,
-    "s": "x.com",
-    "t": "VIDEO: CALLS ROULETTE EARLY!",
-    "u": "https://x.com/SkadooshGG/status/2133117615078072695"
+    "s": "aljazeera.com",
+    "t": "Israel's Anti Government Protest Turn Violent, Targeting Arabs... 'Racist' Riots...",
+    "u": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night"
    },
    {
-    "f": "Column 1",
+    "f": "Column 2",
     "p": null,
-    "s": "hollywoodreporter.com",
-    "t": "Viewers Overwhelmed by TV Options, May Choose Nothing...",
-    "u": "https://www.hollywoodreporter.com/business/digital/choice-paralysis-viewers-tv-1236778236/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "barrons.com",
-    "t": "Finland Breadlines Grow As Poor Struggle To Feed Selves...",
-    "u": "https://www.barrons.com/news/finland-s-breadlines-grow-as-poor-struggle-to-feed-themselves-0e6d6667"
+    "s": "nytimes.com",
+    "t": "British PM Unveils Shock Plan to Ax House of Lords...",
+    "u": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html?unlocked_article_code=1.YlE.00Yt._VpJ5ppc5IXd&smid=url-share"
    },
    {
     "f": "Column 2",
@@ -230,31 +342,45 @@
     "f": "Column 2",
     "p": null,
     "s": "yahoo.com",
-    "t": "As 'AVENGERS' gets lowest ROTTEN score in MCU history...",
+    "t": "As 'AVENGERS' gets lowest ROTTEN score in Marvel history...",
     "u": "https://www.yahoo.com/entertainment/movies/article/avengers-doomsday-reviews-movie-gets-lowest-rotten-tomatoes-score-in-mcu-history-110555098.html"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "hollywoodreporter.com",
-    "t": "Battle for Imax Screens Heats Up...",
-    "u": "https://www.hollywoodreporter.com/movies/movie-news/imax-screens-release-dates-studios-2027-1236774823/"
+    "s": "telegraph.co.uk",
+    "t": "Gen Z drive rise in social smoking...",
+    "u": "https://www.telegraph.co.uk/news/2026/12/17/gen-z-drive-rise-in-social-smoking/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "washingtonpost.com",
+    "t": "California races to save beaches cut off from main source of sand...",
+    "u": "https://www.washingtonpost.com/nation/interactive/2026/12/17/california-races-save-beaches-cut-off-their-main-source-sand/"
    },
    {
     "f": "Column 2",
     "p": null,
     "s": "nytimes.com",
-    "t": "TURNING POINT -- AT ITS OWN TURNING POINT...",
-    "u": "https://www.nytimes.com/2026/12/16/us/politics/turning-point-usa-americafest.html?unlocked_article_code=1.YVE.Erq6.QPKOD_beM0wo&smid=url-share"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "After Months of Record-Breaking Tides, California Faces More Rising Water...",
+    "t": "After Months of Record-Breaking Tides, State Faces More Rising Water...",
     "u": "https://www.nytimes.com/2026/12/17/weather/december-king-tides-california-when.html?unlocked_article_code=1.YlE.krIZ.Xcbbkd25-DWC&smid=url-share"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "theguardian.com",
+    "t": "Exorcists of the Caribbean: 'Demonic activity is alive and well'...",
+    "u": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "dailymail.com",
+    "t": "God's deadly plan revealed: Scientists use AI to restore lost Babylonian verses...",
+    "u": "https://www.dailymail.com/sciencetech/article-16376379/god-deadly-plan-ancietn-Babylonian-tablet.html"
    }
   ]
  },
- "fetched_at": "2026-12-17T12:32:19+00:00"
+ "fetched_at": "2026-12-17T18:51:27+00:00"
 }
