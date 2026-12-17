@@ -5,16 +5,9 @@
    {
     "f": "Top left",
     "p": null,
-    "s": "apnews.com",
-    "t": "HILL GRILL... DEVELOPING...",
-    "u": "https://apnews.com/live/trump-lutnick-nvidia-politics-updates-12-17-2026"
-   },
-   {
-    "f": "Top left",
-    "p": null,
-    "s": "c-span.org",
-    "t": "WATCH LIVE...",
-    "u": "https://www.c-span.org/event/senate-committee/secretary-lutnick-faces-congress/450216"
+    "s": "mediaite.com",
+    "t": "HILL GRILL: 5 Most Explosive Moments...",
+    "u": "https://www.mediaite.com/media/tv/5-most-explosive-moments-from-howard-lutnick-senate-hearing/"
    },
    {
     "f": "Top left",
@@ -33,16 +26,16 @@
    {
     "f": "Top left",
     "p": null,
-    "s": "nytimes.com",
-    "t": "CANTOR FITZGERALD Gets Defensive on Ties...",
-    "u": "https://www.nytimes.com/2026/12/17/technology/cantor-fitzgerald-howard-lutnick.html?unlocked_article_code=1.YlE.DCmm.ezcNY9G37T_N&smid=url-share"
+    "s": "wsj.com",
+    "t": "See How Much NVDA Stock Held by Members of Congress...",
+    "u": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0"
    },
    {
     "f": "Top left",
     "p": null,
     "s": "apnews.com",
     "t": "ALICE Huang expected to be indicted...",
-    "u": "https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57"
+    "u": "https://apnews.com/84cbf14c570a3165ab23866abc760a57"
    },
    {
     "f": "Top left",
@@ -54,9 +47,9 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "cnbc.com",
-    "t": "HOUSE OVERRIDES TRUMP EPSTEIN VETO",
-    "u": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
+    "s": "the-sun.com",
+    "t": "CONGRESS OVERRIDES TRUMP EPSTEIN VETO",
+    "u": "https://www.the-sun.com/news/17456791"
    },
    {
     "f": "Main splash",
@@ -84,7 +77,7 @@
     "p": null,
     "s": "apnews.com",
     "t": "PRESIDENT VETOES BILL...",
-    "u": "https://apnews.com/article/trump-epstein-records-release-congress-14fa6bd167f3d963478b39b570112299"
+    "u": "https://apnews.com/14fa6bd167f3d963478b39b570112299"
    },
    {
     "f": "Main splash",
@@ -138,9 +131,51 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "independent.co.uk",
+    "t": "Bruising week underscores his waning influence...",
+    "u": "https://www.independent.co.uk/b3104815.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "propublica.org",
+    "t": "EU Hits Jr.'s Wedding Benefactor With Sanctions...",
+    "u": "https://www.propublica.org/article/kremlev-banned-european-union-sanctions"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "axios.com",
+    "t": "WHITE HOUSE HIRES NEW ATTACK DOG...",
+    "u": "https://www.axios.com/2026/12/17/scoop-trump-hires-true-maga-warrior-caroline-wren"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "nypost.com",
+    "t": "'Hot' Israeli spy sparks espionage scare...",
+    "u": "https://nypost.com/2026/12/17/us-news/hot-israeli-spy-sparks-white-house-espionage-scare-after-10-10-honeypot-flirted-with-trump-aide/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "thefp.com",
+    "t": "Why Ex-FOX Host Fired From UN Diplomat Job...",
+    "u": "https://www.thefp.com/p/why-trump-fired-his-no-2-diplomat-united-nations-trump"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "apnews.com",
+    "t": "House ethics panel refers Republican Rep. for possible prosecution...",
+    "u": "https://apnews.com/3e0988ee1476e82604719707940e5e19"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "apnews.com",
     "t": "TURNING POINT opens AmericaFest as it confronts a post-MAGA Republican Party...",
-    "u": "https://apnews.com/article/turning-point-americafest-conference-republicans-trump-cfddd5f48e10059fb0702b055d1d7c08"
+    "u": "https://apnews.com/cfddd5f48e10059fb0702b055d1d7c08"
    },
    {
     "f": "Main splash",
@@ -173,29 +208,22 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "yahoo.com",
-    "t": "Brazilian director's death puts monkey pox outbreak in spotlight...",
-    "u": "https://www.yahoo.com/news/us/articles/brazilian-director-death-30-puts-204837657.html"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
     "s": "nytimes.com",
     "t": "Ebola Inches Toward Megacity, and Nightmare Scenario Looms...",
     "u": "https://www.nytimes.com/2026/12/17/world/africa/ebola-inches-toward-a-megacity-and-a-nightmare-scenario-looms.html?unlocked_article_code=1.YlE.CYPQ.2giEOzWvtJEA&smid=url-share"
    },
    {
-    "f": "Main splash",
+    "f": "Column 1",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "Scientists test whether airborne DNA can become crime-solving tool...",
-    "u": "https://www.washingtonpost.com/science/2026/12/17/scientists-test-whether-airborne-dna-can-become-crime-solving-tool/"
+    "s": "archive.is",
+    "t": "Americans Giving Less to Charity...",
+    "u": "https://archive.is/Aow37"
    },
    {
     "f": "Column 1",
     "p": null,
     "s": "nytimes.com",
-    "t": "USA Population Grows at Slowest Rate in History...",
+    "t": "Population Grows at Slowest Rate in History...",
     "u": "https://www.nytimes.com/2026/12/17/us/census-us-population.html?unlocked_article_code=1.YlE.aV8H.OWq_y3W7ClpA&smid=url-share"
    },
    {
@@ -203,7 +231,7 @@
     "p": null,
     "s": "dailymail.com",
     "t": "State of emergency declared as National Guard mobilizes in response to anticipated cyberattacks...",
-    "u": "https://www.dailymail.com/sciencetech/article-16377047/state-emergency-national-guard-cyberattack-america.html"
+    "u": "https://www.dailymail.com/sciencetech/article-16377047"
    },
    {
     "f": "Column 1",
@@ -218,13 +246,6 @@
     "s": "ynetnews.com",
     "t": "Iran strikes 8 oil tankers in 24 hours in biggest single-day assault on shipping since war...",
     "u": "https://www.ynetnews.com/article/bytct911b7g"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "wsj.com",
-    "t": "Hits Vessels Carrying Everything From Gas to Goats...",
-    "u": "https://www.wsj.com/world/middle-east/iran-widens-strikes-to-hit-vessels-carrying-everything-from-gas-to-goats-7fbb234b"
    },
    {
     "f": "Column 1",
@@ -257,6 +278,13 @@
    {
     "f": "Column 1",
     "p": null,
+    "s": "nbcnews.com",
+    "t": "5 charged in massive scheme to sell access to national security clearances...",
+    "u": "https://www.nbcnews.com/politics/rcna615145"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
     "s": "wsj.com",
     "t": "Innocent People Getting Arrested Because of AI Facial-Recognition Flaws...",
     "u": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34"
@@ -266,14 +294,7 @@
     "p": null,
     "s": "devdiscourse.com",
     "t": "SMILE: London police to scan faces in tourist hotspot...",
-    "u": "https://www.devdiscourse.com/article/international/4022460-london-police-to-scan-faces-in-tourist-hotspot-in-search-of-wanted-criminals"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "TIKTOK Fined Record $2 Billion Over 'Addictive Design'...",
-    "u": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html?unlocked_article_code=1.YlE.IsSR.UYyYue2mHRnY&smid=url-share"
+    "u": "https://www.devdiscourse.com/article/4022460"
    },
    {
     "f": "Column 1",
@@ -285,9 +306,9 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "tmz.com",
-    "t": "SEX ROBOTS TO VEGAS STRIP CLUBS...",
-    "u": "https://www.tmz.com/2026/12/15/larry-flynts-hustler-club-offering-sex-robots/"
+    "s": "nytimes.com",
+    "t": "Arkansas Supreme Court Suspends Chief Justice for 'Irreparable Harm'...",
+    "u": "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html?unlocked_article_code=1.YlE.3Nkg.DdsOUzjmRUpg&smid=url-share"
    },
    {
     "f": "Column 1",
@@ -299,23 +320,30 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "yahoo.com",
-    "t": "Stray dogs a growing menace in Egypt as human and canine populations rise...",
-    "u": "https://www.yahoo.com/news/world/articles/stray-dogs-growing-menace-egypt-144136865.html"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
     "s": "wsvn.com",
     "t": "Bicyclist stops TESLA Cybercab that drove onto busy Miami Beach Beachwalk...",
     "u": "https://wsvn.com/news/local/miami-dade/tesla-cybercab-miami-beach-walkway/"
    },
    {
+    "f": "Column 1",
+    "p": null,
+    "s": "wsj.com",
+    "t": "Another Crashes in Austin Suburb After 'Evasive Action'...",
+    "u": "https://www.wsj.com/business/autos/tesla-cybercab-crashes-in-austin-suburb-after-taking-evasive-action-4d3b0016"
+   },
+   {
     "f": "Column 2",
     "p": null,
-    "s": "aljazeera.com",
-    "t": "Israel's Anti Government Protest Turn Violent, Targeting Arabs... 'Racist' Riots...",
-    "u": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night"
+    "s": "ffxnow.com",
+    "t": "DC region grid operator could cut power to data centers to avoid rolling outages...",
+    "u": "https://www.ffxnow.com/2026/12/17/d-c-regions-grid-operator-could-cut-power-to-data-centers-to-avoid-rolling-outages-next-summer/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "wsj.com",
+    "t": "NYC Passes Law Changing How AMAZON Delivers Packages...",
+    "u": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80"
    },
    {
     "f": "Column 2",
@@ -323,6 +351,13 @@
     "s": "nytimes.com",
     "t": "British PM Unveils Shock Plan to Ax House of Lords...",
     "u": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html?unlocked_article_code=1.YlE.00Yt._VpJ5ppc5IXd&smid=url-share"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "itv.com",
+    "t": "Ban children from owning smartphones...",
+    "u": "https://www.itv.com/news/2026-12-16/andy-burnham-to-ban-children-from-owning-smartphones-in-his-plan-for-britain"
    },
    {
     "f": "Column 2",
@@ -355,16 +390,16 @@
    {
     "f": "Column 2",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "California races to save beaches cut off from main source of sand...",
-    "u": "https://www.washingtonpost.com/nation/interactive/2026/12/17/california-races-save-beaches-cut-off-their-main-source-sand/"
+    "s": "sfgate.com",
+    "t": "Wealthy city revolts at prospect of no cars on main drag...",
+    "u": "https://www.sfgate.com/article/22584326.php"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "nytimes.com",
-    "t": "After Months of Record-Breaking Tides, State Faces More Rising Water...",
-    "u": "https://www.nytimes.com/2026/12/17/weather/december-king-tides-california-when.html?unlocked_article_code=1.YlE.krIZ.Xcbbkd25-DWC&smid=url-share"
+    "s": "ynetnews.com",
+    "t": "Should lab-grown kidney come with warranty?",
+    "u": "https://www.ynetnews.com/health_science/article/syud3lgbxl"
    },
    {
     "f": "Column 2",
@@ -378,9 +413,23 @@
     "p": null,
     "s": "dailymail.com",
     "t": "God's deadly plan revealed: Scientists use AI to restore lost Babylonian verses...",
-    "u": "https://www.dailymail.com/sciencetech/article-16376379/god-deadly-plan-ancietn-Babylonian-tablet.html"
+    "u": "https://www.dailymail.com/sciencetech/article-16376379"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "futurism.com",
+    "t": "City Announces New Plan to Treat Drug Addiction With Cocaine Vapes...",
+    "u": "https://futurism.com/health-medicine/geneva-switzerland-cocaine-vape-drug-treatment-harm-reduction"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "foxnews.com",
+    "t": "Erectile dysfunction linked to future cardiovascular risk...",
+    "u": "https://www.foxnews.com/health/common-sexual-health-problem-linked-future-cardiovascular-risk-research-finds?rand=203781"
    }
   ]
  },
- "fetched_at": "2026-12-17T18:51:27+00:00"
+ "fetched_at": "2026-12-17T23:23:12+00:00"
 }
