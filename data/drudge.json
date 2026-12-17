@@ -5,13 +5,6 @@
    {
     "f": "Top left",
     "p": null,
-    "s": "wsj.com",
-    "t": "Enemies Turn Screws Ahead of High-Stakes Congressional Hearing...",
-    "u": "https://www.wsj.com/politics/policy/lutnicks-enemies-turn-the-screws-ahead-of-high-stakes-congressional-hearing-ceef64d8"
-   },
-   {
-    "f": "Top left",
-    "p": null,
     "s": "washingtonpost.com",
     "t": "WASH POST: Commerce Sec. fast-tracked NVIDIA licenses while delaying others...",
     "u": "https://www.washingtonpost.com/business/2026/12/16/inside-commerce-dept-it-fast-tracked-nvidia-while-delaying-others/"
@@ -19,8 +12,15 @@
    {
     "f": "Top left",
     "p": null,
+    "s": "cbsnews.com",
+    "t": "State Dept. cable revealed flood of chips to China...",
+    "u": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/"
+   },
+   {
+    "f": "Top left",
+    "p": null,
     "s": "mediaite.com",
-    "t": "FT: WANTED 13% OF SAMSUNG FOR TRUMP ADMIN...",
+    "t": "FT: HOWARD WANTED 13% OF SAMSUNG FOR TRUMP ADMIN...",
     "u": "https://www.mediaite.com/online/howard-lutnick-demands-financial-times-retract-baseless-samsung-stake-bombshell-atrocious-article/"
    },
    {
@@ -41,8 +41,15 @@
     "f": "Main splash",
     "p": null,
     "s": "cnbc.com",
-    "t": "LUTNICK IN HOT SEAT",
+    "t": "LUTNICK HOT SEAT",
     "u": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "marketwatch.com",
+    "t": "For first time since 1941, stocks on pace to end down in each of final four months of year...",
+    "u": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38"
    },
    {
     "f": "Main splash",
@@ -54,23 +61,9 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "mediaite.com",
-    "t": "Inside His Lavish G20 Summit...",
-    "u": "https://www.mediaite.com/media/news/5-wildest-details-from-wsjs-deep-dive-inside-trumps-lavish-g20-summit/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "thehill.com",
-    "t": "Told Xi USA 'willing to export more chips to China,' Beijing says...",
-    "u": "https://thehill.com/homenews/6284736"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "dailymail.com",
-    "t": "Humiliating new nickname revealed in leaked British diplomatic cable...",
-    "u": "https://www.dailymail.com/news/article-16375063"
+    "s": "marketwatch.com",
+    "t": "He talks up fusion's 'tremendous potential' day after Trump Media fusion-company merger...",
+    "u": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8"
    },
    {
     "f": "Main splash",
@@ -91,7 +84,7 @@
     "p": null,
     "s": "the-express.com",
     "t": "Pollution from Musk data center visible from space...",
-    "u": "https://www.the-express.com/tech/tech-news/221549/musk-worlds-largest-data-center-pollution-warning"
+    "u": "https://www.the-express.com/tech/221549"
    },
    {
     "f": "Main splash",
@@ -110,13 +103,6 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "archive.is",
-    "t": "Alleged conman inserted himself into USA-Iran talks...",
-    "u": "https://archive.is/Ihc2q"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
     "s": "ms.now",
     "t": "Fighter Pilot Makes History as He Quits Over War...",
     "u": "https://www.ms.now/news/iran-war-military-conscientious-objectors"
@@ -124,72 +110,51 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "Top general's promotion derailed by Senate amid fallout...",
-    "u": "https://www.washingtonpost.com/national-security/2026/12/16/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallout-officials-say"
+    "s": "dailymail.com",
+    "t": "Inside Hegseth's 'tragic downward spiral'...",
+    "u": "https://www.dailymail.com/news/article-16362681"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "theatlantic.com",
-    "t": "MAG: HEGSETH'S GENERATIONAL DAMAGE TO ARMED FORCES...",
+    "t": "MAG: GENERATIONAL DAMAGE TO ARMED FORCES...",
     "u": "https://www.theatlantic.com/magazine/2027/02/pentagon-defense-generals-firings-iran/689774/"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "apnews.com",
-    "t": "MASK OFF: Border Agent Charged In Death Of Minnesota Protester...",
-    "u": "https://apnews.com/article/immigration-shooting-charges-pretti-13f220fdaea462e9448726674133181d"
+    "s": "yahoo.com",
+    "t": "Brazilian director's death puts monkey pox outbreak in spotlight...",
+    "u": "https://www.yahoo.com/news/us/articles/brazilian-director-death-30-puts-204837657.html"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "Child migrants ordered deported at record speed...",
-    "u": "https://www.washingtonpost.com/immigration/2026/12/16/under-trump-child-migrants-ordered-deported-record-speed-scale/"
+    "s": "yahoo.com",
+    "t": "Italy joins global crackdown on children's social media use...",
+    "u": "https://www.yahoo.com/news/world/articles/italy-joins-global-crackdown-childrens-201257010.html"
    },
    {
-    "f": "Main splash",
+    "f": "Column 1",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "Talarico revives old debate: Was Jesus an immigrant?",
-    "u": "https://www.washingtonpost.com/politics/2026/12/16/sen-elect-talarico-revives-an-old-debate-was-jesus-an-immigrant/"
+    "s": "barrons.com",
+    "t": "Macron Vows Interceptors For Ukraine, Jabs At Trump Over Peace Talks...",
+    "u": "https://www.barrons.com/news/macron-vows-interceptors-for-ukraine-jabs-at-trump-over-peace-talks-f4dfaa57"
    },
    {
-    "f": "Main splash",
+    "f": "Column 1",
     "p": null,
-    "s": "thelettersfromleo.com",
-    "t": "Franklin Graham slams, but did same during Obama!",
-    "u": "https://www.thelettersfromleo.com/p/franklin-graham-called-jesus-a-refugee"
+    "s": "hollywoodreporter.com",
+    "t": "Zelensky Movie in development...",
+    "u": "https://www.hollywoodreporter.com/movies/movie-news/sebastian-stan-volodymyr-zelenskyy-movie-1236777875/"
    },
    {
-    "f": "Main splash",
+    "f": "Column 1",
     "p": null,
-    "s": "cbsnews.com",
-    "t": "USA planning to send hundreds of troops to Cuba...",
-    "u": "https://www.cbsnews.com/news/u-s-troops-guantanamo-bay-training-cuba/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "Takeover of Economy Has Already Begun...",
-    "u": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html?unlocked_article_code=1.YVE.wpe2.rpI1xcHEoOk0&smid=url-share"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "usatoday.com",
-    "t": "Mitch McConnell leaves Senate remade in his image...",
-    "u": "https://www.usatoday.com/story/news/politics/2026/12/16/90861502007/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "thehill.com",
-    "t": "President faces down veto deadline on Epstein files bill...",
-    "u": "https://thehill.com/homenews/administration/6283153-trump-epstein-files-act-deadline/"
+    "s": "devdiscourse.com",
+    "t": "SMILE: London police to scan faces in tourist hotspot in search of wanted criminals...",
+    "u": "https://www.devdiscourse.com/article/international/4022460-london-police-to-scan-faces-in-tourist-hotspot-in-search-of-wanted-criminals"
    },
    {
     "f": "Column 1",
@@ -229,9 +194,16 @@
    {
     "f": "Column 1",
     "p": null,
+    "s": "archive.is",
+    "t": "Mystic meaning of JPMORGAN Pyramid...",
+    "u": "https://archive.is/l6ksM"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
     "s": "nytimes.com",
     "t": "Hackers Stealing Your Deepest Secrets...",
-    "u": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html?unlocked_article_code=1.YVE.UNDt.0anxFvax0O_6&smid=url-share"
+    "u": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html?rsrc=flt&smid=url-share"
    },
    {
     "f": "Column 1",
@@ -265,7 +237,7 @@
     "f": "Column 1",
     "p": null,
     "s": "nypost.com",
-    "t": "Canada urges citizens to pile cash, print out maps to prep for AI doomsday...",
+    "t": "Canada urges citizens to pile cash, print out maps to prep...",
     "u": "https://nypost.com/2026/12/16/world-news/canada-urges-citizens-to-stockpile-cash-print-out-maps-to-prep-for-ai-doomsday-reached-such-a-moment/"
    },
    {
@@ -274,20 +246,6 @@
     "s": "hollywoodreporter.com",
     "t": "Viewers Overwhelmed by TV Options, May Choose Nothing...",
     "u": "https://www.hollywoodreporter.com/business/digital/choice-paralysis-viewers-tv-1236778236/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "nbcchicago.com",
-    "t": "NFL Star's Shocking Mid-Season Retirement...",
-    "u": "https://www.nbcchicago.com/news/4030018/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "dailymail.com",
-    "t": "NBA 'decides winning bid for new Vegas franchise'... Billionaire WALMART heiress, RAIDERS owner seal $13B deal...",
-    "u": "https://www.dailymail.com/sport/nba/article-16375425"
    },
    {
     "f": "Column 1",
@@ -313,23 +271,9 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "Stock trading hangs over Dem populist preparing presidential run...",
-    "u": "https://www.washingtonpost.com/politics/2026/12/16/stock-trading-hangs-over-democratic-populist-preparing-presidential-bid/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
     "s": "nytimes.com",
     "t": "German Far Right, in First Move Since Taking Power, Targets Public TV...",
     "u": "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html?unlocked_article_code=1.YVE.ebR8.15Vkp87joh4o&smid=url-share"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "wsj.com",
-    "t": "Miami's Tallest Skyscraper Sends 1,049-Foot Message About City's Future...",
-    "u": "https://www.wsj.com/real-estate/luxury-homes/miami-florida-waldorf-astoria-residences-a871b219"
    },
    {
     "f": "Column 1",
@@ -341,16 +285,16 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "msn.com",
-    "t": "Six air traffic controllers fired for fraud...",
-    "u": "https://www.msn.com/en-us/news/other/ar-AA2jD2Un"
+    "s": "barrons.com",
+    "t": "Finland's Breadlines Grow As Poor Struggle To Feed Themselves...",
+    "u": "https://www.barrons.com/news/finland-s-breadlines-grow-as-poor-struggle-to-feed-themselves-0e6d6667"
    },
    {
-    "f": "Column 1",
+    "f": "Column 2",
     "p": null,
-    "s": "dailymail.com",
-    "t": "Mysterious UFOs spotted by DELTA pilots: Lights flying faster than any human-made craft...",
-    "u": "https://www.dailymail.com/sciencetech/article-16374111"
+    "s": "archive.is",
+    "t": "Why the world's strongmen look so weak...",
+    "u": "https://archive.is/VwHPp"
    },
    {
     "f": "Column 2",
@@ -383,46 +327,18 @@
    {
     "f": "Column 2",
     "p": null,
-    "s": "pagesix.com",
-    "t": "Michelle O recalls getting vibrator suggestions from daughters...",
-    "u": "https://pagesix.com/2026/12/16/parents/michelle-obama-recalls-getting-vibrator-suggestions-from-daughters-malia-and-sasha-they-dont-feel-ashamed/"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "telegraph.co.uk",
-    "t": "People fell in love with dating apps -- and out of love with each other...",
-    "u": "https://www.telegraph.co.uk/business/2026/12/16/how-people-fell-love-with-dating-apps-and-out-of-love-other/"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "washingtonpost.com",
-    "t": "Men and women in their 60s, 70s and 80s taking sex-ed classes...",
-    "u": "https://www.washingtonpost.com/lifestyle/2026/12/16/why-people-their-60s-70s-80s-are-now-taking-sex-ed-classes/"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "How Hackers Stealing Your Deepest Secrets...",
-    "u": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html?rsrc=flt&smid=url-share"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "telegraph.co.uk",
-    "t": "The Hollywood playboy who became unlikely billionaire...",
-    "u": "https://www.telegraph.co.uk/news/2026/12/16/hollywood-playboy-unlikely-billionaire/"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
     "s": "yahoo.com",
     "t": "Masked Robbers Tie Up Influencer During Workout, Steal More Than $1 Million...",
     "u": "https://www.yahoo.com/entertainment/celebrity/articles/masked-robbers-tie-italian-influencer-100800774.html"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "dailymail.com",
+    "t": "Apocalypse nigh claim Catholics as 700-year-old miracle fails in sacred ceremony...",
+    "u": "https://www.dailymail.com/sciencetech/article-16374329"
    }
   ]
  },
- "fetched_at": "2026-12-16T22:05:07+00:00"
+ "fetched_at": "2026-12-17T04:55:17+00:00"
 }
