@@ -4,6 +4,41 @@
   "items": [
    {
     "f": "Top News",
+    "p": "2026-12-18T03:58:03+00:00",
+    "s": null,
+    "t": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+    "u": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+   },
+   {
+    "f": "Energy",
+    "p": "2026-12-18T02:24:58+00:00",
+    "s": null,
+    "t": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+    "u": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-18T01:48:52+00:00",
+    "s": null,
+    "t": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+    "u": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html"
+   },
+   {
+    "f": "Tech",
+    "p": "2026-12-17T23:38:41+00:00",
+    "s": null,
+    "t": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
+    "u": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-17T23:33:36+00:00",
+    "s": null,
+    "t": "Elon Musk, SpaceXSI sued over Maryland man\u2019s gambling addiction, suicide",
+    "u": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html"
+   },
+   {
+    "f": "Top News",
     "p": "2026-12-17T23:21:06+00:00",
     "s": null,
     "t": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
@@ -36,13 +71,6 @@
     "s": null,
     "t": "Nike misses earnings and revenue estimates as sales drop in all key markets",
     "u": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-17T22:08:18+00:00",
-    "s": null,
-    "t": "Elon Musk, SpaceXSI sued over Maryland man\u2019s gambling addiction, suicide",
-    "u": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html"
    },
    {
     "f": "Top News",
@@ -108,7 +136,7 @@
     "u": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html"
    },
    {
-    "f": "Business",
+    "f": "Top News",
     "p": "2026-12-17T19:58:18+00:00",
     "s": null,
     "t": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
@@ -185,14 +213,7 @@
     "u": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html"
    },
    {
-    "f": "Top News",
-    "p": "2026-12-17T17:44:46+00:00",
-    "s": null,
-    "t": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
-    "u": "https://www.cnbc.com/investingclub/2026/12/17/micron-reports-after-the-closing-bell-what-jim-cramer-sees-happening-with-the-stock.html"
-   },
-   {
-    "f": "Top News",
+    "f": "Business",
     "p": "2026-12-17T17:13:25+00:00",
     "s": null,
     "t": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
@@ -206,7 +227,7 @@
     "u": "https://www.cnbc.com/2026/12/17/how-to-protect-financial-accounts-from-cyberattacks.html"
    },
    {
-    "f": "Top News",
+    "f": "Politics",
     "p": "2026-12-17T15:30:43+00:00",
     "s": null,
     "t": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
@@ -241,25 +262,18 @@
     "u": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html"
    },
    {
-    "f": "Top News",
+    "f": "Business",
     "p": "2026-12-17T14:46:22+00:00",
     "s": null,
     "t": "Chipotle\u2019s removal of nonstick grill liners may be a tougher sell for other chains",
     "u": "https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html"
    },
    {
-    "f": "Top News",
+    "f": "Business",
     "p": "2026-12-17T14:30:01+00:00",
     "s": null,
     "t": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
     "u": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-17T14:25:44+00:00",
-    "s": null,
-    "t": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
-    "u": "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html"
    },
    {
     "f": "Wealth",
@@ -269,7 +283,7 @@
     "u": "https://www.cnbc.com/2026/12/17/the-vip-events-topping-the-calendar-for-the-ultra-wealthy-in-2027.html"
    },
    {
-    "f": "Top News",
+    "f": "Real Estate",
     "p": "2026-12-17T14:04:29+00:00",
     "s": null,
     "t": "Proptech funding falls in 2026, but construction is a clear winner",
@@ -339,21 +353,14 @@
     "u": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html"
    },
    {
-    "f": "Economy",
+    "f": "Top News",
     "p": "2026-12-17T08:56:23+00:00",
     "s": null,
     "t": "Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
     "u": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
    },
    {
-    "f": "Energy",
-    "p": "2026-12-17T08:01:06+00:00",
-    "s": null,
-    "t": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
-    "u": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html"
-   },
-   {
-    "f": "Finance",
+    "f": "Top News",
     "p": "2026-12-17T05:07:40+00:00",
     "s": null,
     "t": "Small businesses are betting against their own losses. Here\u2019s how it could pay off",
@@ -367,7 +374,7 @@
     "u": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
    },
    {
-    "f": "Tech",
+    "f": "Top News",
     "p": "2026-12-17T03:40:41+00:00",
     "s": null,
     "t": "Beyond the hype: The race to bring robots into everyday life in Asia",
@@ -381,7 +388,7 @@
     "u": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
    },
    {
-    "f": "Energy",
+    "f": "Top News",
     "p": "2026-12-17T01:14:18+00:00",
     "s": null,
     "t": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
@@ -505,13 +512,6 @@
     "s": null,
     "t": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market",
     "u": "https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-12-16T19:15:44+00:00",
-    "s": null,
-    "t": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-    "u": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
    },
    {
     "f": "Business",
@@ -1725,13 +1725,6 @@
     "u": "https://www.cnbc.com/2026/12/03/tesla-sa.html"
    },
    {
-    "f": "Economy",
-    "p": "2026-12-03T21:28:10+00:00",
-    "s": null,
-    "t": "The big November jobs report will be released Friday. Here's what to expect",
-    "u": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"
-   },
-   {
     "f": "Autos",
     "p": "2026-12-03T19:55:57+00:00",
     "s": null,
@@ -1961,13 +1954,6 @@
     "s": null,
     "t": "Nvidia's billion-dollar board bet: Who's protected as lawsuits mount?",
     "u": "https://www.cnbc.com/2026/11/25/nvidias-billion-dollar-board-bet-whos-protected-as-lawsuits-mount.html"
-   },
-   {
-    "f": "Autos",
-    "p": "2026-11-27T13:15:01+00:00",
-    "s": null,
-    "t": "New car prices are at a record high. Here's where to look for deals",
-    "u": "https://www.cnbc.com/2026/11/27/new-car-buying-deals-buying-tips.html"
    },
    {
     "f": "Investing",
@@ -2327,13 +2313,6 @@
     "u": "https://www.cnbc.com/2026/11/17/jensen-huang-may-be-gone-nvidia-shows-its-still-at-the-center-of-ai-.html"
    },
    {
-    "f": "Earnings",
-    "p": "2026-11-18T01:18:41+00:00",
-    "s": null,
-    "t": "Nvidia takes positive step forward with stronger sales outlook. Here\u2019s our thoughts on the stock",
-    "u": "https://www.cnbc.com/investingclub/2026/11/17/nvidia-takes-positive-step-forward-with-stronger-sales-outlook-heres-our-thoughts-on-the-stock.html"
-   },
-   {
     "f": "Health & Science",
     "p": "2026-11-17T22:02:05+00:00",
     "s": null,
@@ -2402,13 +2381,6 @@
     "s": null,
     "t": "Jensen and Lori Huang's Nvidia fortune is jointly controlled. How that makes things complicated now that he's resigned",
     "u": "https://www.cnbc.com/2026/11/12/inside-jensen-and-lori-huangs-jointly-controlled-nvidia-fortune.html"
-   },
-   {
-    "f": "Health & Science",
-    "p": "2026-11-11T22:58:11+00:00",
-    "s": null,
-    "t": "Feds arrest top official of healthcare company, alleging illegal drug importation",
-    "u": "https://www.cnbc.com/2026/11/11/canarx-official-arrested-drug-importation.html"
    },
    {
     "f": "Wealth",
@@ -2678,5 +2650,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-17T23:23:17+00:00"
+ "fetched_at": "2026-12-18T04:17:20+00:00"
 }
