@@ -5,30 +5,30 @@
    {
     "f": "Top left",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "The Don's NVIDIA problem grows as Senate seeks MORE Cabinet testimony...",
-    "u": "https://www.washingtonpost.com/politics/2026/12/18/senate-seeks-more-cabinet-testimony-trump-nvidia-problem-grows/"
+    "s": "npr.org",
+    "t": "Whistleblower Warns: FAA 'Hasty' AI Rollout Puts Flying At Risk...",
+    "u": "https://www.npr.org/nx-s1-6082261"
    },
    {
     "f": "Top left",
     "p": null,
-    "s": "nytimes.com",
-    "t": "Scandal Jolts Dormant Congress Into Muscular Stance...",
-    "u": "https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html?unlocked_article_code=1.Y1E.EOQR.kv5Tq66DPUKk&smid=url-share"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "LAME DUCK REBUKE",
-    "u": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html?unlocked_article_code=1.Y1E.BWcX.Lp9CJiTghI22&smid=url-share"
+    "s": "futurism.com",
+    "t": "Banks at DEFCON 1 Crisis as Crushing Wave of Cyberattacks Intensify...",
+    "u": "https://futurism.com/future-society/banks-defcon-1-crisis-ai-cyberattacks"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "apnews.com",
-    "t": "TRUMP HUMILIATION",
-    "u": "https://apnews.com/article/trump-epstein-veto-embarrassment-nvidia-7648c0393a30265e0c6651bf985632c0"
+    "t": "LAME DUCK DON HUMILIATION",
+    "u": "https://apnews.com/7648c0393a30265e0c6651bf985632c0"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "telegraph.co.uk",
+    "t": "'ATOM BOMB' BLOWS APART GOP",
+    "u": "https://www.telegraph.co.uk/us/politics/2026/12/18/epstein-atom-bomb-blows-apart-republican-party/"
    },
    {
     "f": "Main splash",
@@ -56,7 +56,7 @@
     "p": null,
     "s": "apnews.com",
     "t": "Bondi claims 'tens of thousands' of videos...",
-    "u": "https://apnews.com/article/justice-department-jeffrey-epstein-pam-bondi-trump-fa39193d5b5ff91970428bf077a5ce44"
+    "u": "https://apnews.com/fa39193d5b5ff91970428bf077a5ce44"
    },
    {
     "f": "Main splash",
@@ -89,9 +89,37 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "washingtonpost.com",
+    "t": "The Don's NVIDIA problem grows as Senate seeks MORE Cabinet testimony...",
+    "u": "https://www.washingtonpost.com/politics/2026/12/18/senate-seeks-more-cabinet-testimony-trump-nvidia-problem-grows/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "Scandal Jolts Dormant Congress Into Muscular Stance...",
+    "u": "https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html?unlocked_article_code=1.Y1E.EOQR.kv5Tq66DPUKk&smid=url-share"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "NYTIMES: VANCE SOUNDS LIKE LIBERAL DEM...",
+    "u": "https://www.nytimes.com/2026/12/18/us/politics/vance-populism-economy.html?unlocked_article_code=1.Y1E.1sfg.rUbtQiXVR9fi&smid=url-share"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "theatlantic.com",
     "t": "MAG: Musk Says He Isn't MAGA. He's Worse...",
     "u": "https://www.theatlantic.com/ideas/2026/12/musk-trump-maga-democracy/689814/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "washingtonpost.com",
+    "t": "Conservatives plot to unseat Senate's top Republican...",
+    "u": "https://www.washingtonpost.com/politics/2026/12/18/conservatives-plot-thune-ouster-2028"
    },
    {
     "f": "Main splash",
@@ -110,6 +138,20 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "usatoday.com",
+    "t": "Dems eye $25 minimum wage as they prepare to lead Congress...",
+    "u": "https://www.usatoday.com/story/money/economy/2026/12/18/93230906007/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "apnews.com",
+    "t": "House Ethics Committee refers Republican Rep. for criminal probe over $450,000 in cash deposits...",
+    "u": "https://apnews.com/a6396b18abe9ffe3e58b34632cdd8b6f"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "wsj.com",
     "t": "Suburbs Locked in Epic Battle Over Leaf Blowers...",
     "u": "https://www.wsj.com/us-news/leaf-blower-ban-complaints-noise-cf49eee7"
@@ -119,7 +161,14 @@
     "p": null,
     "s": "apnews.com",
     "t": "UPDATE: Cartels gunning down social media influencers in Mexico...",
-    "u": "https://apnews.com/article/mexico-cartels-influencers-killed-gastelum-marquez-2e95ad45aff85414bd0083dec6bc1910"
+    "u": "https://apnews.com/2e95ad45aff85414bd0083dec6bc1910"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "cnbc.com",
+    "t": "Eerie similarity to 1929 emerges as markets head toward record-breaking options expiry...",
+    "u": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html"
    },
    {
     "f": "Column 1",
@@ -131,9 +180,23 @@
    {
     "f": "Column 1",
     "p": null,
+    "s": "msn.com",
+    "t": "Jurors split verdict for soldier accused of misusing classified info to profit from bets on Maduro capture...",
+    "u": "https://www.msn.com/en-us/news/other/ar-AA2jT3TK"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
     "s": "archive.is",
     "t": "High-level military planning underway for operation in Cuba...",
     "u": "https://archive.is/02ptd"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "Japan Accelerates Defense Buildup, With Wary Eye on China...",
+    "u": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html?unlocked_article_code=1.Y1E.O_Bb.XssjrjHEmJYo&smid=url-share"
    },
    {
     "f": "Column 1",
@@ -153,13 +216,6 @@
     "f": "Column 1",
     "p": null,
     "s": "wsj.com",
-    "t": "Banks Facing Bot-Fueled Cyberattacks...",
-    "u": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "wsj.com",
     "t": "Nearly 40 State Unemployment Offices Hacked...",
     "u": "https://www.wsj.com/tech/cybersecurity/cyberattacks-affect-nearly-40-state-unemployment-offices-6566163f"
    },
@@ -173,16 +229,23 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "nbcnews.com",
-    "t": "Mangione to be sentenced in killing of CEO... Developing...",
-    "u": "https://www.nbcnews.com/news/us-news/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-rcna614576"
+    "s": "dailymail.com",
+    "t": "LUIGI LIFE SPARED...",
+    "u": "https://www.dailymail.com/news/article-16380563"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "telegraph.co.uk",
-    "t": "The MCDONALD'S shrine at heart of Luigi cult...",
-    "u": "https://www.telegraph.co.uk/us/news/2026/12/18/luigi-mangione-robin-hood-moment/"
+    "s": "the-sun.com",
+    "t": "MANGIONE SENTENCED ONLY 35 YEARS... Assassin sobs as he begs for leniency...",
+    "u": "https://www.the-sun.com/news/17463797"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "dailystar.co.uk",
+    "t": "JUDGE: 'Evil' but not 'terrorism'...",
+    "u": "https://www.dailystar.co.uk/news/latest-news/ceo-killer-luigi-mangione-learns-37993947"
    },
    {
     "f": "Column 1",
@@ -194,9 +257,16 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "thewrap.com",
-    "t": "Elizabeth Holmes Files Motion to Vacate Fraud Conviction...",
-    "u": "https://www.thewrap.com/industry-news/public-policy-legal/elizabeth-holmes-files-motion-to-vacate-2022-fraud-conviction/"
+    "s": "sfgate.com",
+    "t": "No state has lost bigger share of population than Hawaii...",
+    "u": "https://www.sfgate.com/article/22588221.php"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "dailymail.com",
+    "t": "American hacker disappeared piloting small plane out of NH. Now he's in Russia seeking asylum...",
+    "u": "https://www.dailymail.com/news/article-16380183"
    },
    {
     "f": "Column 1",
@@ -204,6 +274,20 @@
     "s": "nytimes.com",
     "t": "BUST: How Icahn's $25 Billion Fortune Practically Vanished...",
     "u": "https://www.nytimes.com/2026/12/18/business/carl-icahn-fortune.html?unlocked_article_code=1.Y1E.FScN.MgTewrU4W1Qr&smid=url-share"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "cbsnews.com",
+    "t": "USA designates neo-Nazi 'Maniac Murder Cult' terrorist group...",
+    "u": "https://www.cbsnews.com/news/us-designates-maniac-murder-cult-terrorist-group/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "telegraph.co.uk",
+    "t": "Belgian military cadets invite strippers to Christmas party...",
+    "u": "https://www.telegraph.co.uk/world-news/2026/12/18/belgian-military-cadets-invited-strippers-christmas-party/"
    },
    {
     "f": "Column 1",
@@ -257,6 +341,13 @@
    {
     "f": "Column 2",
     "p": null,
+    "s": "dailymail.com",
+    "t": "SCRUBS producer convicted on 11 counts of rape, sex assault...",
+    "u": "https://www.dailymail.com/tvshowbiz/article-16380941"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
     "s": "nypost.com",
     "t": "Celebs struggling to sell Malibu mansions as floods tear homes to pieces...",
     "u": "https://nypost.com/2026/12/17/real-estate/celebs-are-struggling-to-sell-their-malibu-mansions/"
@@ -267,6 +358,13 @@
     "s": "the-sun.com",
     "t": "Chevy Chase, 83, sparks concern amid health issues...",
     "u": "https://www.the-sun.com/entertainment/17463914"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "dw.com",
+    "t": "France drops 'conjugal duty' from civil code...",
+    "u": "https://www.dw.com/a-80263733"
    },
    {
     "f": "Column 2",
@@ -287,23 +385,16 @@
     "p": null,
     "s": "the-express.com",
     "t": "Atheist who 'died for 15 minutes' now 'certain there is life after death'...",
-    "u": "https://www.the-express.com/news/world-news/221712/atheist-died-life-after-death"
+    "u": "https://www.the-express.com/news/221712"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "What daily life looks like in Cuba as USA pressure chokes country...",
-    "u": "https://www.washingtonpost.com/world/interactive/2026/12/18/what-daily-life-looks-like-cuba-us-pressure-chokes-economy/"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "theguardian.com",
-    "t": "Innate expression or trick for treats? Study investigates 'puppy-dog eyes'...",
-    "u": "https://www.theguardian.com/science/2026/dec/18/dogs-study-investigates-puppy-dog-eyes"
+    "s": "nytimes.com",
+    "t": "Genetics Firm Said It Recreated Extinct Dire Wolves. Here's What Really Happened....",
+    "u": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html?unlocked_article_code=1.Y1E.uFZW.5wOu1QbYwjle&smid=url-share"
    }
   ]
  },
- "fetched_at": "2026-12-18T18:40:30+00:00"
+ "fetched_at": "2026-12-18T23:23:53+00:00"
 }

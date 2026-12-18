@@ -4,17 +4,94 @@
   "items": [
    {
     "f": "Top News",
-    "p": "2026-12-18T18:38:32+00:00",
+    "p": "2026-12-18T23:14:06+00:00",
+    "s": null,
+    "t": "Jim Cramer\u2019s guide to investing: two lessons every investor should learn",
+    "u": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-18T22:43:03+00:00",
+    "s": null,
+    "t": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+    "u": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-18T22:13:40+00:00",
+    "s": null,
+    "t": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+    "u": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-18T21:47:27+00:00",
+    "s": null,
+    "t": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+    "u": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-18T21:38:05+00:00",
     "s": null,
     "t": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
     "u": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
    },
    {
     "f": "Top News",
-    "p": "2026-12-18T18:25:00+00:00",
+    "p": "2026-12-18T21:27:34+00:00",
+    "s": null,
+    "t": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+    "u": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-18T21:26:06+00:00",
     "s": null,
     "t": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
     "u": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-18T20:06:55+00:00",
+    "s": null,
+    "t": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+    "u": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-18T19:58:58+00:00",
+    "s": null,
+    "t": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+    "u": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-18T19:54:20+00:00",
+    "s": null,
+    "t": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+    "u": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-18T19:31:31+00:00",
+    "s": null,
+    "t": "Another hot IPO is fast-tracked into the Nasdaq 100 \u2014 plus, Micron moves up the AI food chain",
+    "u": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-18T19:25:48+00:00",
+    "s": null,
+    "t": "Amazon signs deal with rival Zipline to boost drone deliveries",
+    "u": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-18T19:20:57+00:00",
+    "s": null,
+    "t": "Google launches Gemini Helium AI model that can cut coding costs",
+    "u": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
    },
    {
     "f": "Top News",
@@ -25,31 +102,10 @@
    },
    {
     "f": "Top News",
-    "p": "2026-12-18T17:37:18+00:00",
-    "s": null,
-    "t": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-    "u": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html"
-   },
-   {
-    "f": "Top News",
     "p": "2026-12-18T17:11:02+00:00",
     "s": null,
     "t": "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
     "u": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
-   },
-   {
-    "f": "Finance",
-    "p": "2026-12-18T17:09:50+00:00",
-    "s": null,
-    "t": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-    "u": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-18T17:02:45+00:00",
-    "s": null,
-    "t": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-    "u": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
    },
    {
     "f": "Top News",
@@ -57,20 +113,6 @@
     "s": null,
     "t": "We're buying again in a market still oversold even after Thursday's incredible rally",
     "u": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-18T16:57:46+00:00",
-    "s": null,
-    "t": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-    "u": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-18T16:35:38+00:00",
-    "s": null,
-    "t": "Google launches Gemini Helium AI model that can cut coding costs",
-    "u": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
    },
    {
     "f": "U.S.",
@@ -137,13 +179,6 @@
    },
    {
     "f": "Top News",
-    "p": "2026-12-18T14:48:16+00:00",
-    "s": null,
-    "t": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-    "u": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
-   },
-   {
-    "f": "Top News",
     "p": "2026-12-18T14:32:46+00:00",
     "s": null,
     "t": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
@@ -164,7 +199,7 @@
     "u": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-18T13:24:32+00:00",
     "s": null,
     "t": "What\u2019s next for Nvidia after Lutnick\u2019s grilling in Congress",
@@ -262,7 +297,7 @@
     "u": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html"
    },
    {
-    "f": "Top News",
+    "f": "Health & Science",
     "p": "2026-12-17T23:15:12+00:00",
     "s": null,
     "t": "FDA approves Novo's next-generation obesity injection, Glemway",
@@ -283,14 +318,14 @@
     "u": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-17T21:40:31+00:00",
     "s": null,
     "t": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
     "u": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-17T21:33:21+00:00",
     "s": null,
     "t": "NYC Council passes delivery bill that targets Amazon\u2019s package network",
@@ -374,14 +409,14 @@
     "u": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html"
    },
    {
-    "f": "Top News",
+    "f": "Business",
     "p": "2026-12-17T18:10:00+00:00",
     "s": null,
     "t": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
     "u": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-17T18:01:52+00:00",
     "s": null,
     "t": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
@@ -542,7 +577,7 @@
     "u": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html"
    },
    {
-    "f": "Tech",
+    "f": "Politics",
     "p": "2026-12-17T01:22:57+00:00",
     "s": null,
     "t": "Microsoft and Amazon join Trump's voluntary AI safety pact",
@@ -554,13 +589,6 @@
     "s": null,
     "t": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
     "u": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-12-17T00:27:43+00:00",
-    "s": null,
-    "t": "Jim Cramer says he\u2019s eyeing Anthropic \u2014 but wouldn\u2019t pull the trigger just yet",
-    "u": "https://www.cnbc.com/2026/12/16/jim-cramer-says-hes-eyeing-anthropic-but-wouldnt-pull-the-trigger-just-yet.html"
    },
    {
     "f": "Economy",
@@ -582,13 +610,6 @@
     "s": null,
     "t": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
     "u": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-12-16T23:18:14+00:00",
-    "s": null,
-    "t": "Gov. Abbott looks to cement his legacy with TSMC\u2019s $22 billion Texas buildout plan",
-    "u": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html"
    },
    {
     "f": "Autos",
@@ -687,13 +708,6 @@
     "s": null,
     "t": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
     "u": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html"
-   },
-   {
-    "f": "U.S.",
-    "p": "2026-12-16T16:39:42+00:00",
-    "s": null,
-    "t": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-    "u": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
    },
    {
     "f": "Real Estate",
@@ -2699,5 +2713,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-18T18:40:33+00:00"
+ "fetched_at": "2026-12-18T23:24:00+00:00"
 }
