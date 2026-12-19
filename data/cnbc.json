@@ -4,6 +4,13 @@
   "items": [
    {
     "f": "Top News",
+    "p": "2026-12-18T23:35:23+00:00",
+    "s": null,
+    "t": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+    "u": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
+   },
+   {
+    "f": "Top News",
     "p": "2026-12-18T23:14:06+00:00",
     "s": null,
     "t": "Jim Cramer\u2019s guide to investing: two lessons every investor should learn",
@@ -290,7 +297,7 @@
     "u": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-17T23:33:36+00:00",
     "s": null,
     "t": "Elon Musk, SpaceXSI sued over Maryland man\u2019s gambling addiction, suicide",
@@ -1289,13 +1296,6 @@
     "s": null,
     "t": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
     "u": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html"
-   },
-   {
-    "f": "Finance",
-    "p": "2026-12-10T15:04:52+00:00",
-    "s": null,
-    "t": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-    "u": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
    },
    {
     "f": "Economy",
@@ -2713,5 +2713,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-18T23:24:00+00:00"
+ "fetched_at": "2026-12-19T04:12:30+00:00"
 }
