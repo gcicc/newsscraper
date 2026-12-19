@@ -4,7 +4,21 @@
   "items": [
    {
     "f": "Top News",
-    "p": "2026-12-18T23:35:23+00:00",
+    "p": "2026-12-19T09:46:52+00:00",
+    "s": null,
+    "t": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+    "u": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-19T06:00:01+00:00",
+    "s": null,
+    "t": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+    "u": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-19T04:28:46+00:00",
     "s": null,
     "t": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
     "u": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
@@ -143,7 +157,7 @@
     "u": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html"
    },
    {
-    "f": "Top News",
+    "f": "U.S.",
     "p": "2026-12-18T15:41:19+00:00",
     "s": null,
     "t": "Inside the intensive training NFL players endure \u2014 for second careers in broadcasting",
@@ -218,13 +232,6 @@
     "s": null,
     "t": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
     "u": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-18T13:15:02+00:00",
-    "s": null,
-    "t": "Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access",
-    "u": "https://www.cnbc.com/2026/12/18/private-equity-401k-labor-department-alts-rule.html"
    },
    {
     "f": "Earnings",
@@ -444,7 +451,7 @@
     "u": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
    },
    {
-    "f": "Tech",
+    "f": "Politics",
     "p": "2026-12-17T15:11:08+00:00",
     "s": null,
     "t": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
@@ -577,7 +584,7 @@
     "u": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
    },
    {
-    "f": "Tech",
+    "f": "International",
     "p": "2026-12-17T03:40:41+00:00",
     "s": null,
     "t": "Beyond the hype: The race to bring robots into everyday life in Asia",
@@ -1774,13 +1781,6 @@
     "u": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
    },
    {
-    "f": "Energy",
-    "p": "2026-12-04T15:15:11+00:00",
-    "s": null,
-    "t": "Brian Sullivan: Why oil could fall to $60 a barrel next year",
-    "u": "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html"
-   },
-   {
     "f": "Economy",
     "p": "2026-12-04T13:57:27+00:00",
     "s": null,
@@ -2713,5 +2713,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-19T04:12:30+00:00"
+ "fetched_at": "2026-12-19T11:36:09+00:00"
 }
