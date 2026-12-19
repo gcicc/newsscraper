@@ -4,10 +4,52 @@
   "items": [
    {
     "f": "Top News",
-    "p": "2026-12-19T09:46:52+00:00",
+    "p": "2026-12-19T15:30:01+00:00",
+    "s": null,
+    "t": "You're not a bad person if you feel weird about a friend's big work win, says expert\u2014here's how to handle it",
+    "u": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-19T14:59:19+00:00",
     "s": null,
     "t": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
     "u": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-19T14:30:01+00:00",
+    "s": null,
+    "t": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here\u2019s what may be on the table",
+    "u": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-19T13:10:02+00:00",
+    "s": null,
+    "t": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+    "u": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-19T13:00:01+00:00",
+    "s": null,
+    "t": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+    "u": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-19T13:00:01+00:00",
+    "s": null,
+    "t": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
+    "u": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-19T12:00:01+00:00",
+    "s": null,
+    "t": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+    "u": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html"
    },
    {
     "f": "Top News",
@@ -59,7 +101,7 @@
     "u": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-18T21:27:34+00:00",
     "s": null,
     "t": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
@@ -73,7 +115,7 @@
     "u": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
    },
    {
-    "f": "Top News",
+    "f": "Energy",
     "p": "2026-12-18T20:06:55+00:00",
     "s": null,
     "t": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
@@ -129,13 +171,6 @@
     "u": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
    },
    {
-    "f": "Top News",
-    "p": "2026-12-18T16:59:15+00:00",
-    "s": null,
-    "t": "We're buying again in a market still oversold even after Thursday's incredible rally",
-    "u": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html"
-   },
-   {
     "f": "U.S.",
     "p": "2026-12-18T16:31:51+00:00",
     "s": null,
@@ -143,7 +178,7 @@
     "u": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
    },
    {
-    "f": "Top News",
+    "f": "Business",
     "p": "2026-12-18T15:57:44+00:00",
     "s": null,
     "t": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
@@ -199,13 +234,6 @@
     "u": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html"
    },
    {
-    "f": "Top News",
-    "p": "2026-12-18T14:32:46+00:00",
-    "s": null,
-    "t": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
-    "u": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html"
-   },
-   {
     "f": "Health & Science",
     "p": "2026-12-18T13:50:05+00:00",
     "s": null,
@@ -248,7 +276,7 @@
     "u": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-18T11:51:24+00:00",
     "s": null,
     "t": "CD sales are surging \u2014 here's why Gen Z are driving a physical music revival",
@@ -318,7 +346,7 @@
     "u": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html"
    },
    {
-    "f": "International",
+    "f": "U.S.",
     "p": "2026-12-17T22:55:07+00:00",
     "s": null,
     "t": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
@@ -1067,7 +1095,7 @@
     "u": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html"
    },
    {
-    "f": "Politics",
+    "f": "Energy",
     "p": "2026-12-14T06:27:40+00:00",
     "s": null,
     "t": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
@@ -2713,5 +2741,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-19T11:36:09+00:00"
+ "fetched_at": "2026-12-19T16:38:20+00:00"
 }
