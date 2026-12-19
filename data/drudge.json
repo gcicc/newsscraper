@@ -3,32 +3,25 @@
   "failed_feeds": {},
   "items": [
    {
-    "f": "Top left",
+    "f": "Main splash",
     "p": null,
-    "s": "deadline.com",
-    "t": "'DUNESDAY' MASSIVE AT BOX OFFICE... DEVELOPING...",
-    "u": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/"
-   },
-   {
-    "f": "Top left",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "FANS FLOCK TO THEATERS...",
-    "u": "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html?unlocked_article_code=1.ZFE.qEHC.-Gs80cwD_gTO&smid=url-share"
+    "s": "dailymail.com",
+    "t": "MELANIA EPSTEIN OUTBURST",
+    "u": "https://www.dailymail.com/news/article-16382431/melania-trump-epstein-files-thomas-massie.html"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "nytimes.com",
-    "t": "AI TO CONTROL THE SKY",
-    "u": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html?unlocked_article_code=1.ZFE.vAC-.y93sm2X4e2Z3&smid=url-share"
+    "s": "mirror.co.uk",
+    "t": "RIPS INTO MASSIE",
+    "u": "https://www.mirror.co.uk/news/us-news/melania-trump-epstein-files-massie-37994965"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "mashable.com",
-    "t": "'PEOPLE COULD DIE'",
-    "u": "https://mashable.com/travel/faa-ai-whistleblower-complaint"
+    "s": "tmz.com",
+    "t": "'APOLOGIZE'",
+    "u": "https://www.tmz.com/2026/12/19/melania-trump-responds-thomas-massie-epstein-files-claims/"
    },
    {
     "f": "Main splash",
@@ -75,16 +68,30 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "thehill.com",
-    "t": "White House eyes constitutional battle over Epstein law...",
-    "u": "https://thehill.com/homenews/administration/6292093-epstein-files-law-trump-justice-department-constitutionality/"
+    "s": "irishstar.com",
+    "t": "'Shadow chief'...",
+    "u": "https://www.irishstar.com/news/us-news/katie-miller-makes-secret-white-37994419"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "mediaite.com",
-    "t": "Files Contain Info About Melania?",
-    "u": "https://www.mediaite.com/politics/thomas-massie-alleges-epstein-files-contain-embarrassing-info-about-melania-trump-doesnt-want-that-out/"
+    "s": "nytimes.com",
+    "t": "Millers Host MAGA Elite Behind the Gates...",
+    "u": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html?unlocked_article_code=1.ZFE.bmyw.HuWQSpJ-gSbg&smid=url-share"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "wsj.com",
+    "t": "He's a Roger Stone Protege and Congress Isn't Ready for Him...",
+    "u": "https://www.wsj.com/politics/elections/hes-a-roger-stone-protegeand-congress-isnt-ready-for-him-d82ed3a1"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "axios.com",
+    "t": "Unavoidable reckonings coming...",
+    "u": "https://www.axios.com/2026/12/19/congress-china-ai-national-debt-social-security"
    },
    {
     "f": "Main splash",
@@ -92,6 +99,13 @@
     "s": "apnews.com",
     "t": "Vance center stage at TURNING POINT conference...",
     "u": "https://apnews.com/article/vance-turning-point-2028-presidential-race-trump-60480ddf32029c1b30ea2bd3c04def4a"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "wsj.com",
+    "t": "Rubio Targets Somali Refugees for Deportation...",
+    "u": "https://www.wsj.com/politics/policy/rubio-targets-somali-refugees-for-deportation-c3495ca1"
    },
    {
     "f": "Main splash",
@@ -117,8 +131,29 @@
    {
     "f": "Column 1",
     "p": null,
+    "s": "washingtonpost.com",
+    "t": "How Jensen Huang worked his way into Trump's inner circle...",
+    "u": "https://www.washingtonpost.com/politics/2026/12/19/how-trump-relationship-with-jensen-huang-bloomed/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "AI TO CONTROL THE SKY...",
+    "u": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html?unlocked_article_code=1.ZFE.vAC-.y93sm2X4e2Z3&smid=url-share"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "mashable.com",
+    "t": "'PEOPLE COULD DIE'...",
+    "u": "https://mashable.com/travel/faa-ai-whistleblower-complaint"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
     "s": "apnews.com",
-    "t": "Second GOOGLE engineer resigns publicly amid AI concerns...",
+    "t": "Second GOOGLE engineer resigns amid concerns...",
     "u": "https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1"
    },
    {
@@ -152,16 +187,16 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "theguardian.com",
-    "t": "Mogul's plan for private Caribbean enclave causing outrage... 'Act of war'...",
-    "u": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage"
+    "s": "theatlantic.com",
+    "t": "The Holiday Bash Is in Trouble...",
+    "u": "https://www.theatlantic.com/family/2026/12/holiday-party-survey-yougov/689870/"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "apnews.com",
-    "t": "Mangione gets more than 35 years in prison...",
-    "u": "https://apnews.com/article/mangione-thompson-unitedhealthcare-ceo-killing-ee1e853f43af4cd3f3f21c3b84447299"
+    "s": "theguardian.com",
+    "t": "Mogul's plan for private Caribbean enclave causing outrage... 'Act of war'...",
+    "u": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage"
    },
    {
     "f": "Column 1",
@@ -190,6 +225,27 @@
     "s": "yahoo.com",
     "t": "Gangs, Wi-Fi jamming, GPS: New breed of burglary ring targeting L.A.'s rich...",
     "u": "https://www.yahoo.com/news/us/articles/gangs-wi-fi-jamming-gps-110000561.html"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "deadline.com",
+    "t": "'DUNESDAY' MASSIVE AT BOX OFFICE... DEVELOPING...",
+    "u": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "FANS FLOCK TO THEATERS...",
+    "u": "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html?unlocked_article_code=1.ZFE.qEHC.-Gs80cwD_gTO&smid=url-share"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "washingtonpost.com",
+    "t": "Billionaires! Injunctions! Threats! Welcome to College Football Playoff...",
+    "u": "https://www.washingtonpost.com/sports/2026/12/19/college-football-playoffs-havent-started-are-already-cynical-mess/"
    },
    {
     "f": "Column 2",
@@ -229,6 +285,13 @@
    {
     "f": "Column 2",
     "p": null,
+    "s": "nytimes.com",
+    "t": "USA Blames Russian Spies for Deadly Serbian Factory Explosions...",
+    "u": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html?unlocked_article_code=1.ZFE.kyVl.9onhKv9-VCoT&smid=url-share"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
     "s": "yahoo.com",
     "t": "'Yes, we Cannes': French right finds new free market star...",
     "u": "https://www.yahoo.com/news/politics/articles/yes-cannes-french-finds-free-093923546.html"
@@ -249,5 +312,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-19T16:38:18+00:00"
+ "fetched_at": "2026-12-19T20:56:51+00:00"
 }
