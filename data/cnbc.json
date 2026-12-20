@@ -4,17 +4,31 @@
   "items": [
    {
     "f": "Top News",
+    "p": "2026-12-20T22:39:30+00:00",
+    "s": null,
+    "t": "SpaceX aborts Starship test flight due to fuel leak",
+    "u": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html"
+   },
+   {
+    "f": "Politics",
+    "p": "2026-12-20T20:07:09+00:00",
+    "s": null,
+    "t": "Annual defense bill fails for first time in over six decades",
+    "u": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-20T20:06:14+00:00",
+    "s": null,
+    "t": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+    "u": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+   },
+   {
+    "f": "Top News",
     "p": "2026-12-20T19:30:58+00:00",
     "s": null,
     "t": "Anthropic to block Claude from being used to pretrain new AI models",
     "u": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-20T19:06:43+00:00",
-    "s": null,
-    "t": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-    "u": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
    },
    {
     "f": "Top News",
@@ -213,7 +227,7 @@
     "u": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-18T21:38:05+00:00",
     "s": null,
     "t": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
@@ -661,7 +675,7 @@
     "u": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html"
    },
    {
-    "f": "Tech",
+    "f": "Politics",
     "p": "2026-12-17T10:30:01+00:00",
     "s": null,
     "t": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
@@ -1060,7 +1074,7 @@
     "u": "https://www.cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html"
    },
    {
-    "f": "Politics",
+    "f": "Energy",
     "p": "2026-12-14T23:29:10+00:00",
     "s": null,
     "t": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
@@ -2762,5 +2776,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-20T19:49:51+00:00"
+ "fetched_at": "2026-12-20T23:08:00+00:00"
 }
