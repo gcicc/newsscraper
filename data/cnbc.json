@@ -4,6 +4,48 @@
   "items": [
    {
     "f": "Top News",
+    "p": "2026-12-20T19:30:58+00:00",
+    "s": null,
+    "t": "Anthropic to block Claude from being used to pretrain new AI models",
+    "u": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-20T19:06:43+00:00",
+    "s": null,
+    "t": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+    "u": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-20T18:18:35+00:00",
+    "s": null,
+    "t": "3 big things we're watching in the holiday-shortened trading week ahead",
+    "u": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-20T18:18:29+00:00",
+    "s": null,
+    "t": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+    "u": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-20T16:30:02+00:00",
+    "s": null,
+    "t": "I retired at 40 and felt like I lost my identity\u2014the cure was returning to what I loved at 16",
+    "u": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-20T14:30:01+00:00",
+    "s": null,
+    "t": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here\u2019s how to get it",
+    "u": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html"
+   },
+   {
+    "f": "Top News",
     "p": "2026-12-20T14:00:01+00:00",
     "s": null,
     "t": "Nearly half of U.S. workers couldn\u2019t cover 3 months of bills if they lost their job\u2014but you may have to save less than you think, says expert",
@@ -73,7 +115,7 @@
     "u": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html"
    },
    {
-    "f": "Top News",
+    "f": "Earnings",
     "p": "2026-12-19T18:19:58+00:00",
     "s": null,
     "t": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
@@ -164,7 +206,7 @@
     "u": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
    },
    {
-    "f": "Top News",
+    "f": "Politics",
     "p": "2026-12-18T21:47:27+00:00",
     "s": null,
     "t": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
@@ -199,7 +241,7 @@
     "u": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-18T19:58:58+00:00",
     "s": null,
     "t": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
@@ -213,7 +255,7 @@
     "u": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-18T19:25:48+00:00",
     "s": null,
     "t": "Amazon signs deal with rival Zipline to boost drone deliveries",
@@ -227,14 +269,14 @@
     "u": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
    },
    {
-    "f": "Top News",
+    "f": "Business",
     "p": "2026-12-18T17:50:23+00:00",
     "s": null,
     "t": "Critics panned \u2018Avengers: Doomsday.\u2019 The real test comes after opening weekend",
     "u": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html"
    },
    {
-    "f": "Top News",
+    "f": "Finance",
     "p": "2026-12-18T17:11:02+00:00",
     "s": null,
     "t": "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
@@ -577,7 +619,7 @@
     "u": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html"
    },
    {
-    "f": "Tech",
+    "f": "International",
     "p": "2026-12-17T13:06:02+00:00",
     "s": null,
     "t": "Wall Street is growing wary of AI debt. Here\u2019s what it will still finance",
@@ -598,7 +640,7 @@
     "u": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html"
    },
    {
-    "f": "Tech",
+    "f": "Politics",
     "p": "2026-12-17T12:40:35+00:00",
     "s": null,
     "t": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
@@ -1023,13 +1065,6 @@
     "s": null,
     "t": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
     "u": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-12-14T22:42:01+00:00",
-    "s": null,
-    "t": "Judge dismisses criminal leak case against James Comey",
-    "u": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html"
    },
    {
     "f": "Energy",
@@ -2727,5 +2762,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-20T14:08:00+00:00"
+ "fetched_at": "2026-12-20T19:49:51+00:00"
 }

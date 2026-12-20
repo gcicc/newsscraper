@@ -47,8 +47,15 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "ibtimes.co.uk",
+    "t": "US Debt Reaches $41 Trillion. Over Double the $19 Trillion Trump Said He Could Clear in '16...",
+    "u": "https://www.ibtimes.co.uk/1839708"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "washingtonpost.com",
-    "t": "Trump's political grip wanes as GOP defies him, foreign leaders look past him...",
+    "t": "Political grip wanes as GOP defies him, foreign leaders look past him...",
     "u": "https://www.washingtonpost.com/politics/2026/12/19/trumps-political-grip-wanes-gop-defies-him-foreign-leaders-look-past-him/"
    },
    {
@@ -57,13 +64,6 @@
     "s": "nytimes.com",
     "t": "DOWD: The Don is Scrooged...",
     "u": "https://www.nytimes.com/2026/12/19/opinion/trump-epstein-files-house-democrats.html?unlocked_article_code=1.ZFE.XPZv.C3fqw5L35_iW&smid=url-share"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "yahoo.com",
-    "t": "Senate will probe how he took USA to war in Iran...",
-    "u": "https://www.yahoo.com/news/politics/articles/exclusive-us-senate-probe-trump-110330187.html"
    },
    {
     "f": "Main splash",
@@ -138,16 +138,9 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "wsj.com",
-    "t": "He's a Roger Stone Protege and Congress Isn't Ready for Him...",
-    "u": "https://www.wsj.com/politics/elections/hes-a-roger-stone-protegeand-congress-isnt-ready-for-him-d82ed3a1"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "axios.com",
-    "t": "Unavoidable reckonings coming...",
-    "u": "https://www.axios.com/2026/12/19/congress-china-ai-national-debt-social-security"
+    "s": "archive.is",
+    "t": "Federal Election Commission to Regain Powers After 19-Month Shutdown...",
+    "u": "https://archive.is/jumaS"
    },
    {
     "f": "Main splash",
@@ -159,23 +152,16 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "wsj.com",
-    "t": "$29,990 Car You Don't Even Drive? TESLA's First Cybercab Buyers...",
-    "u": "https://www.wsj.com/business/autos/tesla-cybercab-first-buyers-ed1119ff"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "washingtonpost.com",
-    "t": "After years of booming business, America's breweries are tapped out...",
-    "u": "https://www.washingtonpost.com/nation/2026/12/19/after-years-booming-business-americas-breweries-are-tapped-out/"
+    "s": "foxnews.com",
+    "t": "Tulsi Gabbard: Air marshals tracked me without warrant 'because of my politics'...",
+    "u": "https://www.foxnews.com/politics/tulsi-gabbard-says-biden-era-air-marshals-tracked-her-without-warrant-because-my-politics"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "dailymail.com",
     "t": "Mysterious UFO spotted by NASA makes baffling maneuver near the sun...",
-    "u": "https://www.dailymail.com/sciencetech/article-16380077/nasa-ufo-sun-soho-images.html"
+    "u": "https://www.dailymail.com/sciencetech/article-16380077"
    },
    {
     "f": "Column 1",
@@ -195,15 +181,22 @@
     "f": "Column 1",
     "p": null,
     "s": "dailymail.com",
-    "t": "Chalamet stuns SNL with anti-AI F-bomb rant... 'We all don't wanna f***ing die'...",
+    "t": "Chalamet stuns SNL with anti-AI F-bomb rant...",
     "u": "https://www.dailymail.com/news/article-16383277"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "showbiz411.com",
+    "t": "'We all don't wanna f***ing die'...",
+    "u": "https://www.showbiz411.com/2026/12/20/timothee-chalamets-f-bomb-on-saturday-night-live-probably-wont-merit-a-fine-since-it-was-after-10pm"
    },
    {
     "f": "Column 1",
     "p": null,
     "s": "apnews.com",
     "t": "Second GOOGLE engineer resigns amid concerns...",
-    "u": "https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1"
+    "u": "https://apnews.com/fd1a6e106b8c44c65e6a79ed0a0fbab1"
    },
    {
     "f": "Column 1",
@@ -232,6 +225,13 @@
     "s": "theatlantic.com",
     "t": "26-Year-Old Thinks He's Solved West's Water Crisis...",
     "u": "https://www.theatlantic.com/science/2026/12/cloud-seeding-utah-rainmaker/689803/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "wsj.com",
+    "t": "Nevada Has Abundance of Empty Land -- but Nowhere to Build...",
+    "u": "https://www.wsj.com/real-estate/nevada-has-an-abundance-of-empty-landbut-nowhere-to-build-d9041859"
    },
    {
     "f": "Column 1",
@@ -320,37 +320,37 @@
    {
     "f": "Column 2",
     "p": null,
+    "s": "the-sun.com",
+    "t": "Inside Putin frontline drugs crisis as troops get high on pills...",
+    "u": "https://www.the-sun.com/news/17473401"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "dw.com",
+    "t": "Poland builds bomb shelters as fears of Russian attack grow...",
+    "u": "https://www.dw.com/video-80257983"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "Kremlin blew up Serbian explosives factory, USA believes...",
+    "u": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html?unlocked_article_code=1.ZFE.kyVl.9onhKv9-VCoT&smid=url-share"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "cbsnews.com",
+    "t": "Romania accuses Moscow of attacks on ships, as F-16 shoots down drone in NATO airspace...",
+    "u": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
     "s": "lvivherald.com",
     "t": "Popular General Getting Ready to Challenge Zelensky...",
     "u": "https://www.lvivherald.com/post/could-general-zaluzhnyi-become-president-of-ukraine"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "telegraph.co.uk",
-    "t": "Kremlin begins fortifying Kaliningrad...",
-    "u": "https://www.telegraph.co.uk/world-news/2026/12/19/putin-begins-fortifying-kaliningrad/"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "the-sun.com",
-    "t": "NATO shoot down drone over Black Sea...",
-    "u": "https://www.the-sun.com/news/17467157/nato-jets-scrambled-after-drone-attack-putin-escalation/"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "Putin's Alternative Battlefield Reality...",
-    "u": "https://www.nytimes.com/interactive/2026/12/19/world/europe/putin-russia-ukraine-war-frontline-maps.html?unlocked_article_code=1.ZFE.OeNH.T-wdReXDHN6T&smid=url-share"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "USA Blames Russian Spies for Deadly Serbian Factory Explosions...",
-    "u": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html?unlocked_article_code=1.ZFE.kyVl.9onhKv9-VCoT&smid=url-share"
    },
    {
     "f": "Column 2",
@@ -369,18 +369,11 @@
    {
     "f": "Column 2",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "The rise and fall of the Brazilian butt lift...",
-    "u": "https://www.washingtonpost.com/style/2026/12/19/rise-fall-brazilian-butt-lift/"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
     "s": "nytimes.com",
     "t": "Man Faked Stabbing to Avoid Revealing Not Graduating College...",
     "u": "https://www.nytimes.com/2026/12/20/us/alabama-swatting-attack.html?unlocked_article_code=1.ZVE.aRWi.0us5mfBxvKNK&smid=url-share"
    }
   ]
  },
- "fetched_at": "2026-12-20T14:07:56+00:00"
+ "fetched_at": "2026-12-20T19:49:46+00:00"
 }
