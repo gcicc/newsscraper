@@ -4,6 +4,76 @@
   "items": [
    {
     "f": "Top News",
+    "p": "2026-12-20T14:00:01+00:00",
+    "s": null,
+    "t": "Nearly half of U.S. workers couldn\u2019t cover 3 months of bills if they lost their job\u2014but you may have to save less than you think, says expert",
+    "u": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-20T13:26:34+00:00",
+    "s": null,
+    "t": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+    "u": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-20T13:08:38+00:00",
+    "s": null,
+    "t": "Airlines bet on the rich like never before to fuel profits for years to come",
+    "u": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html"
+   },
+   {
+    "f": "Business",
+    "p": "2026-12-20T13:07:37+00:00",
+    "s": null,
+    "t": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+    "u": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html"
+   },
+   {
+    "f": "Business",
+    "p": "2026-12-20T13:07:07+00:00",
+    "s": null,
+    "t": "Can the government, and billions of dollars, make flying safer and more efficient?",
+    "u": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-20T13:04:02+00:00",
+    "s": null,
+    "t": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays\u2014that most neglect",
+    "u": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-20T13:00:01+00:00",
+    "s": null,
+    "t": "Running shoes are booming. Wall Street isn't sold",
+    "u": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-20T13:00:01+00:00",
+    "s": null,
+    "t": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
+    "u": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-20T12:45:45+00:00",
+    "s": null,
+    "t": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+    "u": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-20T12:30:21+00:00",
+    "s": null,
+    "t": "New Berkshire buys push its Delta stake above 10%",
+    "u": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html"
+   },
+   {
+    "f": "Top News",
     "p": "2026-12-19T18:19:58+00:00",
     "s": null,
     "t": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
@@ -108,7 +178,7 @@
     "u": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
    },
    {
-    "f": "Tech",
+    "f": "Top News",
     "p": "2026-12-18T21:27:34+00:00",
     "s": null,
     "t": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
@@ -136,7 +206,7 @@
     "u": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
    },
    {
-    "f": "Top News",
+    "f": "Finance",
     "p": "2026-12-18T19:54:20+00:00",
     "s": null,
     "t": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
@@ -150,7 +220,7 @@
     "u": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-18T19:20:57+00:00",
     "s": null,
     "t": "Google launches Gemini Helium AI model that can cut coding costs",
@@ -185,13 +255,6 @@
     "u": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html"
    },
    {
-    "f": "Top News",
-    "p": "2026-12-18T15:54:28+00:00",
-    "s": null,
-    "t": "Family offices butt heads as they try to boost headcount",
-    "u": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html"
-   },
-   {
     "f": "U.S.",
     "p": "2026-12-18T15:41:19+00:00",
     "s": null,
@@ -207,27 +270,13 @@
    },
    {
     "f": "Top News",
-    "p": "2026-12-18T15:21:21+00:00",
-    "s": null,
-    "t": "Airlines bet on the rich like never before to fuel profits for years to come",
-    "u": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html"
-   },
-   {
-    "f": "Top News",
     "p": "2026-12-18T15:15:23+00:00",
     "s": null,
     "t": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
     "u": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html"
    },
    {
-    "f": "Top News",
-    "p": "2026-12-18T15:08:54+00:00",
-    "s": null,
-    "t": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
-    "u": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html"
-   },
-   {
-    "f": "Top News",
+    "f": "Investing",
     "p": "2026-12-18T15:00:53+00:00",
     "s": null,
     "t": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
@@ -241,7 +290,7 @@
     "u": "https://www.cnbc.com/2026/12/18/the-path-how-david-fajgenbaum-saved-his-own-life-from-castleman.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-18T13:49:13+00:00",
     "s": null,
     "t": "Nvidia is making AI cloud providers police their customers\u2019 customers, documents show",
@@ -253,13 +302,6 @@
     "s": null,
     "t": "What\u2019s next for Nvidia after Lutnick\u2019s grilling in Congress",
     "u": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html"
-   },
-   {
-    "f": "Business",
-    "p": "2026-12-18T13:22:57+00:00",
-    "s": null,
-    "t": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-    "u": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html"
    },
    {
     "f": "Earnings",
@@ -290,7 +332,7 @@
     "u": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html"
    },
    {
-    "f": "Top News",
+    "f": "Health & Science",
     "p": "2026-12-18T10:34:01+00:00",
     "s": null,
     "t": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
@@ -353,7 +395,7 @@
     "u": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html"
    },
    {
-    "f": "Top News",
+    "f": "Business",
     "p": "2026-12-17T22:15:31+00:00",
     "s": null,
     "t": "Nike misses earnings and revenue estimates as sales drop in all key markets",
@@ -421,13 +463,6 @@
     "s": null,
     "t": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
     "u": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
-   },
-   {
-    "f": "International",
-    "p": "2026-12-17T19:19:18+00:00",
-    "s": null,
-    "t": "Nvidia options did something interesting during Lutnick's testimony",
-    "u": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html"
    },
    {
     "f": "Politics",
@@ -722,13 +757,6 @@
     "s": null,
     "t": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
     "u": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html"
-   },
-   {
-    "f": "Business",
-    "p": "2026-12-16T18:35:10+00:00",
-    "s": null,
-    "t": "Can the government, and billions of dollars, make flying safer and more efficient?",
-    "u": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html"
    },
    {
     "f": "Investing",
@@ -1044,13 +1072,6 @@
     "s": null,
     "t": "Surging demand for office space gives new life to the Chrysler Building",
     "u": "https://www.cnbc.com/2026/12/14/surging-demand-for-office-space-gives-new-life-to-chrysler-building.html"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-12-14T15:00:11+00:00",
-    "s": null,
-    "t": "UK says Russia \u2018almost certainly\u2019 behind energy cyberattack",
-    "u": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html"
    },
    {
     "f": "Business",
@@ -1725,13 +1746,6 @@
     "u": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html"
    },
    {
-    "f": "Energy",
-    "p": "2026-12-07T06:47:44+00:00",
-    "s": null,
-    "t": "China has the world\u2019s highest carbon emissions. It\u2019s also the world's biggest exporter of green technology \u2014 by miles",
-    "u": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html"
-   },
-   {
     "f": "Finance",
     "p": "2026-12-07T00:52:54+00:00",
     "s": null,
@@ -2110,13 +2124,6 @@
     "u": "https://www.cnbc.com/2026/11/26/k-beauty-firms-amazon-sales-black-friday.html"
    },
    {
-    "f": "Retail",
-    "p": "2026-11-25T22:26:56+00:00",
-    "s": null,
-    "t": "Macy's postpones Thanksgiving Day Parade due to severe weather",
-    "u": "https://www.cnbc.com/2026/11/25/macys-thanksgiving-day-parade-postponed.html"
-   },
-   {
     "f": "Real Estate",
     "p": "2026-11-25T13:15:01+00:00",
     "s": null,
@@ -2297,20 +2304,6 @@
     "s": null,
     "t": "A24 is having a great year at the box office. That could give HBO Max a streaming edge",
     "u": "https://www.cnbc.com/2026/11/20/a24-box-office-hbo-max.html"
-   },
-   {
-    "f": "Investing",
-    "p": "2026-11-20T00:08:34+00:00",
-    "s": null,
-    "t": "AMD dives on short seller report of alleged China exposure",
-    "u": "https://www.cnbc.com/2026/11/19/amd-falls-on-short-seller-report-of-alleged-china-exposure.html"
-   },
-   {
-    "f": "Investing",
-    "p": "2026-11-20T00:00:38+00:00",
-    "s": null,
-    "t": "Anthropic was supposed to save the AI trade. What went wrong?",
-    "u": "https://www.cnbc.com/2026/11/19/anthropic-ipo-ai-stocks-selloff.html"
    },
    {
     "f": "Earnings",
@@ -2734,5 +2727,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-20T07:41:13+00:00"
+ "fetched_at": "2026-12-20T14:08:00+00:00"
 }
