@@ -4,20 +4,97 @@
   "items": [
    {
     "f": "Top News",
+    "p": "2026-12-21T14:10:04+00:00",
+    "s": null,
+    "t": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+    "u": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-21T14:06:43+00:00",
+    "s": null,
+    "t": "Inside Wealth: How wealthy investors use stock-market volatility to save on taxes",
+    "u": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-21T14:05:11+00:00",
+    "s": null,
+    "t": "Treasury yields rise as holiday-shortened week begins",
+    "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-21T14:00:02+00:00",
+    "s": null,
+    "t": "Duke signs jersey patch deal with AI startup Serval",
+    "u": "https://www.cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-21T13:53:03+00:00",
+    "s": null,
+    "t": "Jim Cramer's top 10 things to watch in the stock market Monday",
+    "u": "https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-21T13:45:01+00:00",
+    "s": null,
+    "t": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+    "u": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
+   },
+   {
+    "f": "Tech",
+    "p": "2026-12-21T13:15:01+00:00",
+    "s": null,
+    "t": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+    "u": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html"
+   },
+   {
+    "f": "International",
+    "p": "2026-12-21T12:28:47+00:00",
+    "s": null,
+    "t": "AI trade in focus as Senate passes bill to tighten chip export controls",
+    "u": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-21T12:26:24+00:00",
+    "s": null,
+    "t": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+    "u": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html"
+   },
+   {
+    "f": "Tech",
+    "p": "2026-12-21T10:55:35+00:00",
+    "s": null,
+    "t": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+    "u": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-21T10:29:41+00:00",
+    "s": null,
+    "t": "Higher yields are only half the story. Why bond pros see more upside in 2027",
+    "u": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-21T07:22:50+00:00",
+    "s": null,
+    "t": "War, upsets and upheaval: Defining geopolitical moments of 2026",
+    "u": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html"
+   },
+   {
+    "f": "Top News",
     "p": "2026-12-21T03:38:01+00:00",
     "s": null,
     "t": "Nvidia customer Megaspeed could face further action in Singapore",
     "u": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
    },
    {
-    "f": "Top News",
-    "p": "2026-12-21T01:35:58+00:00",
-    "s": null,
-    "t": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-    "u": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html"
-   },
-   {
-    "f": "Top News",
+    "f": "International",
     "p": "2026-12-20T23:45:53+00:00",
     "s": null,
     "t": "Ignore death crosses and other nonsense \u2014 signs of market resilience are everywhere",
@@ -31,32 +108,25 @@
     "u": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html"
    },
    {
-    "f": "Politics",
+    "f": "Top News",
     "p": "2026-12-20T20:07:09+00:00",
     "s": null,
     "t": "Annual defense bill fails for first time in over six decades",
     "u": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-20T20:06:14+00:00",
     "s": null,
     "t": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
     "u": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-20T19:30:58+00:00",
     "s": null,
     "t": "Anthropic to block Claude from being used to pretrain new AI models",
     "u": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-20T18:18:35+00:00",
-    "s": null,
-    "t": "3 big things we're watching in the holiday-shortened trading week ahead",
-    "u": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html"
    },
    {
     "f": "Top News",
@@ -87,7 +157,7 @@
     "u": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html"
    },
    {
-    "f": "Top News",
+    "f": "Politics",
     "p": "2026-12-20T13:26:34+00:00",
     "s": null,
     "t": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
@@ -172,13 +242,6 @@
    },
    {
     "f": "Top News",
-    "p": "2026-12-19T13:10:02+00:00",
-    "s": null,
-    "t": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-    "u": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html"
-   },
-   {
-    "f": "Top News",
     "p": "2026-12-19T13:00:01+00:00",
     "s": null,
     "t": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
@@ -199,18 +262,11 @@
     "u": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html"
    },
    {
-    "f": "Top News",
+    "f": "Finance",
     "p": "2026-12-19T04:28:46+00:00",
     "s": null,
     "t": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
     "u": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-18T23:14:06+00:00",
-    "s": null,
-    "t": "Jim Cramer\u2019s guide to investing: two lessons every investor should learn",
-    "u": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html"
    },
    {
     "f": "Finance",
@@ -323,20 +379,6 @@
     "s": null,
     "t": "Inside the intensive training NFL players endure \u2014 for second careers in broadcasting",
     "u": "https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-12-18T15:30:19+00:00",
-    "s": null,
-    "t": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
-    "u": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-18T15:15:23+00:00",
-    "s": null,
-    "t": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-    "u": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html"
    },
    {
     "f": "Investing",
@@ -645,13 +687,6 @@
     "s": null,
     "t": "House passes bill to ban Chinese vehicles in the U.S. until at least 2042",
     "u": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-12-17T12:43:19+00:00",
-    "s": null,
-    "t": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
-    "u": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html"
    },
    {
     "f": "Politics",
@@ -1018,25 +1053,11 @@
     "u": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html"
    },
    {
-    "f": "Politics",
-    "p": "2026-12-15T14:25:53+00:00",
-    "s": null,
-    "t": "Western leaders confront Putin over Ukraine war at Trump\u2019s G20 summit",
-    "u": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html"
-   },
-   {
     "f": "Retail",
     "p": "2026-12-15T12:58:42+00:00",
     "s": null,
     "t": "Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds",
     "u": "https://www.cnbc.com/2026/12/15/holiday-shopping-gift-prices-survey-2026.html"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-12-15T08:33:48+00:00",
-    "s": null,
-    "t": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
-    "u": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html"
    },
    {
     "f": "Finance",
@@ -1270,7 +1291,7 @@
     "u": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
    },
    {
-    "f": "Business",
+    "f": "Retail",
     "p": "2026-12-11T19:25:30+00:00",
     "s": null,
     "t": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
@@ -1779,13 +1800,6 @@
     "s": null,
     "t": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
     "u": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html"
-   },
-   {
-    "f": "Energy",
-    "p": "2026-12-07T09:36:11+00:00",
-    "s": null,
-    "t": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
-    "u": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html"
    },
    {
     "f": "Finance",
@@ -2769,5 +2783,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-21T04:23:23+00:00"
+ "fetched_at": "2026-12-21T14:28:15+00:00"
 }
