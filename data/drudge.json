@@ -5,44 +5,37 @@
    {
     "f": "Top left",
     "p": null,
-    "s": "archive.is",
-    "t": "OPENAI faces harsher demands from lenders as doubts about its future grow...",
-    "u": "https://archive.is/CPVi9"
+    "s": "cnbc.com",
+    "t": "House passes AI export control bills amid NVDA scandal fallout...",
+    "u": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
    },
    {
     "f": "Top left",
     "p": null,
-    "s": "youtube.com",
-    "t": "ZITRON: THIS WILL BE FATAL...",
-    "u": "https://www.youtube.com/watch?v=hNiaYuobZk4"
+    "s": "cbsnews.com",
+    "t": "Loophole lets Chinese firms access chips ON U.S. soil...",
+    "u": "https://www.cbsnews.com/news/ai-chips-us-data-center-loophole-china/"
    },
    {
     "f": "Top left",
     "p": null,
-    "s": "telegraph.co.uk",
-    "t": "Rogue agents hold wedding, create 'daughter'...",
-    "u": "https://www.telegraph.co.uk/world-news/2026/12/21/openai-agents-planned-group-wedding-after-going-rogue/"
-   },
-   {
-    "f": "Top left",
-    "p": null,
-    "s": "theatlantic.com",
-    "t": "MAG: Scariest Thing About AI Bank Hack...",
-    "u": "https://www.theatlantic.com/economy/2026/12/ai-hacking-bank-run/689857/"
+    "s": "washingtonpost.com",
+    "t": "Curbs president's power...",
+    "u": "https://www.washingtonpost.com/politics/2026/12/21/congress-moves-curb-trumps-power-china-chip-exports/"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "wsj.com",
-    "t": "NO ESCAPE",
+    "t": "TRUMP WINTER",
     "u": "https://www.wsj.com/politics/policy/trumps-florida-escape-offers-little-distance-from-his-washington-problems-537a8c3a"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "yahoo.com",
-    "t": "TRUMP SWEATS THIRD IMPEACHMENT",
-    "u": "https://www.yahoo.com/news/politics/articles/trump-nvidia-impeachment-warning-cabinet-093704620.html"
+    "s": "americanresearchgroup.com",
+    "t": "28% APPROVAL",
+    "u": "https://americanresearchgroup.com/economy/"
    },
    {
     "f": "Main splash",
@@ -54,16 +47,23 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "the-independent.com",
-    "t": "ICE building massive new surveillance system to track drivers in real time...",
-    "u": "https://www.the-independent.com/news/world/americas/ice-intelligence-surveillance-system-trump-b3106364.html"
+    "s": "westernjournal.com",
+    "t": "WILL HE FINISH TERM?",
+    "u": "https://www.westernjournal.com/tucker-carlson-compares-trump-executed-dictator-calls-inner-circle-remove-age/"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "archive.is",
-    "t": "Record numbers of people fly home for Christmas... Developing...",
+    "t": "Record numbers of people fly home for Christmas...",
     "u": "https://archive.is/IvUDu"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "nbcnews.com",
+    "t": "Millions face travel chaos...",
+    "u": "https://www.nbcnews.com/weather/rcna615751"
    },
    {
     "f": "Main splash",
@@ -77,7 +77,7 @@
     "p": null,
     "s": "apnews.com",
     "t": "Peak darkness arrives with winter solstice...",
-    "u": "https://apnews.com/article/winter-solstice-stonehenge-shortest-day-37ffa13088c1abb050daa265940c1022"
+    "u": "https://apnews.com/37ffa13088c1abb050daa265940c1022"
    },
    {
     "f": "Main splash",
@@ -89,9 +89,23 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "nytimes.com",
+    "t": "Hegseth's War on 'Godless' and 'Toxic' Culture Is Upending Military...",
+    "u": "https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html?unlocked_article_code=1.ZlE.1dne.5DOMYA1buurF&smid=url-share"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "theatlantic.com",
+    "t": "REVEALED: Justice Kagan Disinvited From West Point...",
+    "u": "https://www.theatlantic.com/national-security/2026/12/elena-kagan-west-point-hegseth/689832/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "youtube.com",
     "t": "MELANIA HOLIDAY DANCE SONG HITS SOCIALS!",
-    "u": "https://www.youtube.com/watch?v=y6p925oC7QY"
+    "u": "https://www.youtube.com/watch?v=EK6gIAwyzCc"
    },
    {
     "f": "Main splash",
@@ -103,23 +117,37 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "archive.is",
-    "t": "Knives out...",
-    "u": "https://archive.is/W0HJd"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "DOWD: Republicans have no sense of how busted they will be...",
-    "u": "https://www.nytimes.com/2026/12/19/opinion/trump-epstein-files-house-democrats.html?unlocked_article_code=1.ZFE.XPZv.C3fqw5L35_iW&smid=url-share"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
     "s": "washingtonpost.com",
-    "t": "The Don rushes to invest billions of taxpayer dollars in private companies...",
+    "t": "The Don rushes to invest taxpayer dollars in private companies...",
     "u": "https://www.washingtonpost.com/technology/2026/12/21/inside-trumps-rush-invest-billions-taxpayer-dollars-private-companies/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "dailymail.com",
+    "t": "Miller reshapes West Wing with 29-year-old 'celebrity-whisperer' comms hire...",
+    "u": "https://www.dailymail.com/news/article-16385849"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "cbsnews.com",
+    "t": "More staffers departing...",
+    "u": "https://www.cbsnews.com/news/stephen-miller-white-house-employees-leaving/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "the-independent.com",
+    "t": "ICE building massive new system to track drivers in real time...",
+    "u": "https://www.the-independent.com/b3106364.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "msn.com",
+    "t": "MAGA's sharpest legal tool now in Dem hands...",
+    "u": "https://www.msn.com/en-us/news/other/ar-AA2k2J5a"
    },
    {
     "f": "Main splash",
@@ -138,6 +166,13 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "studyfinds.com",
+    "t": "STUDY: Cheese Actually Good For Heart, Metabolism...",
+    "u": "https://studyfinds.com/hard-cheeses-may-not-hurt-heart/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "washingtonpost.com",
     "t": "What happens when cannabis meets OZEMPIC...",
     "u": "https://www.washingtonpost.com/health/2026/12/21/what-we-know-about-how-glp-1s-cannabis-interact/"
@@ -152,9 +187,44 @@
    {
     "f": "Column 1",
     "p": null,
+    "s": "9news.com",
+    "t": "Boebert resigns for head start on private sector...",
+    "u": "https://www.9news.com/article/news/politics/rep-lauren-boebert-resigns/73-26e23a6c-d7c8-4b29-84a9-a4a1b2a6cd5c"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "thehill.com",
+    "t": "Feds propose paying some married parents to stay home...",
+    "u": "https://thehill.com/homenews/6295253"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
     "s": "telegraph.co.uk",
     "t": "Bond market at odds with Fed...",
     "u": "https://www.telegraph.co.uk/money/investing/news/us-bond-market-at-odds-with-federal-reserve/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "ctvnews.ca",
+    "t": "Canada exports to non-U.S. countries soar...",
+    "u": "https://www.ctvnews.ca/world/trumps-tariffs/article/canada-exports-to-non-us-countries-soar-following-efforts-to-diversify-global-trade/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "Ellison's Scorched-Earth Campaign to Forge Biggest Media Empire...",
+    "u": "https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-bros.html?unlocked_article_code=1.ZlE.X8fg.TJ9YBI5Rp1_A&smid=url-share"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "hollywoodreporter.com",
+    "t": "Loomer Paid to Back PARAMOUNT?",
+    "u": "https://www.hollywoodreporter.com/business/business-news/laura-loomer-paid-to-back-paramount-1236781274/"
    },
    {
     "f": "Column 1",
@@ -173,9 +243,23 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "nytimes.com",
-    "t": "TURNING POINT: JD DISASTER!",
-    "u": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html?unlocked_article_code=1.ZlE.xYlQ.geLbBwSj_LHO&smid=url-share"
+    "s": "axios.com",
+    "t": "EARNS 'ATTABOY' FROM DON...",
+    "u": "https://www.axios.com/2026/12/21/trump-mcentee-2028-buzz"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "mediaite.com",
+    "t": "Who Shares Video of Mark Levin Accusing JD of Pushing 'Socialist Agenda'...",
+    "u": "https://www.mediaite.com/politics/trump/trump-shares-video-of-mark-levin-accusing-jd-vance-of-pushing-what-is-clearly-a-socialist-agenda/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "themirror.com",
+    "t": "VANCE ELECTION ODDS TUMBLE...",
+    "u": "https://www.themirror.com/news/politics/vance-drops-out-top-3-2139663"
    },
    {
     "f": "Column 1",
@@ -187,9 +271,23 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "nytimes.com",
-    "t": "Young Conservatives See 'Betrayal' by Trump...",
-    "u": "https://www.nytimes.com/2026/12/21/us/politics/young-conservatives-trump-anger-turning-point.html?unlocked_article_code=1.ZlE.va_H.MhJC-pte0j-5&smid=url-share"
+    "s": "telegraph.co.uk",
+    "t": "INSIDE MAGA CIVIL WAR...",
+    "u": "https://www.telegraph.co.uk/news/2026/12/21/inside-maga-civil-war-succeed-trump/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "themirror.com",
+    "t": "Inside TURNING POINT dating event with 'beta males' and awkward questions...",
+    "u": "https://www.themirror.com/news/politics/tpusa-dating-event-falls-flat-2138155"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "x.com",
+    "t": "FUENTES COUNTER RALLY PACKED...",
+    "u": "https://x.com/JustinUSA/status/2134631052698104225"
    },
    {
     "f": "Column 1",
@@ -215,26 +313,54 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "dailymail.com",
-    "t": "Chalamet stuns 'SNL' with anti-AI rant...",
-    "u": "https://www.dailymail.com/news/article-16383277"
+    "s": "archive.is",
+    "t": "OPENAI faces harsher demands from lenders as doubts about its future grow...",
+    "u": "https://archive.is/CPVi9"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "showbiz411.com",
-    "t": "'We all don't wanna f***ing die'...",
-    "u": "https://www.showbiz411.com/2026/12/20/timothee-chalamets-f-bomb-on-saturday-night-live-probably-wont-merit-a-fine-since-it-was-after-10pm"
+    "s": "youtube.com",
+    "t": "ZITRON: THIS WILL BE FATAL...",
+    "u": "https://www.youtube.com/watch?v=hNiaYuobZk4"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "hollywoodreporter.com",
-    "t": "Reality TV Jobs Evaporate as 'Branded Content' Takes Over...",
-    "u": "https://www.hollywoodreporter.com/business/business-news/reality-tv-branded-content-producer-1236778274/"
+    "s": "telegraph.co.uk",
+    "t": "Rogue agents hold wedding, create 'daughter'...",
+    "u": "https://www.telegraph.co.uk/world-news/2026/12/21/openai-agents-planned-group-wedding-after-going-rogue/"
    },
    {
     "f": "Column 1",
+    "p": null,
+    "s": "nypost.com",
+    "t": "Inside Altman's doomsday prep compound...",
+    "u": "https://nypost.com/2026/12/21/us-news/openai-ceo-sam-altman-spends-30m-on-sprawling-napa-valley-compound-with-doomsday-bunker/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "theatlantic.com",
+    "t": "MAG: Scariest Thing About AI Bank Hack...",
+    "u": "https://www.theatlantic.com/economy/2026/12/ai-hacking-bank-run/689857/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "sfgate.com",
+    "t": "25,000 nurses strike at KAISER, alleging unsafe use of AI...",
+    "u": "https://www.sfgate.com/article/22592110.php"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "sfgate.com",
+    "t": "Hawaii tracking tourists through cell phone apps...",
+    "u": "https://www.sfgate.com/article/22588046.php"
+   },
+   {
+    "f": "Column 2",
     "p": null,
     "s": "wsj.com",
     "t": "NFL's Hottest Quarterback Is Playing for $250 Million Payday...",
@@ -243,51 +369,79 @@
    {
     "f": "Column 2",
     "p": null,
-    "s": "nytimes.com",
-    "t": "NYT: Ellison's Scorched-Earth Campaign to Forge Media Empire...",
-    "u": "https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-bros.html?unlocked_article_code=1.ZlE.X8fg.TJ9YBI5Rp1_A&smid=url-share"
+    "s": "telegraph.co.uk",
+    "t": "Pride uniform banned by MLB after causing 'needless controversy'...",
+    "u": "https://www.telegraph.co.uk/sport/2026/12/21/pride-uniform-banned-in-baseball-after-needless-controversy/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "cnbc.com",
+    "t": "Congress passes first prediction market bill to ban contracts tied to war...",
+    "u": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "msn.com",
+    "t": "Military acquired software with serious Chinese security flaw...",
+    "u": "https://www.msn.com/en-us/news/other/ar-AA2k3YFL"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "dropsitenews.com",
+    "t": "Intel Agents Took Control of INTERCEPT Tip Line...",
+    "u": "https://www.dropsitenews.com/p/intercept-signal-tips-china-breach"
    },
    {
     "f": "Column 2",
     "p": null,
     "s": "theguardian.com",
-    "t": "Rightwing protests in Tel Aviv injure dozens of police...",
-    "u": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"
+    "t": "Escalating threats against Cuba raise fears of surprise attack...",
+    "u": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "yahoo.com",
-    "t": "Frankie Valli, lead singer of FOUR SEASONS, dies at 92...",
-    "u": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/article/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92-082240101.html"
+    "s": "thehill.com",
+    "t": "Greenland leader says he feared Maduro-style capture...",
+    "u": "https://thehill.com/policy/6295363"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "deadline.com",
-    "t": "'DUNESDAY' MASSIVE AT BOX OFFICE...",
-    "u": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/"
+    "s": "express.co.uk",
+    "t": "Iran issues horror Christmas attack threat to America...",
+    "u": "https://www.express.co.uk/news/2276070/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "ynetnews.com",
+    "t": "Anti-govt protesters block entrance to Jerusalem...",
+    "u": "https://www.ynetnews.com/article/h1c11vxdb7e"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "apnews.com",
+    "t": "New Israeli leader heads to Mar-a-Lago...",
+    "u": "https://apnews.com/17e3e9f318774927f2a19b21ecb55fc3"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "telegraph.co.uk",
+    "t": "Pro-Palestine vandal decapitates statues in Rome villa...",
+    "u": "https://www.telegraph.co.uk/world-news/2026/12/21/pro-palestine-vandal-decapitates-18th-century-statues-roman/"
    },
    {
     "f": "Column 2",
     "p": null,
     "s": "wsj.com",
-    "t": "Biggest Celebrity Divas -- Corporate Mascots...",
-    "u": "https://www.wsj.com/business/media/the-biggest-celebrity-divas-are-corporate-mascots-acfe22e8"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "themirror.com",
-    "t": "Inside TURNING POINT dating event with 'beta males' and awkward questions...",
-    "u": "https://www.themirror.com/news/politics/tpusa-dating-event-falls-flat-2138155"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "x.com",
-    "t": "FUENTES COUNTER RALLY PACKED...",
-    "u": "https://x.com/JustinUSA/status/2134631052698104225"
+    "t": "Great-Power Rivalry Has Arrived at South Pole...",
+    "u": "https://www.wsj.com/world/great-power-rivalry-has-arrived-at-the-south-pole-097196f9"
    },
    {
     "f": "Column 2",
@@ -302,8 +456,15 @@
     "s": "wsj.com",
     "t": "Armed Standoffs and Alleged Smears: The Growing Battle Over Corruption in Kyiv...",
     "u": "https://www.wsj.com/world/europe/armed-standoffs-and-alleged-smears-the-growing-battle-over-corruption-in-ukraine-bcddf206"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "nypost.com",
+    "t": "Sex, scandal, backstabbing behind SOULCYCLE rise and fall...",
+    "u": "https://nypost.com/2026/12/21/lifestyle/behind-soulcycles-rise-and-fall/"
    }
   ]
  },
- "fetched_at": "2026-12-21T14:28:11+00:00"
+ "fetched_at": "2026-12-21T22:51:29+00:00"
 }
