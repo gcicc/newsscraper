@@ -4,6 +4,27 @@
   "items": [
    {
     "f": "Top News",
+    "p": "2026-12-21T03:38:01+00:00",
+    "s": null,
+    "t": "Nvidia customer Megaspeed could face further action in Singapore",
+    "u": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-21T01:35:58+00:00",
+    "s": null,
+    "t": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+    "u": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-20T23:45:53+00:00",
+    "s": null,
+    "t": "Ignore death crosses and other nonsense \u2014 signs of market resilience are everywhere",
+    "u": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html"
+   },
+   {
+    "f": "Top News",
     "p": "2026-12-20T22:39:30+00:00",
     "s": null,
     "t": "SpaceX aborts Starship test flight due to fuel leak",
@@ -137,13 +158,6 @@
    },
    {
     "f": "Top News",
-    "p": "2026-12-19T15:30:01+00:00",
-    "s": null,
-    "t": "You're not a bad person if you feel weird about a friend's big work win, says expert\u2014here's how to handle it",
-    "u": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html"
-   },
-   {
-    "f": "Top News",
     "p": "2026-12-19T14:59:19+00:00",
     "s": null,
     "t": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
@@ -169,13 +183,6 @@
     "s": null,
     "t": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
     "u": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-19T13:00:01+00:00",
-    "s": null,
-    "t": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
-    "u": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html"
    },
    {
     "f": "Top News",
@@ -206,7 +213,7 @@
     "u": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html"
    },
    {
-    "f": "Top News",
+    "f": "Finance",
     "p": "2026-12-18T22:43:03+00:00",
     "s": null,
     "t": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
@@ -466,13 +473,6 @@
    },
    {
     "f": "Tech",
-    "p": "2026-12-17T21:33:21+00:00",
-    "s": null,
-    "t": "NYC Council passes delivery bill that targets Amazon\u2019s package network",
-    "u": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html"
-   },
-   {
-    "f": "Tech",
     "p": "2026-12-17T21:15:30+00:00",
     "s": null,
     "t": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
@@ -659,13 +659,6 @@
     "s": null,
     "t": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
     "u": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-12-17T12:17:23+00:00",
-    "s": null,
-    "t": "TikTok fined $2 billion by EU over \u2018harmful\u2019 addictive app design",
-    "u": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
    },
    {
     "f": "Autos",
@@ -2776,5 +2769,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-20T23:08:00+00:00"
+ "fetched_at": "2026-12-21T04:23:23+00:00"
 }
