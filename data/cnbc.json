@@ -4,10 +4,73 @@
   "items": [
    {
     "f": "Top News",
-    "p": "2026-12-21T22:39:22+00:00",
+    "p": "2026-12-22T04:04:18+00:00",
     "s": null,
-    "t": "Nike ends lifetime deal with Kevin Durant",
+    "t": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+    "u": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-22T03:10:35+00:00",
+    "s": null,
+    "t": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
     "u": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-22T02:53:49+00:00",
+    "s": null,
+    "t": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+    "u": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-22T02:48:32+00:00",
+    "s": null,
+    "t": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+    "u": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-22T01:14:14+00:00",
+    "s": null,
+    "t": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o",
+    "u": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html"
+   },
+   {
+    "f": "Finance",
+    "p": "2026-12-22T01:08:17+00:00",
+    "s": null,
+    "t": "Small businesses are betting against their own losses. Here\u2019s how it could pay off",
+    "u": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-22T00:32:05+00:00",
+    "s": null,
+    "t": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+    "u": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
+   },
+   {
+    "f": "Tech",
+    "p": "2026-12-22T00:12:34+00:00",
+    "s": null,
+    "t": "\u2018Two birds, one stone\u2019 \u2014 Cramer says these 2 networking stocks double as cyber plays",
+    "u": "https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-21T23:25:01+00:00",
+    "s": null,
+    "t": "Jim Cramer breaks down the catalysts behind Wall Street\u2019s remarkable turnaround",
+    "u": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html"
+   },
+   {
+    "f": "Tech",
+    "p": "2026-12-21T22:51:35+00:00",
+    "s": null,
+    "t": "Anthropic and OpenAI announce new models as safety debate intensifies",
+    "u": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
    },
    {
     "f": "Top News",
@@ -22,13 +85,6 @@
     "s": null,
     "t": "Christmas tree indicator points to cautious consumer spending",
     "u": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-21T21:13:10+00:00",
-    "s": null,
-    "t": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
-    "u": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html"
    },
    {
     "f": "Top News",
@@ -50,13 +106,6 @@
     "s": null,
     "t": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
     "u": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-12-21T20:57:21+00:00",
-    "s": null,
-    "t": "Anthropic and OpenAI announce new models as safety debate intensifies",
-    "u": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
    },
    {
     "f": "Tech",
@@ -120,13 +169,6 @@
     "s": null,
     "t": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
     "u": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-21T15:53:48+00:00",
-    "s": null,
-    "t": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-    "u": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
    },
    {
     "f": "Top News",
@@ -213,7 +255,7 @@
     "u": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-20T22:39:30+00:00",
     "s": null,
     "t": "SpaceX aborts Starship test flight due to fuel leak",
@@ -290,7 +332,7 @@
     "u": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html"
    },
    {
-    "f": "Top News",
+    "f": "Investing",
     "p": "2026-12-20T12:30:21+00:00",
     "s": null,
     "t": "New Berkshire buys push its Delta stake above 10%",
@@ -311,14 +353,7 @@
     "u": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
    },
    {
-    "f": "Top News",
-    "p": "2026-12-19T14:30:01+00:00",
-    "s": null,
-    "t": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here\u2019s what may be on the table",
-    "u": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html"
-   },
-   {
-    "f": "Top News",
+    "f": "Politics",
     "p": "2026-12-19T13:00:01+00:00",
     "s": null,
     "t": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
@@ -493,7 +528,7 @@
     "u": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html"
    },
    {
-    "f": "Tech",
+    "f": "International",
     "p": "2026-12-18T12:36:59+00:00",
     "s": null,
     "t": "How managers can coach their teams as AI changes the job",
@@ -542,7 +577,7 @@
     "u": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html"
    },
    {
-    "f": "Tech",
+    "f": "Autos",
     "p": "2026-12-17T23:38:41+00:00",
     "s": null,
     "t": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
@@ -662,13 +697,6 @@
    },
    {
     "f": "Politics",
-    "p": "2026-12-17T15:15:08+00:00",
-    "s": null,
-    "t": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-    "u": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
-   },
-   {
-    "f": "Politics",
     "p": "2026-12-17T15:11:08+00:00",
     "s": null,
     "t": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
@@ -764,13 +792,6 @@
     "s": null,
     "t": "Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
     "u": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
-   },
-   {
-    "f": "Finance",
-    "p": "2026-12-17T05:07:40+00:00",
-    "s": null,
-    "t": "Small businesses are betting against their own losses. Here\u2019s how it could pay off",
-    "u": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html"
    },
    {
     "f": "Economy",
@@ -1753,13 +1774,6 @@
     "u": "https://www.cnbc.com/2026/12/08/ceo-says-this-real-estate-sector-is-almost-immune-to-economic-cycle.html"
    },
    {
-    "f": "Energy",
-    "p": "2026-12-08T07:53:49+00:00",
-    "s": null,
-    "t": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing \u2018major combat operations\u2019 against Iran",
-    "u": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html"
-   },
-   {
     "f": "Autos",
     "p": "2026-12-07T23:36:15+00:00",
     "s": null,
@@ -1772,13 +1786,6 @@
     "s": null,
     "t": "New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
     "u": "https://www.cnbc.com/2026/12/07/eli-lilly-monthly-obesity-drug-brenipatide.html"
-   },
-   {
-    "f": "Finance",
-    "p": "2026-12-07T20:42:19+00:00",
-    "s": null,
-    "t": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-    "u": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
    },
    {
     "f": "Real Estate",
@@ -1912,13 +1919,6 @@
     "s": null,
     "t": "Tesla CEO Elon Musk warns of Cybercab risks: \u2018Taxi life is a hard life\u2019",
     "u": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html"
-   },
-   {
-    "f": "Economy",
-    "p": "2026-12-04T06:03:37+00:00",
-    "s": null,
-    "t": "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-    "u": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
    },
    {
     "f": "Autos",
@@ -2762,5 +2762,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-21T22:51:32+00:00"
+ "fetched_at": "2026-12-22T05:49:03+00:00"
 }

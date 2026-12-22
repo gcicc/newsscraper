@@ -3,27 +3,6 @@
   "failed_feeds": {},
   "items": [
    {
-    "f": "Top left",
-    "p": null,
-    "s": "cnbc.com",
-    "t": "House passes AI export control bills amid NVDA scandal fallout...",
-    "u": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
-   },
-   {
-    "f": "Top left",
-    "p": null,
-    "s": "cbsnews.com",
-    "t": "Loophole lets Chinese firms access chips ON U.S. soil...",
-    "u": "https://www.cbsnews.com/news/ai-chips-us-data-center-loophole-china/"
-   },
-   {
-    "f": "Top left",
-    "p": null,
-    "s": "washingtonpost.com",
-    "t": "Curbs president's power...",
-    "u": "https://www.washingtonpost.com/politics/2026/12/21/congress-moves-curb-trumps-power-china-chip-exports/"
-   },
-   {
     "f": "Main splash",
     "p": null,
     "s": "wsj.com",
@@ -71,6 +50,13 @@
     "s": "washingtonpost.com",
     "t": "Happy holidays! It's priciest season of all time...",
     "u": "https://www.washingtonpost.com/business/2026/12/21/see-how-much-holiday-gift-prices-have-risen/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "msn.com",
+    "t": "'Tripledemic' of 3 surging viruses may complicate gatherings...",
+    "u": "https://www.msn.com/en-us/health/diseases-and-conditions/ar-AA2k4iuk"
    },
    {
     "f": "Main splash",
@@ -187,9 +173,16 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "9news.com",
-    "t": "Boebert resigns for head start on private sector...",
-    "u": "https://www.9news.com/article/news/politics/rep-lauren-boebert-resigns/73-26e23a6c-d7c8-4b29-84a9-a4a1b2a6cd5c"
+    "s": "washingtonpost.com",
+    "t": "Congress moves to curb Trump on China chip exports...",
+    "u": "https://www.washingtonpost.com/politics/2026/12/21/congress-moves-curb-trumps-power-china-chip-exports/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "House Votes Unanimously...",
+    "u": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html?unlocked_article_code=1.Z1E.1ZUj.WXeFFjDknRSv&smid=url-share"
    },
    {
     "f": "Column 1",
@@ -246,62 +239,6 @@
     "s": "axios.com",
     "t": "EARNS 'ATTABOY' FROM DON...",
     "u": "https://www.axios.com/2026/12/21/trump-mcentee-2028-buzz"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "mediaite.com",
-    "t": "Who Shares Video of Mark Levin Accusing JD of Pushing 'Socialist Agenda'...",
-    "u": "https://www.mediaite.com/politics/trump/trump-shares-video-of-mark-levin-accusing-jd-vance-of-pushing-what-is-clearly-a-socialist-agenda/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "themirror.com",
-    "t": "VANCE ELECTION ODDS TUMBLE...",
-    "u": "https://www.themirror.com/news/politics/vance-drops-out-top-3-2139663"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "themirror.com",
-    "t": "'RUBIO SUCKS'...",
-    "u": "https://www.themirror.com/news/politics/maga-cracks-grow-chants-rubio-2138336"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "telegraph.co.uk",
-    "t": "INSIDE MAGA CIVIL WAR...",
-    "u": "https://www.telegraph.co.uk/news/2026/12/21/inside-maga-civil-war-succeed-trump/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "themirror.com",
-    "t": "Inside TURNING POINT dating event with 'beta males' and awkward questions...",
-    "u": "https://www.themirror.com/news/politics/tpusa-dating-event-falls-flat-2138155"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "x.com",
-    "t": "FUENTES COUNTER RALLY PACKED...",
-    "u": "https://x.com/JustinUSA/status/2134631052698104225"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "people.com",
-    "t": "THE MAN WHO WILL BE KING...",
-    "u": "https://people.com/kate-middleton-prince-william-reveal-christmas-card-with-6-rare-photos-of-kids-12382207"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "complex.com",
-    "t": "Frank Ocean Returns With Surprise Album and Film?",
-    "u": "https://www.complex.com/music/a/markelibert/frank-ocean-remember-me-christmas-album-rumor"
    },
    {
     "f": "Column 1",
@@ -405,7 +342,7 @@
     "f": "Column 2",
     "p": null,
     "s": "thehill.com",
-    "t": "Greenland leader says he feared Maduro-style capture...",
+    "t": "Greenland leader says he feared Maduro-style capture by the United States...",
     "u": "https://thehill.com/policy/6295363"
    },
    {
@@ -466,5 +403,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-21T22:51:29+00:00"
+ "fetched_at": "2026-12-22T05:49:01+00:00"
 }
