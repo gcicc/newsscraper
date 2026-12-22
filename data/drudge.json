@@ -3,6 +3,20 @@
   "failed_feeds": {},
   "items": [
    {
+    "f": "Top left",
+    "p": null,
+    "s": "france24.com",
+    "t": "WAR GAMES: US military drills near Cuba... Tensions grow...",
+    "u": "https://www.france24.com/en/live-news/20261222-us-holds-military-drills-near-cuba-as-tensions-grow"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "cnbc.com",
+    "t": "DON DOES IT AGAIN",
+    "u": "https://www.cnbc.com/2026/12/22/trump-red-cross-washington-dc-headquarters.html"
+   },
+   {
     "f": "Main splash",
     "p": null,
     "s": "mediaite.com",
@@ -19,9 +33,16 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "nytimes.com",
-    "t": "Trump admin signs deal to sell Red Cross HQ to president's library foundation...",
-    "u": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html?unlocked_article_code=1.Z1E.5pMA.6vDTlY2QQpxc&smid=url-share"
+    "s": "thehill.com",
+    "t": "'ILLEGAL AND OUTRAGEOUS'",
+    "u": "https://thehill.com/homenews/6297184"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "wapo.st",
+    "t": "WASH POST BOMBSHELL: Trump admin signs deal to sell Red Cross HQ to president's library foundation...",
+    "u": "https://wapo.st/4ktqjOw"
    },
    {
     "f": "Main splash",
@@ -29,6 +50,34 @@
     "s": "mediaite.com",
     "t": "'Ultimate Insider Dealing'...",
     "u": "https://www.mediaite.com/media/tv/former-trump-adviser-gobsmacked-by-presidents-red-cross-deal-ultimate-insider-dealing/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "mattlabash.substack.com",
+    "t": "LABASH: YEAR OF THE GRIFT...",
+    "u": "https://mattlabash.substack.com/p/2026-are-we-so-back-or-still-over"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "dailymail.com",
+    "t": "President's shrinking inner circle as dozen aides head for exits...",
+    "u": "https://www.dailymail.com/news/article-16385639/trump-inner-circle-aides-departures-loyalists.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "nypost.com",
+    "t": "White House picks new comms director...",
+    "u": "https://nypost.com/2026/12/22/us-news/white-house-picks-new-communications-director-to-replace-steven-cheung"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "themirror.com",
+    "t": "Natalie's Christmas with The Don...",
+    "u": "https://www.themirror.com/news/us-news/natalie-harp-spending-christmas-mar-2140330"
    },
    {
     "f": "Main splash",
@@ -54,9 +103,9 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "nytimes.com",
-    "t": "Israel's New Prime Minister Heads to Mar-a-Lago...",
-    "u": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html?unlocked_article_code=1.Z1E.kuIw.umAUxZ1BF-aL&smid=url-share"
+    "s": "silive.com",
+    "t": "Forget impeachment. Dem bill would instantly boot 3 conservative Supreme Court justices...",
+    "u": "https://www.silive.com/politics/2026/12/forget-impeachment-dems-bill-would-instantly-boot-3-conservative-supreme-court-justices.html"
    },
    {
     "f": "Main splash",
@@ -64,6 +113,13 @@
     "s": "telegraph.co.uk",
     "t": "Imam preaches with rifle after spate of mosque attacks...",
     "u": "https://www.telegraph.co.uk/us/news/2026/12/21/muslim-islam-imam-mustafa-brent-baltimore/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "apnews.com",
+    "t": "In lands of Hitler, Mussolini and Franco, far right rising again...",
+    "u": "https://apnews.com/article/far-right-europe-fascism-fear-le-pen-efac1ec507de54132e8892391e1ec648"
    },
    {
     "f": "Main splash",
@@ -96,6 +152,27 @@
    {
     "f": "Column 1",
     "p": null,
+    "s": "nypost.com",
+    "t": "Thousands of flights delayed or canceled...",
+    "u": "https://nypost.com/2026/12/22/us-news/thousands-of-us-flights-delayed-or-canceled-as-mass-power-outages-from-winter-storm-threaten-busiest-travel-day/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "theguardian.com",
+    "t": "California faces more destructive king tides...",
+    "u": "https://www.theguardian.com/us-news/2026/dec/22/california-king-tides-high-surf-flooding"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "cnbc.com",
+    "t": "SPACEX recovers Starship booster, rocket for first time in test flight...",
+    "u": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
     "s": "washingtonpost.com",
     "t": "Congress moves to curb Trump on China chip exports...",
     "u": "https://www.washingtonpost.com/politics/2026/12/21/congress-moves-curb-trumps-power-china-chip-exports/"
@@ -117,9 +194,23 @@
    {
     "f": "Column 1",
     "p": null,
+    "s": "dailymail.com",
+    "t": "Bank boss warns 'race against time' to protect savings from bot attacks...",
+    "u": "https://www.dailymail.com/news/article-16386461/Bank-boss-warns-AI-attacks.html"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
     "s": "msn.com",
     "t": "FLOCK built vast surveillance network. Its employees warned of risks...",
     "u": "https://www.msn.com/en-us/technology/tech-companies/flock-built-a-vast-surveillance-network-its-employees-warned-of-the-risks/ar-AA2k7dRQ"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "cbsnews.com",
+    "t": "Parmesan made in USA? Plan to sell American cheeses abroad sparks backlash...",
+    "u": "https://www.cbsnews.com/news/us-cheeses-using-italian-names-sparks-backlash/"
    },
    {
     "f": "Column 1",
@@ -132,8 +223,29 @@
     "f": "Column 1",
     "p": null,
     "s": "nytimes.com",
-    "t": "You Can Never See Everything, and These Celeb Documentaries Show Why...",
+    "t": "You Can Never See Everything, and These Documentaries Show Why...",
     "u": "https://www.nytimes.com/2026/12/22/movies/melania-musk-you-can-see-everything.html?unlocked_article_code=1.Z1E.TEB6.PGZnoZARxofF&smid=url-share"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "UPDATE: Mysterious New Coronavirus Cases Spark Alarm in China...",
+    "u": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html?unlocked_article_code=1.Z1E.nS7W.eFZiuHiTFIYC&smid=url-share"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "wsj.com",
+    "t": "Housing market on life support...",
+    "u": "https://www.wsj.com/economy/housing/what-to-know-about-a-brutal-housing-market-026141db"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "finance.yahoo.com",
+    "t": "Consumer Confidence Reverses Post-Election Gains...",
+    "u": "https://finance.yahoo.com/economy/articles/us-consumer-confidence-falls-december-151855587.html"
    },
    {
     "f": "Column 2",
@@ -141,6 +253,13 @@
     "s": "washingtonpost.com",
     "t": "Forget tracker. Latest wellness trend all about anti-optimization...",
     "u": "https://www.washingtonpost.com/wellness/2026/12/22/forget-your-tracker-latest-wellness-trend-is-all-about-anti-optimization/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "wsj.com",
+    "t": "Corporate America's Hidden Army of Execs With National-Security Clearances...",
+    "u": "https://www.wsj.com/politics/national-security/us-executives-security-clearances-40692526"
    },
    {
     "f": "Column 2",
@@ -166,9 +285,9 @@
    {
     "f": "Column 2",
     "p": null,
-    "s": "thehill.com",
-    "t": "Greenland leader says he feared Maduro-style capture by USA...",
-    "u": "https://thehill.com/policy/6295363"
+    "s": "theatlantic.com",
+    "t": "MAG: How Belichick Blew Up His Life...",
+    "u": "https://www.theatlantic.com/culture/2026/12/bill-belichick-unc-football-jordon-hudson/689819/"
    },
    {
     "f": "Column 2",
@@ -181,17 +300,24 @@
     "f": "Column 2",
     "p": null,
     "s": "telegraph.co.uk",
-    "t": "Astronauts need armed guards as cosmos no longer safe...",
+    "t": "Astronauts need armed guards as cosmos not safe...",
     "u": "https://www.telegraph.co.uk/world-news/2026/12/21/nasa-astronauts-guards-space-unsafe/"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "wsj.com",
-    "t": "America's 20-Year Sanctions Strategy No Longer Stopping Adversaries...",
-    "u": "https://www.wsj.com/world/us-sanctions-effectiveness-11e5f2c7"
+    "s": "cnbc.com",
+    "t": "Inside Nordics' 'total defense' model, as rest of world takes notice...",
+    "u": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "kyivindependent.com",
+    "t": "Ukraine successfully uses domestically produced ballistic missile for 1st time...",
+    "u": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/"
    }
   ]
  },
- "fetched_at": "2026-12-22T13:37:18+00:00"
+ "fetched_at": "2026-12-22T20:14:51+00:00"
 }
