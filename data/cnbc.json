@@ -4,6 +4,83 @@
   "items": [
    {
     "f": "Top News",
+    "p": "2026-12-22T13:12:44+00:00",
+    "s": null,
+    "t": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+    "u": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-22T13:02:22+00:00",
+    "s": null,
+    "t": "Christmas tree indicator points to cautious consumer spending",
+    "u": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-22T12:54:40+00:00",
+    "s": null,
+    "t": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+    "u": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-22T12:41:13+00:00",
+    "s": null,
+    "t": "Four investing themes emerging on Wall Street for 2027",
+    "u": "https://www.cnbc.com/2026/12/22/wall-street-investing-themes-2027.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-22T12:36:52+00:00",
+    "s": null,
+    "t": "Timoth\u00e9e Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+    "u": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-22T12:29:11+00:00",
+    "s": null,
+    "t": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+    "u": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-22T12:26:53+00:00",
+    "s": null,
+    "t": "Chip stocks fall after House passes bill tightening AI export controls",
+    "u": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+   },
+   {
+    "f": "International",
+    "p": "2026-12-22T11:13:21+00:00",
+    "s": null,
+    "t": "AI export curbs hit global chip stocks, spark diplomatic pushback",
+    "u": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-22T09:23:27+00:00",
+    "s": null,
+    "t": "Inside the Nordics\u2019 \u2018total defense\u2019 model, as the rest of the world takes notice",
+    "u": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-22T08:03:00+00:00",
+    "s": null,
+    "t": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+    "u": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-22T05:53:00+00:00",
+    "s": null,
+    "t": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o",
+    "u": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html"
+   },
+   {
+    "f": "Top News",
     "p": "2026-12-22T04:04:18+00:00",
     "s": null,
     "t": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
@@ -29,13 +106,6 @@
     "s": null,
     "t": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
     "u": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-22T01:14:14+00:00",
-    "s": null,
-    "t": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o",
-    "u": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html"
    },
    {
     "f": "Finance",
@@ -73,21 +143,14 @@
     "u": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-21T22:08:11+00:00",
     "s": null,
     "t": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
     "u": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
    },
    {
-    "f": "Top News",
-    "p": "2026-12-21T21:47:30+00:00",
-    "s": null,
-    "t": "Christmas tree indicator points to cautious consumer spending",
-    "u": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html"
-   },
-   {
-    "f": "Top News",
+    "f": "International",
     "p": "2026-12-21T21:07:17+00:00",
     "s": null,
     "t": "10-year Treasury yield retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
@@ -108,7 +171,7 @@
     "u": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html"
    },
    {
-    "f": "Tech",
+    "f": "Top News",
     "p": "2026-12-21T20:09:14+00:00",
     "s": null,
     "t": "Nvidia CEO Jensen Huang vows to work \u2018tirelessly\u2019 to regain trust. Here's his holiday letter to employees",
@@ -137,20 +200,6 @@
    },
    {
     "f": "Top News",
-    "p": "2026-12-21T19:09:18+00:00",
-    "s": null,
-    "t": "How wealthy investors use stock market volatility to save on taxes",
-    "u": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-21T18:45:08+00:00",
-    "s": null,
-    "t": "Timoth\u00e9e Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
-    "u": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html"
-   },
-   {
-    "f": "Top News",
     "p": "2026-12-21T18:27:13+00:00",
     "s": null,
     "t": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
@@ -164,7 +213,7 @@
     "u": "https://www.cnbc.com/2026/12/21/sothebys-christies-post-record-2026-sales-as-collectibles-surge.html"
    },
    {
-    "f": "Top News",
+    "f": "Politics",
     "p": "2026-12-21T16:02:38+00:00",
     "s": null,
     "t": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
@@ -193,20 +242,6 @@
    },
    {
     "f": "Top News",
-    "p": "2026-12-21T14:15:01+00:00",
-    "s": null,
-    "t": "Job seekers are tired of hearing your bad advice: It\u2019s \u2018oblivious to the realities of the current market\u2019",
-    "u": "https://www.cnbc.com/make-it/2026/12/21/job-search-advice-job-seekers-are-tired-of-hiring.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-21T14:00:02+00:00",
-    "s": null,
-    "t": "Duke signs jersey patch deal with AI startup Serval",
-    "u": "https://www.cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html"
-   },
-   {
-    "f": "Top News",
     "p": "2026-12-21T13:15:01+00:00",
     "s": null,
     "t": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
@@ -220,14 +255,14 @@
     "u": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html"
    },
    {
-    "f": "Tech",
+    "f": "Top News",
     "p": "2026-12-21T12:26:24+00:00",
     "s": null,
     "t": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
     "u": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html"
    },
    {
-    "f": "Top News",
+    "f": "International",
     "p": "2026-12-21T10:29:41+00:00",
     "s": null,
     "t": "Higher yields are only half the story. Why bond pros see more upside in 2027",
@@ -248,13 +283,6 @@
     "u": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
    },
    {
-    "f": "International",
-    "p": "2026-12-20T23:45:53+00:00",
-    "s": null,
-    "t": "Ignore death crosses and other nonsense \u2014 signs of market resilience are everywhere",
-    "u": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html"
-   },
-   {
     "f": "Tech",
     "p": "2026-12-20T22:39:30+00:00",
     "s": null,
@@ -262,7 +290,7 @@
     "u": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html"
    },
    {
-    "f": "Top News",
+    "f": "Politics",
     "p": "2026-12-20T20:07:09+00:00",
     "s": null,
     "t": "Annual defense bill fails for first time in over six decades",
@@ -325,7 +353,7 @@
     "u": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html"
    },
    {
-    "f": "Top News",
+    "f": "Investing",
     "p": "2026-12-20T12:45:45+00:00",
     "s": null,
     "t": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
@@ -358,13 +386,6 @@
     "s": null,
     "t": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
     "u": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html"
-   },
-   {
-    "f": "International",
-    "p": "2026-12-19T12:00:01+00:00",
-    "s": null,
-    "t": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-    "u": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html"
    },
    {
     "f": "Tech",
@@ -472,13 +493,6 @@
     "u": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
    },
    {
-    "f": "U.S.",
-    "p": "2026-12-18T16:31:51+00:00",
-    "s": null,
-    "t": "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "u": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
-   },
-   {
     "f": "Business",
     "p": "2026-12-18T15:57:44+00:00",
     "s": null,
@@ -514,13 +528,6 @@
     "u": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
    },
    {
-    "f": "Tech",
-    "p": "2026-12-18T13:24:32+00:00",
-    "s": null,
-    "t": "What\u2019s next for Nvidia after Lutnick\u2019s grilling in Congress",
-    "u": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html"
-   },
-   {
     "f": "Earnings",
     "p": "2026-12-18T12:41:17+00:00",
     "s": null,
@@ -535,14 +542,14 @@
     "u": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html"
    },
    {
-    "f": "Tech",
+    "f": "Retail",
     "p": "2026-12-18T11:51:24+00:00",
     "s": null,
     "t": "CD sales are surging \u2014 here's why Gen Z are driving a physical music revival",
     "u": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html"
    },
    {
-    "f": "Tech",
+    "f": "U.S.",
     "p": "2026-12-18T11:14:04+00:00",
     "s": null,
     "t": "Micron earnings test tech-fueled stock market rally",
@@ -2762,5 +2769,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-22T05:49:03+00:00"
+ "fetched_at": "2026-12-22T13:37:24+00:00"
 }
