@@ -19,6 +19,20 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "latimes.com",
+    "t": "LEGEND OF SCREEN",
+    "u": "https://www.latimes.com/entertainment-arts/movies/story/2026-12-22/clint-eastwood-dead"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "apnews.com",
+    "t": "AMERICAN ICON",
+    "u": "https://apnews.com/article/clint-eastwood-died-71c7109f48464406a64c1347ecdfbb63"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "cnbc.com",
     "t": "DON DOES IT AGAIN!",
     "u": "https://www.cnbc.com/2026/12/22/trump-red-cross-washington-dc-headquarters.html"
@@ -48,15 +62,22 @@
     "f": "Main splash",
     "p": null,
     "s": "propublica.org",
-    "t": "FOUND: Crypto Wallets Used to Funnel Hundreds of Millions to Don and Sons...",
+    "t": "FOUND: Crypto Wallets Used to Funnel Hundreds of Millions to Trump and Sons...",
     "u": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "mediaite.com",
-    "t": "UFC Star Who Was Once Pro-MAGA Now Calls for Impeachment 'Immediately'... LABASH: YEAR OF THE GRIFT...",
+    "t": "UFC Star Who Was Once Pro-MAGA Now Calls for Impeachment 'Immediately'...",
     "u": "https://www.mediaite.com/politics/trump/ufc-star-sean-strickland-formerly-pro-maga-now-calls-for-trump-to-be-impeached-immediately-hopefully-jd-can-salvage-this-2-year-disaster/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "mattlabash.substack.com",
+    "t": "LABASH: YEAR OF THE GRIFT...",
+    "u": "https://mattlabash.substack.com/p/2026-are-we-so-back-or-still-over"
    },
    {
     "f": "Main splash",
@@ -403,5 +424,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-23T01:58:33+00:00"
+ "fetched_at": "2026-12-23T08:39:24+00:00"
 }

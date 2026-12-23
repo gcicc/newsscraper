@@ -3,11 +3,74 @@
   "failed_feeds": {},
   "items": [
    {
-    "f": "Entertainment",
+    "f": "Latest",
+    "p": "2026-12-23T07:39:18+00:00",
+    "s": null,
+    "t": "Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung",
+    "u": "https://www.foxnews.com/politics/trump-taps-jarrod-agen-white-house-communications-director-replacing-steven-cheung"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-23T05:11:32+00:00",
+    "s": null,
+    "t": "Hollywood mourns Clint Eastwood as stars share emotional memories of legendary actor",
+    "u": "https://www.foxnews.com/entertainment/hollywood-mourns-clint-eastwood-stars-share-emotional-memories-legendary-actor"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-23T03:37:18+00:00",
+    "s": null,
+    "t": "LSU men's basketball keeps winning going in first game without suspended coach Will Wade",
+    "u": "https://www.foxnews.com/outkick-sports/lsu-mens-basketball-keeps-winning-going-first-game-without-suspended-coach-will-wade"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-23T03:09:05+00:00",
+    "s": null,
+    "t": "After yet another home loss, the SEC's preferential treatment needs to end | Ian Miller",
+    "u": "https://www.foxnews.com/outkick-sports/sec-preferential-treatment-needs-end-ian-miller"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-23T02:54:42+00:00",
+    "s": null,
+    "t": "Georgia judge disqualifies Democrat who voted in Nevada primary, opening seat for GOP",
+    "u": "https://www.foxnews.com/politics/georgia-judge-disqualifies-democrat-who-voted-nevada-primary-opening-seat-gop"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-23T02:48:59+00:00",
+    "s": null,
+    "t": "Former NFL star Chris Johnson joins Titans' Ring of Honor in private ceremony at his home amid ALS battle",
+    "u": "https://www.foxnews.com/outkick-sports/former-nfl-star-chris-johnson-joins-titans-ring-honor-private-ceremony-home-amid-als-battle"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-23T02:31:03+00:00",
+    "s": null,
+    "t": "California city council members refuse to stand for Pledge of Allegiance, igniting political firestorm",
+    "u": "https://www.foxnews.com/politics/california-city-council-members-refuse-stand-pledge-allegiance-igniting-political-firestorm"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-23T02:10:15+00:00",
+    "s": null,
+    "t": "Alleged \u2018conman\u2019 tapped as \u2018useful channel\u2019 in US-Iran deal talks, White House confirms",
+    "u": "https://www.foxnews.com/world/alleged-conman-tapped-useful-channel-us-iran-deal-talks-white-house-confirms"
+   },
+   {
+    "f": "Latest",
     "p": "2026-12-23T01:56:56+00:00",
     "s": null,
     "t": "Clint Eastwood, Oscar-winning actor and director, dies at 96",
     "u": "https://www.foxnews.com/entertainment/clint-eastwood-oscar-winning-actor-director-dies-96"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-23T01:52:24+00:00",
+    "s": null,
+    "t": "Milwaukee Bucks fire GM Jon Horst days after NBA suspended him for breaking league rules",
+    "u": "https://www.foxnews.com/outkick-sports/milwaukee-bucks-fire-gm-jon-horst-days-after-nba-suspended-breaking-league-rules"
    },
    {
     "f": "Latest",
@@ -115,70 +178,49 @@
     "u": "https://www.foxnews.com/media/ro-khanna-allegedly-pressed-democratic-strategist-x-post-wife-gave-birth"
    },
    {
-    "f": "Latest",
+    "f": "U.S.",
     "p": "2026-12-22T23:11:59+00:00",
     "s": null,
     "t": "SantaCon organizer admits $790K tax fraud after spending charity funds on lakefront upgrades and trips",
     "u": "https://www.foxnews.com/us/santacon-organizer-admits-790k-tax-fraud-after-spending-charity-funds-lakefront-upgrades-trips"
    },
    {
-    "f": "Latest",
+    "f": "U.S.",
     "p": "2026-12-22T22:58:58+00:00",
     "s": null,
     "t": "NYPD officer recalls going into \u2018dad mode\u2019 during frigid Harlem River rescue of 6-year-old",
     "u": "https://www.foxnews.com/us/nypd-officer-recalls-going-dad-mode-during-frigid-harlem-river-rescue-6-year-old"
    },
    {
-    "f": "Latest",
+    "f": "U.S.",
     "p": "2026-12-22T22:57:20+00:00",
     "s": null,
     "t": "NASA's cosmic Christmas tree sparks Grinch comparisons after agency shares holiday-themed image",
     "u": "https://www.foxnews.com/us/nasas-cosmic-christmas-tree-sparks-grinch-comparisons-after-agency-shares-holiday-themed-image"
    },
    {
-    "f": "Latest",
-    "p": "2026-12-22T22:46:12+00:00",
-    "s": null,
-    "t": "NFL gives NBC an early Christmas present by flexing the Eagles out of Sunday Night Football",
-    "u": "https://www.foxnews.com/outkick-sports/nfl-gives-nbc-early-christmas-present-flexing-eagles-out-sunday-night-football"
-   },
-   {
-    "f": "Latest",
+    "f": "World",
     "p": "2026-12-22T22:33:21+00:00",
     "s": null,
     "t": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
     "u": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well"
    },
    {
-    "f": "Latest",
+    "f": "U.S.",
     "p": "2026-12-22T22:28:23+00:00",
     "s": null,
     "t": "Prosecutors drop charges against parents accused of hosting massive teen party in wealthy suburb",
     "u": "https://www.foxnews.com/us/prosecutors-drop-charges-parents-accused-hosting-massive-teen-party-wealthy-suburb"
    },
    {
-    "f": "Latest",
+    "f": "World",
     "p": "2026-12-22T22:27:51+00:00",
     "s": null,
     "t": "Iran vows 'painful revenge' for Iraq, Tehran 'assassinations' targeting IRGC",
     "u": "https://www.foxnews.com/world/iran-vows-painful-revenge-iraq-tehran-assassinations-targeting-irgc"
    },
    {
-    "f": "Latest",
-    "p": "2026-12-22T22:18:54+00:00",
-    "s": null,
-    "t": "Two fans who stormed the field at Super Bowl LX plead guilty to a felony, banned from NFL games",
-    "u": "https://www.foxnews.com/outkick-sports/two-fans-stormed-field-super-bowl-lx-plead-guilty-felony-banned-nfl-games"
-   },
-   {
-    "f": "Latest",
-    "p": "2026-12-22T22:00:06+00:00",
-    "s": null,
-    "t": "Craig Carton blasts Pablo Torre over \u2018McCarthyism\u2019 and antisemitic tropes; Torre deflects with cheap shot",
-    "u": "https://www.foxnews.com/outkick-sports/craig-carton-blasts-pablo-torre-over-mccarthyism-antisemitic-tropes-torre-deflects-cheap-shot"
-   },
-   {
-    "f": "Latest",
+    "f": "Media",
     "p": "2026-12-22T21:57:13+00:00",
     "s": null,
     "t": "El-Sayed brushes off Vance attacks, says 'he has to swear me in' regardless of feud",
@@ -654,13 +696,6 @@
     "u": "https://www.foxnews.com/politics/state-department-revokes-visas-latin-america-china"
    },
    {
-    "f": "Politics",
-    "p": "2026-12-22T04:20:55+00:00",
-    "s": null,
-    "t": "Pro-life group sets 'modest' bar on abortion for 2028 GOP field with Iowa pledge",
-    "u": "https://www.foxnews.com/politics/pro-life-group-sets-modest-bar-abortion-2028-gop-field-iowa-pledge"
-   },
-   {
     "f": "Media",
     "p": "2026-12-22T03:33:24+00:00",
     "s": null,
@@ -680,20 +715,6 @@
     "s": null,
     "t": "Judge rips into father who received max sentence for burning 3-year-old: 'You will die in prison'",
     "u": "https://www.foxnews.com/us/judge-rips-father-who-received-max-sentence-burning-3-year-old-you-die-prison"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-12-22T02:48:56+00:00",
-    "s": null,
-    "t": "ASRA NOMANI: New Anthropic 'constitution' wants Claude AI to realize \u2018dignity,\u2019 \u2018love\u2019 and \u2018fun\u2019",
-    "u": "https://www.foxnews.com/politics/asra-nomani-anthropic-constitution-claude-ai-dignity-love-fun"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-12-22T01:48:54+00:00",
-    "s": null,
-    "t": "Kentucky Democrat who campaigned on public safety lands behind bars weeks before taking office",
-    "u": "https://www.foxnews.com/politics/kentucky-democrat-who-campaigned-public-safety-lands-behind-bars-weeks-before-taking-office"
    },
    {
     "f": "Travel",
@@ -1219,20 +1240,6 @@
     "s": null,
     "t": "Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
     "u": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government"
-   },
-   {
-    "f": "World",
-    "p": "2026-12-20T01:48:46+00:00",
-    "s": null,
-    "t": "France arrests hundreds of protesters as 70,000 officers deployed to manage pre-Christmas unrest",
-    "u": "https://www.foxnews.com/world/france-arrests-hundreds-protesters-70000-officers-deployed-manage-pre-christmas-unrest"
-   },
-   {
-    "f": "Entertainment",
-    "p": "2026-12-20T01:09:22+00:00",
-    "s": null,
-    "t": "Heather Locklear says she hid in a closet to avoid being caught lying to Tom Cruise",
-    "u": "https://www.foxnews.com/entertainment/heather-locklear-says-she-hid-closet-avoid-being-caught-lying-tom-cruise"
    },
    {
     "f": "Travel",
@@ -2181,5 +2188,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-23T01:58:35+00:00"
+ "fetched_at": "2026-12-23T08:39:26+00:00"
 }

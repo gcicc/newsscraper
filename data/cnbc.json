@@ -3,6 +3,41 @@
   "failed_feeds": {},
   "items": [
    {
+    "f": "Top News",
+    "p": "2026-12-23T07:17:30+00:00",
+    "s": null,
+    "t": "America's relationships and global order will be tested in 2027's electoral supercycle",
+    "u": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-23T06:00:01+00:00",
+    "s": null,
+    "t": "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker",
+    "u": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-23T05:07:39+00:00",
+    "s": null,
+    "t": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
+    "u": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-23T04:45:19+00:00",
+    "s": null,
+    "t": "OpenAI\u2019s \u2018wedding\u2019 report shows the risks of humanizing AI, experts say",
+    "u": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-23T03:11:07+00:00",
+    "s": null,
+    "t": "Trump says 'no immediate plan' for new military action against Iran",
+    "u": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
+   },
+   {
     "f": "Tech",
     "p": "2026-12-23T00:08:53+00:00",
     "s": null,
@@ -171,7 +206,7 @@
     "u": "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-22T16:32:32+00:00",
     "s": null,
     "t": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
@@ -192,7 +227,7 @@
     "u": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-22T14:56:38+00:00",
     "s": null,
     "t": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
@@ -255,7 +290,7 @@
     "u": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-22T00:32:05+00:00",
     "s": null,
     "t": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
@@ -269,7 +304,7 @@
     "u": "https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-21T23:25:01+00:00",
     "s": null,
     "t": "Jim Cramer breaks down the catalysts behind Wall Street\u2019s remarkable turnaround",
@@ -297,7 +332,7 @@
     "u": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-21T20:09:14+00:00",
     "s": null,
     "t": "Nvidia CEO Jensen Huang vows to work \u2018tirelessly\u2019 to regain trust. Here's his holiday letter to employees",
@@ -358,13 +393,6 @@
     "s": null,
     "t": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
     "u": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html"
-   },
-   {
-    "f": "International",
-    "p": "2026-12-21T10:29:41+00:00",
-    "s": null,
-    "t": "Higher yields are only half the story. Why bond pros see more upside in 2027",
-    "u": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html"
    },
    {
     "f": "Politics",
@@ -535,7 +563,7 @@
     "u": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
    },
    {
-    "f": "Tech",
+    "f": "U.S.",
     "p": "2026-12-18T19:58:58+00:00",
     "s": null,
     "t": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
@@ -549,7 +577,7 @@
     "u": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
    },
    {
-    "f": "Tech",
+    "f": "U.S.",
     "p": "2026-12-18T19:25:48+00:00",
     "s": null,
     "t": "Amazon signs deal with rival Zipline to boost drone deliveries",
@@ -1030,20 +1058,6 @@
     "s": null,
     "t": "The mortgage market is 'frozen,' says MBA economist",
     "u": "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-12-16T10:30:01+00:00",
-    "s": null,
-    "t": "Trump's handling of AI gets low marks from most voters, CNBC survey shows",
-    "u": "https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-12-16T10:21:11+00:00",
-    "s": null,
-    "t": "Trump\u2019s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
-    "u": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html"
    },
    {
     "f": "Economy",
@@ -1943,13 +1957,6 @@
    },
    {
     "f": "Economy",
-    "p": "2026-12-04T15:52:20+00:00",
-    "s": null,
-    "t": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-    "u": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
-   },
-   {
-    "f": "Economy",
     "p": "2026-12-04T13:57:27+00:00",
     "s": null,
     "t": "World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth",
@@ -2776,5 +2783,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-23T01:58:39+00:00"
+ "fetched_at": "2026-12-23T08:39:28+00:00"
 }
