@@ -3,67 +3,74 @@
   "failed_feeds": {},
   "items": [
    {
-    "f": "Top left",
+    "f": "Main splash",
     "p": null,
-    "s": "france24.com",
-    "t": "WAR GAMES: US military drills near Cuba... Tensions grow...",
-    "u": "https://www.france24.com/en/live-news/20261222-us-holds-military-drills-near-cuba-as-tensions-grow"
+    "s": "nytimes.com",
+    "t": "CLINT EASTWOOD DEAD IN CARMEL",
+    "u": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html?unlocked_article_code=1.aFE.5DAo.pFDOL10fSp2O&smid=url-share"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "deadline.com",
+    "t": "CAREER SPANNED 70 YEARS!",
+    "u": "https://deadline.com/2026/12/clint-eastwood-dead-age-96-1237257065/"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "cnbc.com",
-    "t": "DON DOES IT AGAIN",
+    "t": "DON DOES IT AGAIN!",
     "u": "https://www.cnbc.com/2026/12/22/trump-red-cross-washington-dc-headquarters.html"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "mediaite.com",
-    "t": "RED CROSS LAND GRAB SPARKS FURY",
+    "t": "RED CROSS LAND GRAB SPARKS FURY...",
     "u": "https://www.mediaite.com/online/outright-theft-critics-erupt-over-trumps-red-cross-building-land-grab/"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "washingtonpost.com",
-    "t": "DEMS VOW TO BLOCK",
+    "t": "DEMS VOW TO BLOCK...",
     "u": "https://www.washingtonpost.com/politics/2026/12/22/democrats-vow-block-trump-foundations-25m-deal-red-cross-headquarters/"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "thehill.com",
-    "t": "'ILLEGAL AND OUTRAGEOUS'",
+    "t": "'ILLEGAL AND OUTRAGEOUS'...",
     "u": "https://thehill.com/homenews/6297184"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "wapo.st",
-    "t": "WASH POST BOMBSHELL: Trump admin signs deal to sell Red Cross HQ to president's library foundation...",
-    "u": "https://wapo.st/4ktqjOw"
+    "s": "propublica.org",
+    "t": "FOUND: Crypto Wallets Used to Funnel Hundreds of Millions to Don and Sons...",
+    "u": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "mediaite.com",
-    "t": "'Ultimate Insider Dealing'...",
-    "u": "https://www.mediaite.com/media/tv/former-trump-adviser-gobsmacked-by-presidents-red-cross-deal-ultimate-insider-dealing/"
+    "t": "UFC Star Who Was Once Pro-MAGA Now Calls for Impeachment 'Immediately'... LABASH: YEAR OF THE GRIFT...",
+    "u": "https://www.mediaite.com/politics/trump/ufc-star-sean-strickland-formerly-pro-maga-now-calls-for-trump-to-be-impeached-immediately-hopefully-jd-can-salvage-this-2-year-disaster/"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "mattlabash.substack.com",
-    "t": "LABASH: YEAR OF THE GRIFT...",
-    "u": "https://mattlabash.substack.com/p/2026-are-we-so-back-or-still-over"
+    "s": "nytimes.com",
+    "t": "Pentagon Ignores Own Rules to Approve Musical Performance at TPUSA...",
+    "u": "https://www.nytimes.com/2026/12/22/us/politics/pentagon-ignores-rules-performances.html?unlocked_article_code=1.Z1E.MQzb.39VNFByW7NbY&smid=url-share"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "dailymail.com",
     "t": "President's shrinking inner circle as dozen aides head for exits...",
-    "u": "https://www.dailymail.com/news/article-16385639/trump-inner-circle-aides-departures-loyalists.html"
+    "u": "https://www.dailymail.com/news/article-16385639"
    },
    {
     "f": "Main splash",
@@ -110,6 +117,27 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "nytimes.com",
+    "t": "Error Reversed Election in Ohio. Loser Accepted Corrected Result...",
+    "u": "https://www.nytimes.com/2026/12/22/us/politics/ohio-election-uncounted-votes-lucas-county.html?unlocked_article_code=1.Z1E.uXt_.x8iBh2UEIihy&smid=url-share"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "mediaite.com",
+    "t": "Congressional Candidate Bet on His Own Race, POLYMARKET Reveals...",
+    "u": "https://www.mediaite.com/media/news/gop-congressional-candidate-bet-on-his-own-race-polymarket-reveals/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "wsj.com",
+    "t": "Biden Library Fight Latest Blow to Presidential Legacy...",
+    "u": "https://www.wsj.com/politics/policy/the-biden-library-fight-is-the-latest-blow-to-a-presidential-legacy-2f69392a"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "telegraph.co.uk",
     "t": "Imam preaches with rifle after spate of mosque attacks...",
     "u": "https://www.telegraph.co.uk/us/news/2026/12/21/muslim-islam-imam-mustafa-brent-baltimore/"
@@ -119,7 +147,7 @@
     "p": null,
     "s": "apnews.com",
     "t": "In lands of Hitler, Mussolini and Franco, far right rising again...",
-    "u": "https://apnews.com/article/far-right-europe-fascism-fear-le-pen-efac1ec507de54132e8892391e1ec648"
+    "u": "https://apnews.com/efac1ec507de54132e8892391e1ec648"
    },
    {
     "f": "Main splash",
@@ -131,9 +159,30 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "wsj.com",
-    "t": "See How Mexico's Cartels Broke Into Pieces and Came Back Deadlier...",
-    "u": "https://www.wsj.com/articles/see-how-mexicos-cartels-broke-into-piecesand-came-back-deadlier-cb9b8846"
+    "s": "msn.com",
+    "t": "CDC: Will take 3-7 years to regain measles elimination status...",
+    "u": "https://www.msn.com/en-us/news/other/ar-AA2k8T6M"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "nbcmiami.com",
+    "t": "Chickenpox cases rise as FL pushes vaccine requirement removal...",
+    "u": "https://www.nbcmiami.com/news/3903541/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "france24.com",
+    "t": "WAR GAMES: US military drills near Cuba...",
+    "u": "https://www.france24.com/en/live-news/20261222-us-holds-military-drills-near-cuba-as-tensions-grow"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "Ramps up planning, increases surveillance flights...",
+    "u": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html?unlocked_article_code=1.Z1E.Kn3g.u68gSvSx9Kl_&smid=url-share"
    },
    {
     "f": "Column 1",
@@ -141,6 +190,13 @@
     "s": "nytimes.com",
     "t": "Stranded on Tarmac, Deportees Overpower Guards and Jump Out of Plane...",
     "u": "https://www.nytimes.com/2026/12/22/us/trump-deportation-flights-ecuador-colombia.html?unlocked_article_code=1.Z1E.mtEt.r7sTfSXYDkSg&smid=url-share"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "Lewandowski Under Scrutiny for Showing DHS Badge at Hotel After Leaving Govt...",
+    "u": "https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html?unlocked_article_code=1.Z1E.-KHy.0px9mvWx7jK0&smid=url-share"
    },
    {
     "f": "Column 1",
@@ -173,16 +229,44 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "Congress moves to curb Trump on China chip exports...",
-    "u": "https://www.washingtonpost.com/politics/2026/12/21/congress-moves-curb-trumps-power-china-chip-exports/"
+    "s": "dailymail.com",
+    "t": "NASA's ISS suffers alarming failure as astronauts lose critical safety system on aging space station...",
+    "u": "https://www.dailymail.com/sciencetech/article-16389293"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "nytimes.com",
-    "t": "House Votes Unanimously...",
-    "u": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html?unlocked_article_code=1.Z1E.1ZUj.WXeFFjDknRSv&smid=url-share"
+    "s": "wsj.com",
+    "t": "Data-Center Developers Scorned in U.S. See Welcome Mat in Canada...",
+    "u": "https://www.wsj.com/tech/ai/data-center-developers-scorned-in-the-u-s-see-a-welcome-mat-in-canada-ea4c43d3"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "cnbc.com",
+    "t": "NVDA credit rating cut: Potential export violations, lack of executive oversight...",
+    "u": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "dailymail.com",
+    "t": "Kansas state of disaster after major cyberattack... Wave of hacks targeting 31 states...",
+    "u": "https://www.dailymail.com/sciencetech/article-16386729"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "msn.com",
+    "t": "APPLE security flaw exploited in extremely sophisticated attack...",
+    "u": "https://www.msn.com/en-us/technology/cybersecurity/ar-AA2k9kn4"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "dailymail.com",
+    "t": "Bank boss warns 'race against time' to protect savings from bot attacks...",
+    "u": "https://www.dailymail.com/news/article-16386461"
    },
    {
     "f": "Column 1",
@@ -194,16 +278,9 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "dailymail.com",
-    "t": "Bank boss warns 'race against time' to protect savings from bot attacks...",
-    "u": "https://www.dailymail.com/news/article-16386461/Bank-boss-warns-AI-attacks.html"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
     "s": "msn.com",
     "t": "FLOCK built vast surveillance network. Its employees warned of risks...",
-    "u": "https://www.msn.com/en-us/technology/tech-companies/flock-built-a-vast-surveillance-network-its-employees-warned-of-the-risks/ar-AA2k7dRQ"
+    "u": "https://www.msn.com/en-us/technology/tech-companies/ar-AA2k7dRQ"
    },
    {
     "f": "Column 1",
@@ -285,6 +362,13 @@
    {
     "f": "Column 2",
     "p": null,
+    "s": "nypost.com",
+    "t": "NBA officially headed to Vegas...",
+    "u": "https://nypost.com/2026/12/22/sports/nba-approves-las-vegas-expansion-team-in-unanimous-vote/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
     "s": "theatlantic.com",
     "t": "MAG: How Belichick Blew Up His Life...",
     "u": "https://www.theatlantic.com/culture/2026/12/bill-belichick-unc-football-jordon-hudson/689819/"
@@ -319,5 +403,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-22T20:14:51+00:00"
+ "fetched_at": "2026-12-23T01:58:33+00:00"
 }
