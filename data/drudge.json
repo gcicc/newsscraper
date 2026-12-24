@@ -3,11 +3,25 @@
   "failed_feeds": {},
   "items": [
    {
+    "f": "Top left",
+    "p": null,
+    "s": "washingtonpost.com",
+    "t": "VIRGINIA SHOWDOWN: Youngkin transferred Confederate statues to private group requiring they be displayed...",
+    "u": "https://www.washingtonpost.com/dc-md-va/2026/12/24/glenn-youngkin-transferred-confederate-statues-private-group-be-displayed-again/"
+   },
+   {
     "f": "Main splash",
     "p": null,
     "s": "accuweather.com",
-    "t": "CHRISTMAS CHAOS MASSIVE STORM UNLEASHED",
+    "t": "CHRISTMAS CHAOS",
     "u": "https://www.accuweather.com/en/weather-forecasts/christmas-storm-unleashing-snow-severe-weather-and-rain/1977790"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "weather.com",
+    "t": "MASSIVE STORM UNLEASHED",
+    "u": "https://weather.com/2026/12/24/storms/winter/liveblogs/winter-storm-updates-flooding-arabella"
    },
    {
     "f": "Main splash",
@@ -33,6 +47,48 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "irishstar.com",
+    "t": "HILLARY: IN WEEKS...",
+    "u": "https://www.irishstar.com/news/us-news/hillary-clinton-warns-donald-trumps-38010164"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "thehill.com",
+    "t": "PANETTA: It 'doesn't make a hell of a lot of sense'...",
+    "u": "https://thehill.com/policy/defense/6301006-trump-plans-possible-cuba-invasion/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "telegraph.co.uk",
+    "t": "MILEI: USA will help Argentina take Falklands...",
+    "u": "https://www.telegraph.co.uk/world-news/2026/12/24/javier-milei-trump-will-help-argentina-take-falklands/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "Rubio Donors See '28 Opening as JD Struggles...",
+    "u": "https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html?unlocked_article_code=1.aVE.Morg.989ypFSuys_S&smid=url-share"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "yahoo.com",
+    "t": "Leaks Secret Warning Over Next Nightmare...",
+    "u": "https://www.yahoo.com/news/politics/articles/rubio-secret-warning-over-trump-164712120.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "In Today's Wars, Prohibition on Striking Civilian Targets Eroding...",
+    "u": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html?unlocked_article_code=1.aVE.MY-e.Z3WwNffEa5Xz&smid=url-share"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "yahoo.com",
     "t": "Mar-a-Lago gathering erupts into clash between Cabinet officials... 'I will destroy you'...",
     "u": "https://www.yahoo.com/news/politics/articles/destroy-ratcliffe-confronts-pulte-mar-211025945.html"
@@ -40,16 +96,23 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "nytimes.com",
-    "t": "Rubio Donors See 2028 Opening as Vance Struggles...",
-    "u": "https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html?unlocked_article_code=1.aVE.Morg.989ypFSuys_S&smid=url-share"
+    "s": "washingtonpost.com",
+    "t": "White House opens back channel with Dems; New reality for The Don...",
+    "u": "https://www.washingtonpost.com/politics/2026/12/24/white-house-staff-open-back-channel-democrats-possible-deals/"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "White House opens back channel with Dems as The Don faces new reality...",
-    "u": "https://www.washingtonpost.com/politics/2026/12/24/white-house-staff-open-back-channel-democrats-possible-deals/"
+    "s": "thehill.com",
+    "t": "Ramaswamy loaned himself $65M in Ohio gov race...",
+    "u": "https://thehill.com/homenews/6301209"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "cbsnews.com",
+    "t": "Christmas Eve spacewalk kicks off critical space station repair...",
+    "u": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/"
    },
    {
     "f": "Main splash",
@@ -73,25 +136,67 @@
     "u": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9"
    },
    {
-    "f": "Main splash",
+    "f": "Column 1",
     "p": null,
     "s": "local3news.com",
-    "t": "SEASON'S BEATINGS: Women trade haymakers in wild brawl outside VICTORIA'S SECRET...",
+    "t": "SEASON'S BEATINGS: Mall brawl at VICTORIA'S SECRET... Woman wound up topless!",
     "u": "https://www.local3news.com/local-news/chattanooga-police-respond-to-large-fight-at-hamilton-place-mall/article_f42d2e8b-ac3a-48bb-b71c-aee3b68d326f.html"
    },
    {
     "f": "Column 1",
     "p": null,
     "s": "nytimes.com",
-    "t": "Singapore First Country to Bring Criminal Charges Against MEGASPEED...",
-    "u": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html?unlocked_article_code=1.aVE.4dCz.gJ4OoT2MNw4u&smid=url-share"
+    "t": "Trump Ballroom Project Exposed Closely Guarded White House Secrets...",
+    "u": "https://www.nytimes.com/interactive/2026/12/24/us/trump-white-house-ballroom-east-wing-bunker-security.html?unlocked_article_code=1.aVE.b6oX.v_dZ8daZb5FE&smid=url-share"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "uk.finance.yahoo.com",
+    "t": "Family Empire Hit by Staggering Multibillion Wipeout...",
+    "u": "https://uk.finance.yahoo.com/news/trump-family-empire-hit-staggering-120225765.html"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "axios.com",
+    "t": "The Senate's new INSTA celebs...",
+    "u": "https://www.axios.com/2026/12/24/instagram-senate-talarico-el-sayed-tiktok"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "mediaite.com",
+    "t": "El-Sayed Demands WSJ Retract 'Insane Statement' and Issue 'Apology'...",
+    "u": "https://www.mediaite.com/politics/this-is-libel-el-sayed-demands-wall-street-journal-retract-insane-statement-and-issue-apology/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "telegraph.co.uk",
+    "t": "The map that shows Putin being lied to?",
+    "u": "https://www.telegraph.co.uk/world-news/2026/12/24/vladimir-putin-map-lied-generals-ukraine-war-gains/"
    },
    {
     "f": "Column 1",
     "p": null,
     "s": "dnyuz.com",
-    "t": "Dems vow to investigate Musk over restrictions on Ukraine STARLINK...",
+    "t": "Dems vow to investigate STARLINK restrictions on Ukraine...",
     "u": "https://dnyuz.com/2026/12/24/democrats-vow-to-investigate-elon-musk-and-spacex-over-restrictions-on-ukraines-wartime-use-of-starlink/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "telegraph.co.uk",
+    "t": "Soldiers allowed to shoot down any drone near bases for first time...",
+    "u": "https://www.telegraph.co.uk/news/2026/12/24/soldiers-allowed-to-shoot-down-drones-near-bases-first-time/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "archive.ph",
+    "t": "Silicon Valley Having Spiritual Reckoning. It Starts With Pope...",
+    "u": "https://archive.ph/saZ2o"
    },
    {
     "f": "Column 1",
@@ -103,37 +208,44 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "archive.is",
-    "t": "'Very sexual from day one': Old texts could haunt MAGA's breakout 2028 star...",
-    "u": "https://archive.is/osur2"
+    "s": "youtube.com",
+    "t": "'ARTIFICIAL' trailer...",
+    "u": "https://www.youtube.com/watch?v=ufeJbTNq-BI"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "theatlantic.com",
-    "t": "MAG: 'The man who made January 6 possible'...",
-    "u": "https://www.theatlantic.com/ideas/archive/2021/11/trump-johnny-mcentee-january-6-betrayal/620646/"
+    "s": "yahoo.com",
+    "t": "Garfield delivers villain of the year...",
+    "u": "https://www.yahoo.com/entertainment/movies/articles/two-time-oscar-nominee-win-140000089.html"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "archive.is",
-    "t": "McEntee's Chinese clients...",
-    "u": "https://archive.is/IqUio"
+    "s": "themirror.com",
+    "t": "Sam Altman shares five-point plan to stop AI taking over world...",
+    "u": "https://www.themirror.com/news/us-news/sam-altman-ai-warning-steps-2141941"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "He once carried The Don's bags, will he become president?",
-    "u": "https://www.washingtonpost.com/politics/2026/12/21/john-mcentee-is-having-moment-perhaps-more-gop-politics/"
+    "s": "msn.com",
+    "t": "12 anonymous execs predict events that will shake up sports and media...",
+    "u": "https://www.msn.com/en-us/money/general/12-anonymous-executives-predict-the-events-that-will-shake-up-sports-and-media-in-2027/ar-AA2kgM9z"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "dailystar.co.uk",
-    "t": "Police probing Andrew Windsor could access 'never-before-seen Epstein files'...",
-    "u": "https://www.dailystar.co.uk/news/latest-news/cops-probing-andrew-windsor-could-38009072"
+    "s": "hollywoodreporter.com",
+    "t": "'HEATED RIVALRY' Boss Promises 'Same Smutty Show' for Highly Anticipated Season 2...",
+    "u": "https://www.hollywoodreporter.com/tv/tv-news/heated-rivalry-season-two-first-look-same-smutty-show-1236783627/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "jpost.com",
+    "t": "Israel Police brace for nationwide protests against Eisenkot gov't...",
+    "u": "https://www.jpost.com/israel-news/article-919283"
    },
    {
     "f": "Column 1",
@@ -145,9 +257,58 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "Documenting West Bank violence, WASH POST photojournalist became target...",
-    "u": "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/"
+    "s": "dailymail.com",
+    "t": "Real life 'catch-me-if-you-can' hacker who escaped FBI gives brazen first interview from Russia...",
+    "u": "https://www.dailymail.com/news/article-16391627"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "archive.is",
+    "t": "Given asylum...",
+    "u": "https://archive.is/69Du5"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "dailymail.com",
+    "t": "UPDATE: Suit alleges AMEX CEO said 'all Jews cheap,' Indian people 'dot heads'...",
+    "u": "https://www.dailymail.com/news/article-16392995/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "Musk FWB With Huang...",
+    "u": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html?unlocked_article_code=1.aVE.xfJN.xb-0qXw7h-1L&smid=url-share"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "Singapore First Country to Bring Criminal Charges Against MEGASPEED...",
+    "u": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html?unlocked_article_code=1.aVE.4dCz.gJ4OoT2MNw4u&smid=url-share"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "archive.is",
+    "t": "Is this the end for NVIDIA in China?",
+    "u": "https://archive.is/qOKqH"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "theguardian.com",
+    "t": "Dutch ban META smart glasses over privacy...",
+    "u": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "futurism.com",
+    "t": "Signs Growing of Massive AI Backlash...",
+    "u": "https://futurism.com/artificial-intelligence/signs-growing-massive-ai-backlash"
    },
    {
     "f": "Column 2",
@@ -166,15 +327,22 @@
    {
     "f": "Column 2",
     "p": null,
+    "s": "theatlantic.com",
+    "t": "MAG: Seriously, Buy a Road Atlas...",
+    "u": "https://www.theatlantic.com/technology/2026/12/road-atlas-return/689960/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
     "s": "nytimes.com",
-    "t": "Decades Apart, Dozens of Jane Does Tell Same Frat Rape Stories...",
+    "t": "Decades Apart, Dozens of 'Jane Does' Tell Same Frat Rape Stories...",
     "u": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html?unlocked_article_code=1.aVE.xDdn.SNih52YQj9we&smid=url-share"
    },
    {
     "f": "Column 2",
     "p": null,
     "s": "nypost.com",
-    "t": "Cartels recruiting frat boys to push narcotics on campus...",
+    "t": "Cartels recruiting college bros to push narcotics on campus...",
     "u": "https://nypost.com/2026/12/23/us-news/cartels-are-recruiting-frat-boys-to-push-drugs-on-campus/"
    },
    {
@@ -187,18 +355,32 @@
    {
     "f": "Column 2",
     "p": null,
-    "s": "afp.com",
-    "t": "Rio to introduce tourist tax in '27...",
-    "u": "https://www.afp.com/en/rio-de-janeiro-introduce-tourist-tax-2027"
+    "s": "studyfinds.com",
+    "t": "Step Count Obsession Ruining Mental Health? 'Guilt, Pressure, Frustration'...",
+    "u": "https://studyfinds.com/fitbit-step-goals-guilt/"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "wsj.com",
-    "t": "Latin America Running Out of Workers to Feed World...",
-    "u": "https://www.wsj.com/world/americas/latin-america-is-running-out-of-workers-to-feed-the-world-7d9e2ade"
+    "s": "theatlantic.com",
+    "t": "Christianity Becoming Minority Religion...",
+    "u": "https://www.theatlantic.com/ideas/2026/12/christianity-minority-religion/689896/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "nypost.com",
+    "t": "Historic NYC church swapping Christmas Eve midnight Mass for ancient ritual with pagan roots...",
+    "u": "https://nypost.com/2026/12/24/lifestyle/historic-nyc-church-swapping-traditional-christmas-eve-midnight-mass-for-ancient-ritual-with-pagan-roots/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "afp.com",
+    "t": "Rio to introduce tourist tax in '27...",
+    "u": "https://www.afp.com/en/rio-de-janeiro-introduce-tourist-tax-2027"
    }
   ]
  },
- "fetched_at": "2026-12-24T13:24:13+00:00"
+ "fetched_at": "2026-12-24T19:49:16+00:00"
 }

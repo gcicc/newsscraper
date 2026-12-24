@@ -3,8 +3,50 @@
   "failed_feeds": {},
   "items": [
    {
+    "f": "Investing",
+    "p": "2026-12-24T17:34:08+00:00",
+    "s": null,
+    "t": "New Berkshire buys push its Delta stake above 10%",
+    "u": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html"
+   },
+   {
     "f": "Top News",
-    "p": "2026-12-24T13:16:17+00:00",
+    "p": "2026-12-24T16:44:04+00:00",
+    "s": null,
+    "t": "Christmas Eve rally lifts our stocks \u2014 and why we\u2019re not sweating Meta\u2019s glasses setback",
+    "u": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-24T16:34:28+00:00",
+    "s": null,
+    "t": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+    "u": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-24T16:11:59+00:00",
+    "s": null,
+    "t": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+    "u": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-24T16:08:01+00:00",
+    "s": null,
+    "t": "Business is booming in the year-round Christmas town",
+    "u": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-24T14:18:35+00:00",
+    "s": null,
+    "t": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+    "u": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-24T13:43:10+00:00",
     "s": null,
     "t": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
     "u": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html"
@@ -15,20 +57,6 @@
     "s": null,
     "t": "From \u2018Home Alone\u2019 to \u2018The Santa Clause,\u2019 what Christmas movies reveal about an insurance gap",
     "u": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-24T13:03:24+00:00",
-    "s": null,
-    "t": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-    "u": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-24T13:00:02+00:00",
-    "s": null,
-    "t": "Business is booming in the year-round Christmas town",
-    "u": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html"
    },
    {
     "f": "Top News",
@@ -106,13 +134,6 @@
     "s": null,
     "t": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
     "u": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-23T20:23:56+00:00",
-    "s": null,
-    "t": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
-    "u": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html"
    },
    {
     "f": "Top News",
@@ -227,7 +248,7 @@
     "u": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-23T08:46:15+00:00",
     "s": null,
     "t": "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker",
@@ -267,13 +288,6 @@
     "s": null,
     "t": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
     "u": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-22T23:56:51+00:00",
-    "s": null,
-    "t": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-    "u": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html"
    },
    {
     "f": "Real Estate",
@@ -382,13 +396,6 @@
    },
    {
     "f": "Tech",
-    "p": "2026-12-22T14:56:38+00:00",
-    "s": null,
-    "t": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-    "u": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html"
-   },
-   {
-    "f": "Tech",
     "p": "2026-12-22T12:54:40+00:00",
     "s": null,
     "t": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
@@ -423,7 +430,7 @@
     "u": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html"
    },
    {
-    "f": "Tech",
+    "f": "Retail",
     "p": "2026-12-22T00:32:05+00:00",
     "s": null,
     "t": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
@@ -582,13 +589,6 @@
     "s": null,
     "t": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
     "u": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html"
-   },
-   {
-    "f": "Investing",
-    "p": "2026-12-20T12:30:21+00:00",
-    "s": null,
-    "t": "New Berkshire buys push its Delta stake above 10%",
-    "u": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html"
    },
    {
     "f": "Earnings",
@@ -1788,13 +1788,6 @@
     "u": "https://www.cnbc.com/2026/12/08/nyc-pied-terre-tax-the-biggest-bills-and-taxpayers.html"
    },
    {
-    "f": "Finance",
-    "p": "2026-12-08T16:48:19+00:00",
-    "s": null,
-    "t": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-    "u": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html"
-   },
-   {
     "f": "Economy",
     "p": "2026-12-08T16:05:05+00:00",
     "s": null,
@@ -2748,5 +2741,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-24T13:24:15+00:00"
+ "fetched_at": "2026-12-24T19:49:19+00:00"
 }
