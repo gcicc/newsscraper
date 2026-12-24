@@ -3,6 +3,27 @@
   "failed_feeds": {},
   "items": [
    {
+    "f": "Top News",
+    "p": "2026-12-24T23:09:22+00:00",
+    "s": null,
+    "t": "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
+    "u": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-24T22:35:24+00:00",
+    "s": null,
+    "t": "Business is booming in the year-round Christmas town",
+    "u": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html"
+   },
+   {
+    "f": "International",
+    "p": "2026-12-24T18:05:01+00:00",
+    "s": null,
+    "t": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
+    "u": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+   },
+   {
     "f": "Investing",
     "p": "2026-12-24T17:34:08+00:00",
     "s": null,
@@ -29,13 +50,6 @@
     "s": null,
     "t": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
     "u": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-24T16:08:01+00:00",
-    "s": null,
-    "t": "Business is booming in the year-round Christmas town",
-    "u": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html"
    },
    {
     "f": "Top News",
@@ -143,7 +157,7 @@
     "u": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-23T16:40:33+00:00",
     "s": null,
     "t": "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
@@ -402,7 +416,7 @@
     "u": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html"
    },
    {
-    "f": "Tech",
+    "f": "Politics",
     "p": "2026-12-22T12:36:52+00:00",
     "s": null,
     "t": "Timoth\u00e9e Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
@@ -1009,13 +1023,6 @@
     "s": null,
     "t": "Charles Schwab's Thinkorswim trading platform experiencing outage",
     "u": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-12-16T21:15:47+00:00",
-    "s": null,
-    "t": "Howard Lutnick will testify Thursday. He's already started answering questions",
-    "u": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html"
    },
    {
     "f": "Media",
@@ -2741,5 +2748,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-24T19:49:19+00:00"
+ "fetched_at": "2026-12-24T23:56:34+00:00"
 }

@@ -26,9 +26,9 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "nbcnews.com",
-    "t": "FLIGHT DELAYS PILE UP",
-    "u": "https://www.nbcnews.com/weather/winter-weather/live-blog/live-updates-winter-weather-travel-disruptions-christmas-eve-storm-rcna616246"
+    "s": "msn.com",
+    "t": "POWER OUT, TRAVELERS STRANDED",
+    "u": "https://www.msn.com/en-us/news/other/ar-AA2ki0VW"
    },
    {
     "f": "Main splash",
@@ -55,8 +55,15 @@
     "f": "Main splash",
     "p": null,
     "s": "thehill.com",
-    "t": "PANETTA: It 'doesn't make a hell of a lot of sense'...",
-    "u": "https://thehill.com/policy/defense/6301006-trump-plans-possible-cuba-invasion/"
+    "t": "GREENE: TIED TO AI RACE WITH CHINA...",
+    "u": "https://thehill.com/policy/6301729"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "thehill.com",
+    "t": "PANETTA: 'Doesn't make hell of a lot of sense'...",
+    "u": "https://thehill.com/policy/6301006"
    },
    {
     "f": "Main splash",
@@ -82,6 +89,20 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "thehill.com",
+    "t": "Hegseth orders Pentagon to assist ICE deportations...",
+    "u": "https://thehill.com/policy/6301455"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "msn.com",
+    "t": "Pete taps adviser who shared racist, homophobic posts to lead religious affairs office...",
+    "u": "https://www.msn.com/en-us/news/other/ar-AA2kh6K2"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "nytimes.com",
     "t": "In Today's Wars, Prohibition on Striking Civilian Targets Eroding...",
     "u": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html?unlocked_article_code=1.aVE.MY-e.Z3WwNffEa5Xz&smid=url-share"
@@ -96,9 +117,9 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "White House opens back channel with Dems; New reality for The Don...",
-    "u": "https://www.washingtonpost.com/politics/2026/12/24/white-house-staff-open-back-channel-democrats-possible-deals/"
+    "s": "wsj.com",
+    "t": "Texas Helped Lead MAGA Legal Movement. Ken Paxton Confronting End...",
+    "u": "https://www.wsj.com/us-news/law/texas-helped-lead-the-maga-legal-movement-ken-paxton-is-confronting-the-end-1343a377"
    },
    {
     "f": "Main splash",
@@ -159,6 +180,20 @@
    {
     "f": "Column 1",
     "p": null,
+    "s": "cnbc.com",
+    "t": "UAE 'Spy Sheikh' also exits proposed crypto bank...",
+    "u": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "the-independent.com",
+    "t": "Patel celebrates FBI home raids on Christmas Eve...",
+    "u": "https://www.the-independent.com/b3108258.html"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
     "s": "axios.com",
     "t": "The Senate's new INSTA celebs...",
     "u": "https://www.axios.com/2026/12/24/instagram-senate-talarico-el-sayed-tiktok"
@@ -166,9 +201,9 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "mediaite.com",
-    "t": "El-Sayed Demands WSJ Retract 'Insane Statement' and Issue 'Apology'...",
-    "u": "https://www.mediaite.com/politics/this-is-libel-el-sayed-demands-wall-street-journal-retract-insane-statement-and-issue-apology/"
+    "s": "nypost.com",
+    "t": "El-Sayed dances to Mariah Carey, taps Santa in hopes of 'Trumpcare' Christmas miracle...",
+    "u": "https://nypost.com/2026/12/24/us-news/abdul-el-sayed-dances-to-mariah-carey-taps-santa-in-hopes-of-trumpcare-christmas-miracle/"
    },
    {
     "f": "Column 1",
@@ -176,13 +211,6 @@
     "s": "telegraph.co.uk",
     "t": "The map that shows Putin being lied to?",
     "u": "https://www.telegraph.co.uk/world-news/2026/12/24/vladimir-putin-map-lied-generals-ukraine-war-gains/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "dnyuz.com",
-    "t": "Dems vow to investigate STARLINK restrictions on Ukraine...",
-    "u": "https://dnyuz.com/2026/12/24/democrats-vow-to-investigate-elon-musk-and-spacex-over-restrictions-on-ukraines-wartime-use-of-starlink/"
    },
    {
     "f": "Column 1",
@@ -231,7 +259,21 @@
     "p": null,
     "s": "msn.com",
     "t": "12 anonymous execs predict events that will shake up sports and media...",
-    "u": "https://www.msn.com/en-us/money/general/12-anonymous-executives-predict-the-events-that-will-shake-up-sports-and-media-in-2027/ar-AA2kgM9z"
+    "u": "https://www.msn.com/en-us/money/general/ar-AA2kgM9z"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nypost.com",
+    "t": "Meet the victims of NYC's troubling transit murder spree...",
+    "u": "https://nypost.com/2026/12/24/us-news/hold-meet-the-victims-of-nycs-troubling-transit-murder-spree-a-hole-in-our-family/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nbcnews.com",
+    "t": "Woman charged after powder attacks on pregnant NETFLIX star, subway rider...",
+    "u": "https://www.nbcnews.com/news/rcna616309"
    },
    {
     "f": "Column 1",
@@ -243,9 +285,9 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "jpost.com",
-    "t": "Israel Police brace for nationwide protests against Eisenkot gov't...",
-    "u": "https://www.jpost.com/israel-news/article-919283"
+    "s": "ynetnews.com",
+    "t": "Roadblocks, racist chants as anti-govt protests sweep Israel...",
+    "u": "https://www.ynetnews.com/article/b12wnys11ml"
    },
    {
     "f": "Column 1",
@@ -278,6 +320,13 @@
    {
     "f": "Column 2",
     "p": null,
+    "s": "the-sun.com",
+    "t": "Jake Paul BRUTALLY KOD by French kickboxer; End of boxing career?",
+    "u": "https://www.the-sun.com/sport/17494407"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
     "s": "nytimes.com",
     "t": "Musk FWB With Huang...",
     "u": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html?unlocked_article_code=1.aVE.xfJN.xb-0qXw7h-1L&smid=url-share"
@@ -299,9 +348,23 @@
    {
     "f": "Column 2",
     "p": null,
-    "s": "theguardian.com",
-    "t": "Dutch ban META smart glasses over privacy...",
-    "u": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+    "s": "npr.org",
+    "t": "Night sky will change dramatically if SPACEX launches 1 million AI data centers...",
+    "u": "https://www.npr.org/nx-s1-6079809"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "telegraph.co.uk",
+    "t": "Electric JAGUAR explosion covers home in 'molten car'...",
+    "u": "https://www.telegraph.co.uk/news/2026/12/24/jaguar-harrogate-fire-e-car-i-pace/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "telegraph.co.uk",
+    "t": "Dutch court enforces world-first ban on Meta glasses...",
+    "u": "https://www.telegraph.co.uk/world-news/2026/12/24/privacy-netherlands-firewall-zuckerberg-pervert/"
    },
    {
     "f": "Column 2",
@@ -334,16 +397,23 @@
    {
     "f": "Column 2",
     "p": null,
-    "s": "nytimes.com",
-    "t": "Decades Apart, Dozens of 'Jane Does' Tell Same Frat Rape Stories...",
-    "u": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html?unlocked_article_code=1.aVE.xDdn.SNih52YQj9we&smid=url-share"
+    "s": "apnews.com",
+    "t": "Workers embrace 'loud working' as job security fears rise...",
+    "u": "https://apnews.com/154a6e21836976b7d95f3d47973bfde4"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "nypost.com",
-    "t": "Cartels recruiting college bros to push narcotics on campus...",
-    "u": "https://nypost.com/2026/12/23/us-news/cartels-are-recruiting-frat-boys-to-push-drugs-on-campus/"
+    "s": "dailymail.com",
+    "t": "68 deaths linked to organ-wrecking side effect of weight loss drugs...",
+    "u": "https://www.dailymail.com/health/article-16391759"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "Decades Apart, Dozens of 'Jane Does' Tell Same Frat Rape Stories...",
+    "u": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html?unlocked_article_code=1.aVE.xDdn.SNih52YQj9we&smid=url-share"
    },
    {
     "f": "Column 2",
@@ -379,8 +449,15 @@
     "s": "afp.com",
     "t": "Rio to introduce tourist tax in '27...",
     "u": "https://www.afp.com/en/rio-de-janeiro-introduce-tourist-tax-2027"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "france24.com",
+    "t": "SHOCK: Paris suburb in shock after man throws twin babies from third-floor apartment...",
+    "u": "https://www.france24.com/en/live-news/20261224-paris-suburb-in-shock-after-man-throws-twin-babies-from-third-floor-apartment"
    }
   ]
  },
- "fetched_at": "2026-12-24T19:49:16+00:00"
+ "fetched_at": "2026-12-24T23:56:31+00:00"
 }
