@@ -4,10 +4,24 @@
   "items": [
    {
     "f": "Top News",
-    "p": "2026-12-23T22:31:49+00:00",
+    "p": "2026-12-24T00:40:47+00:00",
+    "s": null,
+    "t": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+    "u": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-24T00:27:47+00:00",
     "s": null,
     "t": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
     "u": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-23T23:58:09+00:00",
+    "s": null,
+    "t": "Inside India newsletter: One of the world\u2019s biggest digital markets moves to curb social media, AI use by children",
+    "u": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html"
    },
    {
     "f": "Top News",
@@ -136,7 +150,7 @@
     "u": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-23T13:27:10+00:00",
     "s": null,
     "t": "SpaceX recovers Starship\u2019s booster and spacecraft for the first time in test flight",
@@ -185,14 +199,14 @@
     "u": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
    },
    {
-    "f": "Top News",
+    "f": "Politics",
     "p": "2026-12-23T07:17:30+00:00",
     "s": null,
     "t": "America's relationships and global order will be tested in 2027's electoral supercycle",
     "u": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html"
    },
    {
-    "f": "Economy",
+    "f": "Top News",
     "p": "2026-12-23T05:07:39+00:00",
     "s": null,
     "t": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
@@ -227,13 +241,6 @@
     "u": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html"
    },
    {
-    "f": "International",
-    "p": "2026-12-22T23:55:01+00:00",
-    "s": null,
-    "t": "Cramer's lightning round: Buy IBM",
-    "u": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html"
-   },
-   {
     "f": "Top News",
     "p": "2026-12-22T23:45:21+00:00",
     "s": null,
@@ -241,7 +248,7 @@
     "u": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html"
    },
    {
-    "f": "Top News",
+    "f": "Investing",
     "p": "2026-12-22T23:24:32+00:00",
     "s": null,
     "t": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
@@ -451,13 +458,6 @@
     "u": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html"
    },
    {
-    "f": "Tech",
-    "p": "2026-12-21T15:16:25+00:00",
-    "s": null,
-    "t": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
-    "u": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html"
-   },
-   {
     "f": "Investing",
     "p": "2026-12-21T15:09:00+00:00",
     "s": null,
@@ -486,7 +486,7 @@
     "u": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html"
    },
    {
-    "f": "Tech",
+    "f": "U.S.",
     "p": "2026-12-21T03:38:01+00:00",
     "s": null,
     "t": "Nvidia customer Megaspeed could face further action in Singapore",
@@ -1634,13 +1634,6 @@
     "u": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html"
    },
    {
-    "f": "Energy",
-    "p": "2026-12-09T20:26:38+00:00",
-    "s": null,
-    "t": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
-    "u": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html"
-   },
-   {
     "f": "Real Estate",
     "p": "2026-12-09T19:41:29+00:00",
     "s": null,
@@ -2762,5 +2755,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-23T22:38:35+00:00"
+ "fetched_at": "2026-12-24T05:10:39+00:00"
 }
