@@ -4,6 +4,13 @@
   "items": [
    {
     "f": "Top News",
+    "p": "2026-12-25T12:00:01+00:00",
+    "s": null,
+    "t": "AI is accelerating cyberattacks. The playbook looks familiar",
+    "u": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
+   },
+   {
+    "f": "Top News",
     "p": "2026-12-25T02:26:05+00:00",
     "s": null,
     "t": "Copper faces a $332 billion mining investment gap even as prices slide",
@@ -150,13 +157,6 @@
     "u": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html"
    },
    {
-    "f": "International",
-    "p": "2026-12-23T21:10:57+00:00",
-    "s": null,
-    "t": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
-    "u": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
-   },
-   {
     "f": "Top News",
     "p": "2026-12-23T21:02:02+00:00",
     "s": null,
@@ -171,7 +171,7 @@
     "u": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
    },
    {
-    "f": "Tech",
+    "f": "Top News",
     "p": "2026-12-23T16:40:33+00:00",
     "s": null,
     "t": "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
@@ -218,13 +218,6 @@
     "s": null,
     "t": "Republicans are losing faith in the economy under Trump, surveys show",
     "u": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-23T14:34:02+00:00",
-    "s": null,
-    "t": "OpenAI\u2019s poetry-writing agents just proved that bots aren\u2019t superior to us in this small way",
-    "u": "https://www.cnbc.com/make-it/2026/12/23/openai-ai-agents-virtual-wedding-procrastination.html"
    },
    {
     "f": "Top News",
@@ -367,13 +360,6 @@
     "u": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html"
    },
    {
-    "f": "Top News",
-    "p": "2026-12-22T18:18:48+00:00",
-    "s": null,
-    "t": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
-    "u": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html"
-   },
-   {
     "f": "Tech",
     "p": "2026-12-22T17:52:32+00:00",
     "s": null,
@@ -477,13 +463,6 @@
     "s": null,
     "t": "Jim Cramer breaks down the catalysts behind Wall Street\u2019s remarkable turnaround",
     "u": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-12-21T22:51:35+00:00",
-    "s": null,
-    "t": "Anthropic and OpenAI announce new models as safety debate intensifies",
-    "u": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
    },
    {
     "f": "Business",
@@ -2762,5 +2741,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-25T05:18:56+00:00"
+ "fetched_at": "2026-12-25T13:12:11+00:00"
 }

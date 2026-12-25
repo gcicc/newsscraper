@@ -3,6 +3,97 @@
   "failed_feeds": {},
   "items": [
    {
+    "f": "U.S.",
+    "p": "2026-12-25T13:07:55+00:00",
+    "s": null,
+    "t": "Christmas porch pirate suspect arrested, Florida police recover more than 70 packages in time for holiday",
+    "u": "https://www.foxnews.com/us/christmas-porch-pirate-suspect-arrested-florida-police-recover-70-packages-holiday"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-25T12:28:33+00:00",
+    "s": null,
+    "t": "Android phones can now share photos with a simple tap",
+    "u": "https://www.foxnews.com/tech/android-phones-share-photos-simple-tap"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-25T12:00:59+00:00",
+    "s": null,
+    "t": "4 unexpected blue zones reveal simple daily habits for living longer, healthier lives",
+    "u": "https://www.foxnews.com/health/4-unexpected-blue-zones-reveal-simple-daily-habits-living-longer-healthier-lives"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-25T12:00:59+00:00",
+    "s": null,
+    "t": "Caleb Williams and the Bears at home make Chicago the smart NFL Christmas Day pick over Green Bay",
+    "u": "https://www.foxnews.com/outkick-betting/caleb-williams-bears-home-make-chicago-smart-nfl-christmas-day-pick-over-green-bay"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-25T12:00:18+00:00",
+    "s": null,
+    "t": "Pentagon's biggest 2026 UFO file releases: From silent black triangles to glowing orbs",
+    "u": "https://www.foxnews.com/us/pentagons-biggest-2026-ufo-file-releases-silent-black-triangles-glowing-orbs"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-25T11:43:40+00:00",
+    "s": null,
+    "t": "Pope urges world to 'wake up' amid humanitarian crises and tech advances in Christmas address",
+    "u": "https://www.foxnews.com/faith-values/pope-urges-world-wake-up-amid-humanitarian-crises-tech-advances-christmas-address"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-25T11:00:59+00:00",
+    "s": null,
+    "t": "Forgotten Christmas dishes that deserve a seat at your holiday table",
+    "u": "https://www.foxnews.com/food-drink/forgotten-christmas-dishes-once-graced-american-holiday-dinner-tables"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-25T11:00:56+00:00",
+    "s": null,
+    "t": "Fox News Digital's News Quiz: December 25, 2026",
+    "u": "https://www.foxnews.com/lifestyle/news-quiz-december-25-2026"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-25T11:00:16+00:00",
+    "s": null,
+    "t": "Trump\u2019s weed push dealt blow in legal fight led by his former impeachment lawyer",
+    "u": "https://www.foxnews.com/politics/trumps-weed-push-dealt-blow-legal-fight-led-his-former-impeachment-lawyer"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-25T11:00:15+00:00",
+    "s": null,
+    "t": "MICHAEL RUIZ: JonBen\u00e9t Ramsey\u2019s \u2018Santa Bill\u2019 was an \u2018interesting suspect,\u2019 investigator says",
+    "u": "https://www.foxnews.com/us/michael-ruiz-jonbenet-ramsey-santa-bill-interesting-suspect-investigator-says"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-25T10:00:46+00:00",
+    "s": null,
+    "t": "My Christmas wish is for my husband to be freed from the nightmare of Chinese prison",
+    "u": "https://www.foxnews.com/opinion/christmas-wish-husband-freed-nightmare-chinese-prison"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-25T10:00:42+00:00",
+    "s": null,
+    "t": "The true spirit of Christmas shouldn\u2019t just guide us during holiday season",
+    "u": "https://www.foxnews.com/opinion/true-spirit-christmas-shouldnt-just-guide-us-during-holiday-season"
+   },
+   {
+    "f": "Latest",
+    "p": "2026-12-25T06:21:08+00:00",
+    "s": null,
+    "t": "Clint Eastwood's son breaks silence following legendary actor's death",
+    "u": "https://www.foxnews.com/entertainment/scott-eastwood-breaks-silence-clint-eastwood-death"
+   },
+   {
     "f": "Latest",
     "p": "2026-12-25T04:46:18+00:00",
     "s": null,
@@ -94,84 +185,49 @@
     "u": "https://www.foxnews.com/media/trump-trying-draw-democrats-impeaching-him-early-house-democrat-warns"
    },
    {
-    "f": "Latest",
+    "f": "World",
     "p": "2026-12-24T23:59:05+00:00",
     "s": null,
     "t": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
     "u": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave"
    },
    {
-    "f": "Latest",
+    "f": "Politics",
     "p": "2026-12-24T23:39:27+00:00",
     "s": null,
     "t": "The Hitchhiker\u2019s Guide to the stalled defense bill and why Congress can\u2019t be recalled to pass it",
     "u": "https://www.foxnews.com/politics/hitchhikers-guide-stalled-defense-bill-why-congress-cant-be-recalled-pass-it"
    },
    {
-    "f": "Latest",
-    "p": "2026-12-24T23:32:37+00:00",
-    "s": null,
-    "t": "Jake Paul suffers second straight sixth-round loss in shocking Christmas Eve knockout",
-    "u": "https://www.foxnews.com/outkick-sports/jake-paul-suffers-second-straight-sixth-round-loss-shocking-christmas-eve-knockout"
-   },
-   {
-    "f": "Latest",
-    "p": "2026-12-24T23:02:22+00:00",
-    "s": null,
-    "t": "Major League Baseball commissioner Rob Manfred admits they don't care about 'results' of World Series",
-    "u": "https://www.foxnews.com/outkick-sports/major-league-baseball-commissioner-rob-manfred-admits-they-dont-care-results-world-series"
-   },
-   {
-    "f": "Latest",
+    "f": "World",
     "p": "2026-12-24T22:04:48+00:00",
     "s": null,
     "t": "Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament standoff",
     "u": "https://www.foxnews.com/world/beirut-replaces-burned-christmas-tree-hezbollah-pauses-protests-disarmament-standoff"
    },
    {
-    "f": "Latest",
+    "f": "Media",
     "p": "2026-12-24T22:00:27+00:00",
     "s": null,
     "t": "DSA gains control of \u2018media capital of the world\u2019 as former Dem city council candidate warns of a \u2018coup\u2019",
     "u": "https://www.foxnews.com/media/dsa-gains-control-media-capital-world-former-dem-city-council-candidate-warns-coup"
    },
    {
-    "f": "Latest",
-    "p": "2026-12-24T21:52:01+00:00",
-    "s": null,
-    "t": "Former Chiefs receiver Bobby Sippio headed to jury trial over Florida bass fishing violation",
-    "u": "https://www.foxnews.com/outkick-sports/former-chiefs-receiver-bobby-sippio-headed-jury-trial-florida-bass-fishing-violation"
-   },
-   {
-    "f": "Latest",
+    "f": "U.S.",
     "p": "2026-12-24T20:28:08+00:00",
     "s": null,
     "t": "Man in full Santa suit arrested for suspected DUI after snowy two-car crash in Washington",
     "u": "https://www.foxnews.com/us/man-full-santa-suit-arrested-suspected-dui-snowy-two-car-crash-washington"
    },
    {
-    "f": "Latest",
+    "f": "Travel",
     "p": "2026-12-24T20:24:43+00:00",
     "s": null,
     "t": "Major city slaps short-stay cruise passengers with steep new tax hike",
     "u": "https://www.foxnews.com/travel/major-european-hot-spot-slaps-short-stay-cruise-passengers-steep-new-tax-hike"
    },
    {
-    "f": "Latest",
-    "p": "2026-12-24T20:17:07+00:00",
-    "s": null,
-    "t": "Aaron Rodgers spends Christmas week with family in Tennessee while Steelers crash out during playoff chase",
-    "u": "https://www.foxnews.com/outkick-sports/aaron-rodgers-spends-christmas-week-family-tennessee-steelers-crash-playoff-chase"
-   },
-   {
-    "f": "Latest",
-    "p": "2026-12-24T19:17:56+00:00",
-    "s": null,
-    "t": "Former combat soldier working for Colorado defense contractor left shaken by Bigfoot sighting",
-    "u": "https://www.foxnews.com/outkick-sports/former-combat-soldier-working-colorado-defense-contractor-left-shaken-bigfoot-sighting"
-   },
-   {
-    "f": "Latest",
+    "f": "World",
     "p": "2026-12-24T19:10:39+00:00",
     "s": null,
     "t": "UK city council tells Christmas markets not to be too Christian: report",
@@ -836,20 +892,6 @@
     "u": "https://www.foxnews.com/us/florida-daycare-owners-charged-baby-killed-racoon-state-discloses-extent-injuries"
    },
    {
-    "f": "U.S.",
-    "p": "2026-12-23T12:22:49+00:00",
-    "s": null,
-    "t": "Hollywood legend Clint Eastwood dead at 96 and more top headlines",
-    "u": "https://www.foxnews.com/us/hollywood-legend-clint-eastwood-more-top-headlines"
-   },
-   {
-    "f": "U.S.",
-    "p": "2026-12-23T12:00:57+00:00",
-    "s": null,
-    "t": "Luigi Mangione\u2019s prison placement recommendation part of \u2018sweetheart deal,\u2019 former NYPD inspector says",
-    "u": "https://www.foxnews.com/us/luigi-mangione-prison-placement-recommendation-sweetheart-deal-former-nypd-inspector"
-   },
-   {
     "f": "Opinion",
     "p": "2026-12-23T12:00:26+00:00",
     "s": null,
@@ -904,20 +946,6 @@
     "s": null,
     "t": "Schumer's retirement sparks debate over AOC's influence as Dems acknowledge 'appetite for change'",
     "u": "https://www.foxnews.com/politics/schumers-retirement-sparks-debate-over-aocs-influence-dems-acknowledge-appetite-change"
-   },
-   {
-    "f": "U.S.",
-    "p": "2026-12-23T11:00:27+00:00",
-    "s": null,
-    "t": "Mom called 'wolf in sheep's clothing' for burning husband, running him over as sons turn, daughters defend",
-    "u": "https://www.foxnews.com/us/mom-called-wolf-sheeps-clothing-burning-husband-running-him-over-sons-turn-daughters-defend"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-12-23T11:00:18+00:00",
-    "s": null,
-    "t": "Anti-Trump union boss sentenced to prison for stealing nearly $1M in union funds to bankroll swanky lifestyle",
-    "u": "https://www.foxnews.com/politics/anti-trump-union-boss-sentenced-prison-stealing-nearly-1m-union-funds-bankroll-swanky-lifestyle"
    },
    {
     "f": "Opinion",
@@ -1319,13 +1347,6 @@
     "u": "https://www.foxnews.com/tech/how-turn-holiday-photos-movie-minutes"
    },
    {
-    "f": "Entertainment",
-    "p": "2026-12-21T13:44:50+00:00",
-    "s": null,
-    "t": "'Aliens' Actor Lance Henriksen Dead at 86",
-    "u": "https://www.foxnews.com/entertainment/lance-henriksen-dead"
-   },
-   {
     "f": "Travel",
     "p": "2026-12-21T13:00:26+00:00",
     "s": null,
@@ -1403,13 +1424,6 @@
     "u": "https://www.foxnews.com/opinion/young-americans-right-frustrated-socialism-isnt-answer"
    },
    {
-    "f": "Opinion",
-    "p": "2026-12-20T13:00:14+00:00",
-    "s": null,
-    "t": "What a Nigerian baby with 23 names taught me about the name we celebrate at Christmas",
-    "u": "https://www.foxnews.com/opinion/nigerian-baby-23-names-taught-me-name-we-celebrate-christmas"
-   },
-   {
     "f": "Health",
     "p": "2026-12-20T13:00:00+00:00",
     "s": null,
@@ -1478,13 +1492,6 @@
     "s": null,
     "t": "That harmless-looking alert could be a sign of identity theft",
     "u": "https://www.foxnews.com/tech/harmless-looking-alert-could-be-sign-identity-theft"
-   },
-   {
-    "f": "Opinion",
-    "p": "2026-12-19T13:50:18+00:00",
-    "s": null,
-    "t": "This Christmas, give more than a few dollars; give a few minutes",
-    "u": "https://www.foxnews.com/opinion/christmas-give-more-than-few-dollars-give-few-minutes"
    },
    {
     "f": "Health",
@@ -1767,20 +1774,6 @@
     "u": "https://www.foxnews.com/health/new-blood-test-catch-deadly-cancer-before-too-late-researchers-say"
    },
    {
-    "f": "Health",
-    "p": "2026-12-14T23:41:06+00:00",
-    "s": null,
-    "t": "Popular weight-loss medication could offer relief for millions with chronic illness",
-    "u": "https://www.foxnews.com/health/popular-weight-loss-medication-offer-relief-millions-chronic-illness"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-12-14T20:30:50+00:00",
-    "s": null,
-    "t": "Could new tech put an end to used car scams?",
-    "u": "https://www.foxnews.com/tech/new-tech-end-used-car-scams"
-   },
-   {
     "f": "Sports",
     "p": "2026-12-13T13:01:42+00:00",
     "s": null,
@@ -1998,13 +1991,6 @@
     "u": "https://www.foxnews.com/sports/how-to-watch-packers-vs-saints-tv-channel-live-stream-time-dec-6-2026"
    },
    {
-    "f": "Lifestyle",
-    "p": "2026-12-06T12:00:20+00:00",
-    "s": null,
-    "t": "California citrus quarantine grows as 'destructive' disease discovered in new area",
-    "u": "https://www.foxnews.com/lifestyle/california-citrus-quarantine-grows-destructive-disease-discovered-new-area"
-   },
-   {
     "f": "Sports",
     "p": "2026-12-05T17:24:32+00:00",
     "s": null,
@@ -2202,5 +2188,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-25T05:18:54+00:00"
+ "fetched_at": "2026-12-25T13:12:09+00:00"
 }
