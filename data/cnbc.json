@@ -4,7 +4,21 @@
   "items": [
    {
     "f": "Top News",
-    "p": "2026-12-24T23:09:22+00:00",
+    "p": "2026-12-25T02:26:05+00:00",
+    "s": null,
+    "t": "Copper faces a $332 billion mining investment gap even as prices slide",
+    "u": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html"
+   },
+   {
+    "f": "Tech",
+    "p": "2026-12-25T01:00:01+00:00",
+    "s": null,
+    "t": "Tech CEO\u2019s top interview tip: Be ready to explain how you caught AI mistakes",
+    "u": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-25T00:22:25+00:00",
     "s": null,
     "t": "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
     "u": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
@@ -290,7 +304,7 @@
     "u": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html"
    },
    {
-    "f": "Top News",
+    "f": "Politics",
     "p": "2026-12-23T03:11:07+00:00",
     "s": null,
     "t": "Trump says 'no immediate plan' for new military action against Iran",
@@ -374,7 +388,7 @@
     "u": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html"
    },
    {
-    "f": "Tech",
+    "f": "Politics",
     "p": "2026-12-22T17:04:39+00:00",
     "s": null,
     "t": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
@@ -2748,5 +2762,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-24T23:56:34+00:00"
+ "fetched_at": "2026-12-25T05:18:56+00:00"
 }
