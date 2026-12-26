@@ -257,6 +257,13 @@
    {
     "f": "Column 2",
     "p": null,
+    "s": "archive.ph",
+    "t": "NFL's gay secret laid bare: Closeted stars reveal affairs with rivals...",
+    "u": "https://archive.ph/f7VFI"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
     "s": "theatlantic.com",
     "t": "Rise of Uncs: 49ERS Have League's Oldest Roster and Best Record...",
     "u": "https://www.theatlantic.com/culture/2026/12/49ers-uncs-age/689959/"
@@ -265,7 +272,7 @@
     "f": "Column 2",
     "p": null,
     "s": "wsj.com",
-    "t": "BILLS HEATING UP: All Coming Together for NFL's Most Tortured Team...",
+    "t": "BILLS HEATING UP: All Coming Together for Most Tortured Team...",
     "u": "https://www.wsj.com/sports/football/buffalo-bills-josh-allen-denver-broncos-b2a62508"
    },
    {
@@ -305,5 +312,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-26T18:39:21+00:00"
+ "fetched_at": "2026-12-26T23:25:53+00:00"
 }
