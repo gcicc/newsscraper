@@ -5,72 +5,86 @@
    {
     "f": "Top left",
     "p": null,
-    "s": "yahoo.com",
-    "t": "Pope Leo sounds alarm about AI in Christmas sermon...",
-    "u": "https://www.yahoo.com/news/articles/pope-leo-sounds-alarm-ai-094333531.html"
-   },
-   {
-    "f": "Top left",
-    "p": null,
-    "s": "yahoo.com",
-    "t": "Appeals for unity in 'complicated' world...",
-    "u": "https://www.yahoo.com/news/world/articles/pope-leo-christmas-eve-appeals-215237214.html"
-   },
-   {
-    "f": "Top left",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "'Rediscover the Meaning of Life'...",
-    "u": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html?unlocked_article_code=1.alE.AvIj.3U3qALq8vgOQ&smid=url-share"
-   },
-   {
-    "f": "Top left",
-    "p": null,
-    "s": "theatlantic.com",
-    "t": "Christianity Becoming Minority Religion...",
-    "u": "https://www.theatlantic.com/ideas/2026/12/christianity-minority-religion/689896/"
-   },
-   {
-    "f": "Top left",
-    "p": null,
-    "s": "nypost.com",
-    "t": "Historic NYC church swapping midnight Mass for ancient ritual with pagan roots...",
-    "u": "https://nypost.com/2026/12/24/lifestyle/historic-nyc-church-swapping-traditional-christmas-eve-midnight-mass-for-ancient-ritual-with-pagan-roots/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "nypost.com",
-    "t": "TRUMP WARMONGER CHRISTMAS",
-    "u": "https://nypost.com/2026/12/24/us-news/trump-issues-chilling-christmas-eve-warning-to-iran/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "dw.com",
-    "t": "WARNS CUBA DAYS NUMBERED",
-    "u": "https://www.dw.com/en/trump-doesnt-rule-out-us-military-action-against-cuba/a-80293716"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "telegraph.co.uk",
-    "t": "MARINES STAGE IN GITMO",
-    "u": "https://www.telegraph.co.uk/world-news/2026/12/25/how-trump-could-topple-cuban-regime/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "apnews.com",
-    "t": "King Charles Christmas speech calls for compassion in an age of rapid tech advances...",
-    "u": "https://apnews.com/article/king-charles-iii-christmas-day-message-b9576709185a5586c7fa3889ef4d4f89"
+    "s": "axios.com",
+    "t": "Americans arming up for uncertain 2027... Gun sales surge...",
+    "u": "https://www.axios.com/2026/12/26/gun-sales-midterms-ai-2027"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "yahoo.com",
-    "t": "Cuba on edge as rumors of potential US military action rattle island...",
-    "u": "https://www.yahoo.com/news/articles/cuba-edge-rumors-potential-u-120206646.html"
+    "t": "US WARSHIP OFF CUBA",
+    "u": "https://www.yahoo.com/news/articles/us-warship-spotted-off-cuba-011416091.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "yahoo.com",
+    "t": "AIR FORCE TANKERS LAND IN FLORIDA",
+    "u": "https://www.yahoo.com/news/us/articles/air-force-tankers-descend-florida-103401700.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "yahoo.com",
+    "t": "Trump's Mar-a-Lago Sideshow Sets Off Republican Alarm Bells...",
+    "u": "https://www.yahoo.com/news/politics/articles/trump-mar-lago-sideshow-sets-013841183.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "irishstar.com",
+    "t": "Opulent ballrooms and lavish parties...",
+    "u": "https://www.irishstar.com/news/us-news/gallery/donald-trumps-mar-lago-stay-38013958"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "rawstory.com",
+    "t": "Barron kept off-limits to guests by fearful Melania...",
+    "u": "https://www.rawstory.com/barron-trump-mar-a-lago/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "yahoo.com",
+    "t": "The Don's Epstein Nightmare Deepens With 'Cover-Up' Claim...",
+    "u": "https://www.yahoo.com/news/politics/articles/trump-epstein-nightmare-deepens-cover-224343367.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "dailymail.com",
+    "t": "Iran Threatens To Turn AI Infrastructure Into Ashes if Attacked...",
+    "u": "https://www.dailymail.com/news/us-politics/article-16394527/Iran-threatens-destroy-US-artificial-intelligence-centers.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "aljazeera.com",
+    "t": "Iraq militia warns residents near US embassy to move away...",
+    "u": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "washingtonpost.com",
+    "t": "Russian missile was flying toward arms depot in Finland...",
+    "u": "https://www.washingtonpost.com/world/2026/12/26/apparent-russian-missile-was-flying-toward-arms-depot-finland-military-says/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "washingtonpost.com",
+    "t": "Hobbyist unlocks mysteries of 'Doomsday Radio'...",
+    "u": "https://www.washingtonpost.com/world/2026/12/26/hobbyist-says-he-has-unlocked-mysteries-russias-doomsday-radio/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "wsj.com",
+    "t": "Cuba Bracing for Strike With Sirens and Drills...",
+    "u": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346"
    },
    {
     "f": "Main splash",
@@ -90,29 +104,15 @@
     "f": "Main splash",
     "p": null,
     "s": "coralsprings.com",
-    "t": "South Florida Braces For Cuba Retaliation...",
+    "t": "South Florida Fears Retaliation...",
     "u": "https://coralsprings.com/military-action-against-cuba-south-florida/"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "telegraph.co.uk",
-    "t": "MILEI: USA will help Argentina take Falklands...",
-    "u": "https://www.telegraph.co.uk/world-news/2026/12/24/javier-milei-trump-will-help-argentina-take-falklands/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "Rubio Donors See '28 Opening as JD Struggles...",
-    "u": "https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html?unlocked_article_code=1.aVE.Morg.989ypFSuys_S&smid=url-share"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "yahoo.com",
-    "t": "Leaks Secret Warning Over Next Nightmare...",
-    "u": "https://www.yahoo.com/news/politics/articles/rubio-secret-warning-over-trump-164712120.html"
+    "s": "washingtonpost.com",
+    "t": "Hegseth touted recruiting boom. Paying everyone proving difficult...",
+    "u": "https://www.washingtonpost.com/national-security/2026/12/28/hegseth-touted-recruiting-boom-paying-everyone-is-proving-difficult/"
    },
    {
     "f": "Main splash",
@@ -131,51 +131,72 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "yahoo.com",
-    "t": "Mar-a-Lago gathering erupts into clash between Cabinet officials... 'I will destroy you'...",
-    "u": "https://www.yahoo.com/news/politics/articles/destroy-ratcliffe-confronts-pulte-mar-211025945.html"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "apnews.com",
-    "t": "In Thailand, reggae finds harmony with Buddhist themes for unique music fusion...",
-    "u": "https://apnews.com/article/thailand-reggae-buddhism-music-jamaica-bob-marley-146cfe8cce36388fe8661d51ae3975d7"
+    "s": "theguardian.com",
+    "t": "Texas Muslims on edge after mosque attacks and Islamophobic threats...",
+    "u": "https://www.theguardian.com/us-news/2026/dec/26/texas-muslims-islamphobia"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "observer.com",
-    "t": "NYC CHEFS CONFESS: 36 torched ducks, a cleaver-wielding kid and a chicken in a tux...",
+    "t": "NYC CHEFS CONFESS: 36 torched ducks, cleaver-wielding kid and chicken in tux...",
     "u": "https://observer.com/list/eric-ripert-burned-36-ducks-top-chefs-share-epic-kitchen-fails/"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "observer.com",
-    "t": "Top Restaurateurs on the Wildest Requests...",
+    "t": "Top Restaurateurs on Wildest Requests...",
     "u": "https://observer.com/list/tis-the-season-top-restaurateurs-on-outrageous-guests/"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "nytimes.com",
-    "t": "Clint Eastwood Found Paradise in Town Far From Hollywood...",
-    "u": "https://www.nytimes.com/2026/12/23/us/clint-eastwood-carmel-california.html?unlocked_article_code=1.aVE.Bv7z.sHjBYdvpTogv&smid=url-share"
+    "s": "wsj.com",
+    "t": "Corporate America Keeps Raising Prices and Customers Paying...",
+    "u": "https://www.wsj.com/business/corporate-america-keeps-raising-pricesand-customers-are-paying-e4816587"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "yahoo.com",
-    "t": "The quiet cowboy: Carmel remembers icon...",
-    "u": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/quiet-cowboy-carmel-remembers-clint-020406026.html"
+    "t": "Brazil's Lula to return to Davos after 20 years, push for multilateralism...",
+    "u": "https://www.yahoo.com/news/articles/brazils-lula-return-davos-20-172801673.html"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "As Vance Makes Populist Push, Old-School Republicans Seek Different Path...",
+    "u": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html?unlocked_article_code=1.a1E.TISM.zd66i9I-3ctg&smid=url-share"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "showbiz411.com",
+    "t": "RAVE REVIEWS FOR 'MR. IRRELEVANT'...",
+    "u": "https://www.showbiz411.com/2026/12/26/review-very-relevant-mr-irrelevant-gets-a-cinemascore-rave-reviews-on-rotten-tomatoes-with-a-super-david-corenswet"
    },
    {
     "f": "Column 1",
     "p": null,
     "s": "yahoo.com",
-    "t": "Cinema Revival: 2026 Was Box Office's Best Year Of The Decade...",
+    "t": "Cinema Revival: 2026 Was Box Office's Best Year Of Decade...",
     "u": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/cinema-revival-2026-box-offices-015556318.html"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "wsj.com",
+    "t": "NKorea Hackers Used American AI to Steal Faces, Files, Crypto...",
+    "u": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "wsj.com",
+    "t": "Big Tech's Worst Nightmare Is Lawyer From New Mexico?",
+    "u": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb"
    },
    {
     "f": "Column 1",
@@ -194,207 +215,95 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "telegraph.co.uk",
-    "t": "Warmest Christmas morning on record in London...",
-    "u": "https://www.telegraph.co.uk/news/2026/12/25/mildest-christmas-day-morning-on-record/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "barrons.com",
-    "t": "Sydney Shivers Through Coldest In Years!",
-    "u": "https://www.barrons.com/news/australia-s-sydney-shivers-through-coldest-christmas-in-years-401f4da7"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "barrons.com",
-    "t": "El Nino Rains Push Paraguay River To Record High As Deaths Mount...",
-    "u": "https://www.barrons.com/news/el-nino-rains-push-paraguay-river-to-record-high-as-storm-deaths-mount-ffe2f151"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "cowboystatedaily.com",
-    "t": "Train Plows Into Elk Herd In Idaho, Killing 16; Locals Allowed To Keep The Meat...",
-    "u": "https://cowboystatedaily.com/2026/12/24/locals-allowed-to-salvage-meat-after-train-kills-16-elk-near-small-idaho-town/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "telegraph.co.uk",
-    "t": "The map that shows Putin being lied to?",
-    "u": "https://www.telegraph.co.uk/world-news/2026/12/24/vladimir-putin-map-lied-generals-ukraine-war-gains/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "telegraph.co.uk",
-    "t": "Soldiers allowed to shoot down any drone near bases for first time...",
-    "u": "https://www.telegraph.co.uk/news/2026/12/24/soldiers-allowed-to-shoot-down-drones-near-bases-first-time/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "telegraph.co.uk",
-    "t": "Finland's president says object shot down in Finland was a Russian cruise missile...",
-    "u": "https://www.telegraph.co.uk/world-news/2026/12/25/russian-cruise-missile-shot-down-over-finland-president/"
+    "s": "theatlantic.com",
+    "t": "MAG: The Most Outrageous Member of Congress Hasn't Even Been Sworn In Yet...",
+    "u": "https://www.theatlantic.com/politics/2026/12/anthony-constantino-republican-congress/689968/"
    },
    {
     "f": "Column 1",
     "p": null,
     "s": "wsj.com",
-    "t": "AMAZON Made One of Year's Buzziest Movies -- Then Refused to Release It...",
-    "u": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672"
+    "t": "29-Year-Old Socialist Shook Colorado Politics. Now She Has to Govern...",
+    "u": "https://www.wsj.com/politics/elections/a-29-year-old-democratic-socialist-shook-colorado-politics-now-she-has-to-govern-aec88e19"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "youtube.com",
-    "t": "'ARTIFICIAL' trailer...",
-    "u": "https://www.youtube.com/watch?v=ufeJbTNq-BI"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "yahoo.com",
-    "t": "Garfield delivers villain of the year...",
-    "u": "https://www.yahoo.com/entertainment/movies/articles/two-time-oscar-nominee-win-140000089.html"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "themirror.com",
-    "t": "Sam Altman shares five-point plan to stop AI taking over world...",
-    "u": "https://www.themirror.com/news/us-news/sam-altman-ai-warning-steps-2141941"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "msn.com",
-    "t": "12 anonymous execs predict events that will shake up sports and media...",
-    "u": "https://www.msn.com/en-us/money/general/ar-AA2kgM9z"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "nypost.com",
-    "t": "Meet the victims of NYC's troubling transit murder spree...",
-    "u": "https://nypost.com/2026/12/24/us-news/hold-meet-the-victims-of-nycs-troubling-transit-murder-spree-a-hole-in-our-family/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "nbcnews.com",
-    "t": "Woman charged after powder attacks on pregnant NETFLIX star, subway rider...",
-    "u": "https://www.nbcnews.com/news/rcna616309"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "ynetnews.com",
-    "t": "Roadblocks, racist chants as anti-govt protests sweep Israel...",
-    "u": "https://www.ynetnews.com/article/b12wnys11ml"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "afp.com",
-    "t": "Bethlehem celebrates Christmas with hopes for post-war turnaround...",
-    "u": "https://www.afp.com/en/bethlehem-celebrates-christmas-hopes-post-war-turnaround"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "dailymail.com",
-    "t": "UPDATE: Suit alleges AMEX CEO said 'all Jews cheap,' Indian people 'dot heads'...",
-    "u": "https://www.dailymail.com/news/article-16392995/"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "the-sun.com",
-    "t": "Jake Paul BRUTALLY KOD by French kickboxer; End of boxing career?",
-    "u": "https://www.the-sun.com/sport/17494407"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "Musk FWB With Huang...",
-    "u": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html?unlocked_article_code=1.aVE.xfJN.xb-0qXw7h-1L&smid=url-share"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "Singapore First Country to Bring Criminal Charges Against MEGASPEED...",
-    "u": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html?unlocked_article_code=1.aVE.4dCz.gJ4OoT2MNw4u&smid=url-share"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "archive.is",
-    "t": "Is this the end for NVIDIA in China?",
-    "u": "https://archive.is/qOKqH"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "npr.org",
-    "t": "Night sky will change dramatically if SPACEX launches 1 million AI data centers...",
-    "u": "https://www.npr.org/nx-s1-6079809"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "telegraph.co.uk",
-    "t": "Electric JAGUAR explosion covers home in 'molten car'...",
-    "u": "https://www.telegraph.co.uk/news/2026/12/24/jaguar-harrogate-fire-e-car-i-pace/"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "apnews.com",
-    "t": "Workers embrace 'loud working' as job security fears rise...",
-    "u": "https://apnews.com/154a6e21836976b7d95f3d47973bfde4"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "dailymail.com",
-    "t": "68 deaths linked to organ-wrecking side effect of weight loss drugs...",
-    "u": "https://www.dailymail.com/health/article-16391759"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "Decades Apart, Dozens of 'Jane Does' Tell Same Frat Rape Stories...",
-    "u": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html?unlocked_article_code=1.aVE.xDdn.SNih52YQj9we&smid=url-share"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "washingtonpost.com",
-    "t": "The best advice from doctors and researchers who study sleep...",
-    "u": "https://www.washingtonpost.com/wellness/2026/12/24/best-advice-doctors-researchers-who-study-sleep/"
+    "s": "wsj.com",
+    "t": "Thanks to Multitasking, We Now Live 32-Hour Day. Our Brains Are Exhausted...",
+    "u": "https://www.wsj.com/tech/ai/digital-multitasking-32-hour-day-burnout-109462a8"
    },
    {
     "f": "Column 2",
     "p": null,
     "s": "studyfinds.com",
-    "t": "Step Count Obsession Ruining Mental Health? 'Guilt, Pressure, Frustration'...",
-    "u": "https://studyfinds.com/fitbit-step-goals-guilt/"
+    "t": "SURVEY: Was 2026 A Good Year? Americans Give It A C+...",
+    "u": "https://studyfinds.com/was-2026-a-good-year-americans-grade/"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "afp.com",
-    "t": "Rio to introduce tourist tax in '27...",
-    "u": "https://www.afp.com/en/rio-de-janeiro-introduce-tourist-tax-2027"
+    "s": "cnbc.com",
+    "t": "Weight-loss pills to AI hacks: 10 wild scenarios for '27...",
+    "u": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "Soft-Spoken Actor Embraces His Inner Bad Guy... 'MOBLAND' Villain Johnny Flynn...",
+    "u": "https://www.nytimes.com/2026/12/26/style/johnny-flynn-mobland-harry-potter-actor-villain.html?unlocked_article_code=1.a1E.b4Zc.djeZjkB6jWfu&smid=url-share"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "theatlantic.com",
+    "t": "Rise of Uncs: 49ERS Have League's Oldest Roster and Best Record...",
+    "u": "https://www.theatlantic.com/culture/2026/12/49ers-uncs-age/689959/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "wsj.com",
+    "t": "BILLS HEATING UP: All Coming Together for NFL's Most Tortured Team...",
+    "u": "https://www.wsj.com/sports/football/buffalo-bills-josh-allen-denver-broncos-b2a62508"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "wsj.com",
+    "t": "Rich Retirees Flooding This Florida Town and Pricing Out Workers...",
+    "u": "https://www.wsj.com/economy/housing/rich-retirees-are-flooding-this-florida-townand-pricing-out-workers-cdc0def0"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "theguardian.com",
+    "t": "Effects of 'Godzilla' El Nino could revive interest in climate crisis, experts say...",
+    "u": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "yahoo.com",
+    "t": "Paraguay evacuates town of 7,500 amid floods...",
+    "u": "https://www.yahoo.com/news/weather-news/articles/paraguay-evacuates-town-7-500-143259775.html"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "Christians Have Lived in Gaza for 2,000 Years. They Wonder How Much Longer...",
+    "u": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html?unlocked_article_code=1.a1E.wC1E.XZWZ2pEhiwHD&smid=url-share"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "Thousands Set to Heed Netanyahu Call for New Antigovernment Rally in Israel...",
+    "u": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html?unlocked_article_code=1.a1E.MCRB.kktYI50LAjG4&smid=url-share"
    }
   ]
  },
- "fetched_at": "2026-12-26T12:34:27+00:00"
+ "fetched_at": "2026-12-26T18:39:21+00:00"
 }

@@ -4,6 +4,27 @@
   "items": [
    {
     "f": "Top News",
+    "p": "2026-12-26T17:15:53+00:00",
+    "s": null,
+    "t": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+    "u": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-26T14:06:01+00:00",
+    "s": null,
+    "t": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
+    "u": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-26T13:52:10+00:00",
+    "s": null,
+    "t": "Buffett's children remain in control at Berkshire... for now",
+    "u": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html"
+   },
+   {
+    "f": "Top News",
     "p": "2026-12-26T06:00:01+00:00",
     "s": null,
     "t": "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
@@ -185,7 +206,7 @@
     "u": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html"
    },
    {
-    "f": "Top News",
+    "f": "Investing",
     "p": "2026-12-23T16:22:33+00:00",
     "s": null,
     "t": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
@@ -228,13 +249,6 @@
    },
    {
     "f": "Top News",
-    "p": "2026-12-23T14:34:02+00:00",
-    "s": null,
-    "t": "OpenAI\u2019s poetry-writing agents just proved that bots aren\u2019t superior to us in this small way",
-    "u": "https://www.cnbc.com/make-it/2026/12/23/openai-ai-agents-virtual-wedding-procrastination.html"
-   },
-   {
-    "f": "Top News",
     "p": "2026-12-23T13:51:38+00:00",
     "s": null,
     "t": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
@@ -260,13 +274,6 @@
     "s": null,
     "t": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
     "u": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html"
-   },
-   {
-    "f": "International",
-    "p": "2026-12-23T11:12:49+00:00",
-    "s": null,
-    "t": "AI chip curbs await Trump\u2019s call as China reportedly weighs retaliation",
-    "u": "https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html"
    },
    {
     "f": "Tech",
@@ -318,7 +325,7 @@
     "u": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-23T00:08:53+00:00",
     "s": null,
     "t": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
@@ -876,13 +883,6 @@
     "s": null,
     "t": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
     "u": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-12-17T15:30:43+00:00",
-    "s": null,
-    "t": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-    "u": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html"
    },
    {
     "f": "Politics",
@@ -2341,13 +2341,6 @@
     "u": "https://www.cnbc.com/2026/11/22/pizza-chains-sales-glp-1-demand.html"
    },
    {
-    "f": "Investing",
-    "p": "2026-11-22T12:13:56+00:00",
-    "s": null,
-    "t": "Top Wall Street analysts favor these 3 dividend stocks for strong returns",
-    "u": "https://www.cnbc.com/2026/11/22/top-wall-street-analysts-favor-these-stocks-for-strong-returns.html"
-   },
-   {
     "f": "Earnings",
     "p": "2026-11-20T21:04:48+00:00",
     "s": null,
@@ -2755,5 +2748,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-26T12:34:31+00:00"
+ "fetched_at": "2026-12-26T18:39:24+00:00"
 }
