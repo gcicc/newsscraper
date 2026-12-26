@@ -188,7 +188,7 @@
     "f": "Column 1",
     "p": null,
     "s": "telegraph.co.uk",
-    "t": "'Grief robbed me of songwriting for year's...",
+    "t": "'Grief robbed me of songwriting'...",
     "u": "https://www.telegraph.co.uk/music/interviews/george-michael-archive-interview-arrest/"
    },
    {
@@ -288,13 +288,6 @@
     "s": "nbcnews.com",
     "t": "Woman charged after powder attacks on pregnant NETFLIX star, subway rider...",
     "u": "https://www.nbcnews.com/news/rcna616309"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "hollywoodreporter.com",
-    "t": "'HEATED RIVALRY' Boss Promises 'Same Smutty Show' for Highly Anticipated Season 2...",
-    "u": "https://www.hollywoodreporter.com/tv/tv-news/heated-rivalry-season-two-first-look-same-smutty-show-1236783627/"
    },
    {
     "f": "Column 1",
@@ -403,5 +396,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-25T23:43:50+00:00"
+ "fetched_at": "2026-12-26T04:53:29+00:00"
 }
