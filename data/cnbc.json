@@ -4,6 +4,13 @@
   "items": [
    {
     "f": "Top News",
+    "p": "2026-12-26T06:00:01+00:00",
+    "s": null,
+    "t": "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
+    "u": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
+   },
+   {
+    "f": "Tech",
     "p": "2026-12-25T12:00:01+00:00",
     "s": null,
     "t": "AI is accelerating cyberattacks. The playbook looks familiar",
@@ -17,7 +24,7 @@
     "u": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html"
    },
    {
-    "f": "Tech",
+    "f": "Top News",
     "p": "2026-12-25T01:00:01+00:00",
     "s": null,
     "t": "Tech CEO\u2019s top interview tip: Be ready to explain how you caught AI mistakes",
@@ -59,7 +66,7 @@
     "u": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html"
    },
    {
-    "f": "Top News",
+    "f": "Finance",
     "p": "2026-12-24T16:34:28+00:00",
     "s": null,
     "t": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
@@ -171,7 +178,7 @@
     "u": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-23T16:40:33+00:00",
     "s": null,
     "t": "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
@@ -218,6 +225,13 @@
     "s": null,
     "t": "Republicans are losing faith in the economy under Trump, surveys show",
     "u": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-23T14:34:02+00:00",
+    "s": null,
+    "t": "OpenAI\u2019s poetry-writing agents just proved that bots aren\u2019t superior to us in this small way",
+    "u": "https://www.cnbc.com/make-it/2026/12/23/openai-ai-agents-virtual-wedding-procrastination.html"
    },
    {
     "f": "Top News",
@@ -2741,5 +2755,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-26T04:53:33+00:00"
+ "fetched_at": "2026-12-26T12:34:31+00:00"
 }
