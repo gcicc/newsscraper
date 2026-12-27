@@ -61,16 +61,16 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "aljazeera.com",
-    "t": "Iraq militia warns residents near US embassy to move away...",
-    "u": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy"
+    "s": "washingtonpost.com",
+    "t": "Russian missile was flying toward arms depot in Finland...",
+    "u": "https://www.washingtonpost.com/world/2026/12/26/apparent-russian-missile-was-flying-toward-arms-depot-finland-military-says/"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "Russian missile was flying toward arms depot in Finland...",
-    "u": "https://www.washingtonpost.com/world/2026/12/26/apparent-russian-missile-was-flying-toward-arms-depot-finland-military-says/"
+    "s": "telegraph.co.uk",
+    "t": "Kremlin hacked GPS of 2,000 British flights...",
+    "u": "https://www.telegraph.co.uk/news/2026/12/26/russia-hacked-gps-2000-flights-british-airways-ryanair/"
    },
    {
     "f": "Main splash",
@@ -85,20 +85,6 @@
     "s": "wsj.com",
     "t": "Cuba Bracing for Strike With Sirens and Drills...",
     "u": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "apnews.com",
-    "t": "Ongoing blackouts...",
-    "u": "https://apnews.com/article/support-the-ap-cuba-blackouts-letter-000001a28b05dc68afba9bdd032f0000"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "apnews.com",
-    "t": "Trinidad and Tobago pulls diplomats...",
-    "u": "https://apnews.com/article/cuba-us-military-intervention-trinidad-tobago-eb5683c09e9a1ed46214485b076d087e"
    },
    {
     "f": "Main splash",
@@ -131,9 +117,9 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "theguardian.com",
-    "t": "Texas Muslims on edge after mosque attacks and Islamophobic threats...",
-    "u": "https://www.theguardian.com/us-news/2026/dec/26/texas-muslims-islamphobia"
+    "s": "telegraph.co.uk",
+    "t": "Maldives bans Christmas celebrations...",
+    "u": "https://www.telegraph.co.uk/world-news/2026/12/26/maldives-bans-christmas-celebrations/"
    },
    {
     "f": "Main splash",
@@ -166,9 +152,30 @@
    {
     "f": "Column 1",
     "p": null,
+    "s": "washingtonpost.com",
+    "t": "Warnock makes case for Southerner to run in '28. Is it him?",
+    "u": "https://www.washingtonpost.com/politics/2026/12/27/warnock-makes-case-southerner-run-2028-is-it-him/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
     "s": "nytimes.com",
     "t": "As Vance Makes Populist Push, Old-School Republicans Seek Different Path...",
     "u": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html?unlocked_article_code=1.a1E.TISM.zd66i9I-3ctg&smid=url-share"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "wsj.com",
+    "t": "Sarah Huckabee Sanders Says Tax Cuts, Not Populism, Are GOP's Way Back...",
+    "u": "https://www.wsj.com/politics/policy/sarah-huckabee-sanders-says-tax-cuts-not-populism-are-the-gops-way-back-8f7bf0d0"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "80 Subpoenas Issued in Sweeping Ilhan Omar Investigation...",
+    "u": "https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html?unlocked_article_code=1.bFE.iT8A.h_Plmr7xtSt4&smid=url-share"
    },
    {
     "f": "Column 1",
@@ -201,16 +208,9 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "telegraph.co.uk",
-    "t": "George Michael claims No 1 on 10th anniversary of death...",
-    "u": "https://www.telegraph.co.uk/news/2026/12/25/wham-claim-christmas-number-one-on-10-year-anniversary-of-g/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "telegraph.co.uk",
-    "t": "'Grief robbed me of songwriting'...",
-    "u": "https://www.telegraph.co.uk/music/interviews/george-michael-archive-interview-arrest/"
+    "s": "theatlantic.com",
+    "t": "Joe Biden's Winter: Ex-president now remembered for his worst decision...",
+    "u": "https://www.theatlantic.com/politics/2026/12/joe-biden-legacy/689944/"
    },
    {
     "f": "Column 1",
@@ -229,9 +229,23 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "wsj.com",
-    "t": "Thanks to Multitasking, We Now Live 32-Hour Day. Our Brains Are Exhausted...",
-    "u": "https://www.wsj.com/tech/ai/digital-multitasking-32-hour-day-burnout-109462a8"
+    "s": "telegraph.co.uk",
+    "t": "Secrets to living to 100, according to those who have done it...",
+    "u": "https://www.telegraph.co.uk/health-fitness/conditions/ageing/now-100-these-are-our-top-tips-for-a-healthy-happy-life/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "ynetnews.com",
+    "t": "Your brain starts slowing down decades before you expect it to...",
+    "u": "https://www.ynetnews.com/health_science/article/rji5xdab7g"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "nypost.com",
+    "t": "Shots fired at American Dream Mall, sending shoppers fleeing...",
+    "u": "https://nypost.com/2026/12/26/us-news/chaos-erupts-as-possible-shooting-reported-at-american-dream-mall-in-nj/"
    },
    {
     "f": "Column 2",
@@ -246,6 +260,20 @@
     "s": "cnbc.com",
     "t": "Weight-loss pills to AI hacks: 10 wild scenarios for '27...",
     "u": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "sfgate.com",
+    "t": "HBO 'HARRY POTTER' series tries to right books' 'wrongs'...",
+    "u": "https://www.sfgate.com/article/22595423.php"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "Writers Facing Shrinking TV Industry Find New Home: Advertising...",
+    "u": "https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html?unlocked_article_code=1.bFE.UboS.T92suj-RgMnB&smid=url-share"
    },
    {
     "f": "Column 2",
@@ -285,32 +313,25 @@
    {
     "f": "Column 2",
     "p": null,
-    "s": "theguardian.com",
-    "t": "Effects of 'Godzilla' El Nino could revive interest in climate crisis, experts say...",
-    "u": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis"
+    "s": "cbsnews.com",
+    "t": "Closure of New York City iconic Plaza Hotel raises questions...",
+    "u": "https://www.cbsnews.com/news/new-york-city-plaza-hotel-pending-closure-repairs/"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "yahoo.com",
-    "t": "Paraguay evacuates town of 7,500 amid floods...",
-    "u": "https://www.yahoo.com/news/weather-news/articles/paraguay-evacuates-town-7-500-143259775.html"
+    "s": "dailymail.com",
+    "t": "Virginia doctor shot and beaten with sledgehammer in ambush by alleged former patient...",
+    "u": "https://www.dailymail.com/news/article-16395489"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "nytimes.com",
-    "t": "Christians Have Lived in Gaza for 2,000 Years. They Wonder How Much Longer...",
-    "u": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html?unlocked_article_code=1.a1E.wC1E.XZWZ2pEhiwHD&smid=url-share"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "Thousands Set to Heed Netanyahu Call for New Antigovernment Rally in Israel...",
-    "u": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html?unlocked_article_code=1.a1E.MCRB.kktYI50LAjG4&smid=url-share"
+    "s": "nypost.com",
+    "t": "He got 124 years for rape. Now, CA Prop 57 has him living in $70-a-night motel...",
+    "u": "https://nypost.com/2026/12/26/us-news/serial-rapist-andrew-luster-moves-into-70-socal-motel/"
    }
   ]
  },
- "fetched_at": "2026-12-27T04:41:14+00:00"
+ "fetched_at": "2026-12-27T12:46:29+00:00"
 }

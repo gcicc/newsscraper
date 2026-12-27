@@ -4,6 +4,13 @@
   "items": [
    {
     "f": "Top News",
+    "p": "2026-12-27T06:00:01+00:00",
+    "s": null,
+    "t": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+    "u": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html"
+   },
+   {
+    "f": "Top News",
     "p": "2026-12-26T21:04:40+00:00",
     "s": null,
     "t": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
@@ -94,7 +101,7 @@
     "u": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-24T16:11:59+00:00",
     "s": null,
     "t": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
@@ -2117,13 +2124,6 @@
     "u": "https://www.cnbc.com/2026/12/01/sara-brenner-acting-fda-commissioner-rkf-jr.html"
    },
    {
-    "f": "Autos",
-    "p": "2026-12-01T15:07:46+00:00",
-    "s": null,
-    "t": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
-    "u": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html"
-   },
-   {
     "f": "Real Estate",
     "p": "2026-12-01T13:32:24+00:00",
     "s": null,
@@ -2748,5 +2748,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-27T04:41:20+00:00"
+ "fetched_at": "2026-12-27T12:46:33+00:00"
 }
