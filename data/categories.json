@@ -1,7 +1,26 @@
 {
  "data": {
-  "failed_feeds": {},
+  "failed_feeds": {
+   "health": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/topics/CAAqJQgKIh9DQkFTRVFvSUwyMHZNR3QwTlRFU0JXVnVMVlZUS0FBUAE?hl=en-US&gl=US&ceid=US:en",
+   "science": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=en-US&gl=US&ceid=US:en",
+   "sports": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/topics/CAAqKggKIiRDQkFTRlFvSUwyMHZNRFp1ZEdvU0JXVnVMVlZUR2dKVlV5Z0FQAQ?hl=en-US&gl=US&ceid=US:en",
+   "technology": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-US&gl=US&ceid=US:en"
+  },
   "items": [
+   {
+    "f": "business",
+    "p": "2026-12-27T21:52:48+00:00",
+    "s": "Axios",
+    "t": "Trump says he'll let chip export bill \"move forward\" but won't sign it",
+    "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wY1JEb09JaEJUZEVFeUFPOW9UVEN5RVM2V2cwb05uV2Y1eFBYWDNycXdkdzRIQU1pMENIR2h4d1VydFBDTXVBNnhwSGF4V2NHNkVjRDEydmxKbzJFaVdrenZiMmFqTjdYeHRmUC1QZw?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-27T17:00:03+00:00",
+    "s": "The Motley Fool",
+    "t": "The Best \"Magnificent Seven\" Stocks to Buy With $1,000 Right Now",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTl9GWnlkT3hLZlpXeGlUbUcwSGhyVUx1dXdnNGo4a1NOZUpIWnoxUXFOdFJmb1lHb0lncVFoTWFDRlE5RjRpdUNHSFlfSUQ1SkRXb2IwOHJNUWtHTGJKdFVqb0dYV2RDUTJkZ3ZSbGtqdE1hUnhpWW04UUYyb1JFd1VFZFlxckJRMFZfeWc5SFRzZlBZYmhsX2dCR05oc0sxQ3FvOFJn?oc=5"
+   },
    {
     "f": "business",
     "p": "2026-12-27T10:11:00+00:00",
@@ -11,80 +30,17 @@
    },
    {
     "f": "business",
-    "p": "2026-12-27T09:48:00+00:00",
-    "s": "Business Insider",
-    "t": "Fancy credit cards are giving customers an expensive new set of year-end errands",
-    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUlBKdTZwUXdXNnVLYTZqSFhZc215cmQxMkd2TUFqdDR4MUoydU4wMm96V0VXblZlUkRGNlNhTzJORUw2SXhUcktJV3lCeXNjdktZQXVMd2pOMmxNeTA0UERaMWRBN2E3bXZTV2pUUUJaNFJuVWtHVmdOUTBqUG5fZmtXTUxNRXlkdERwaXZCNndSdw?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-27T08:05:00+00:00",
-    "s": "Fortune",
-    "t": "The ever-longer race to build the 'holy grail' of batteries is heating up, and little-known QuantumScape is betting on itself",
-    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZE90TExjUkpCVHJFN25TUEZ0X25BT0hJVEtlTzBBZ3J5UEVZRmJzd1VJbU1lYl9DdFREQnJTNEM3eUxSUGY0dW5xSjJZVERzYWRFMS1SeXE3ZXZJU05Ud3ljWl9nODRsa1lCeEZEQ3h6M0VBTVRRTGFJUHloX0lNOS1SY3RBRkZFSFNpanI1YUQ?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-26T15:30:00+00:00",
+    "p": "2026-12-27T07:32:25+00:00",
     "s": "Seeking Alpha",
-    "t": "Two Hot +12% Yields To Heat Up Your Portfolio",
-    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWm9HNmxEWGJUTXJBdHFOQVFMakN4c3gtYTVudFRxVmQ0RWVfSi13TGNNUFN3V2JNNnJDTW9NRU40OWJ4Qzl1dHZ0WFJFMHB4bFdBQ1ZZVlVFNjBaS0pjZVJaWnJBdE9ldFBwLWxhaVNDdDJKeVhUNUk5RTZWS2NNNVBldERaWHFOODJhMXZIY01iNC05TEFWSVAtai0yUQ?oc=5"
+    "t": "Micron: My Main Bet Is On Physical AI By 2030 (NASDAQ:MU)",
+    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWHY4N1JUT1pxQkdPcXpqLWNkZHpUdHVBQXptb05tTVhnUENXQUtxMVg0bXppWFJhTWpWcVJIWHZvTmNWWkItQXkxYVBTUzdia0l0YkhldDN6b3BibnpjRVZhMjBPYXlfR2NIR1NMTkR4dmhUWnJGaTNvQ0NobTJLUnQ1M2lmalZ3TmRjdXln?oc=5"
    },
    {
     "f": "business",
-    "p": "2026-12-27T12:00:00+00:00",
-    "s": "Yahoo Finance",
-    "t": "The stock market's biggest 2027 trap could be hiding behind the S&P 500 rally",
-    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLUwwWTFYY25GV01nTzJ3OFViN0JGaHB4VjNTaFAyNGttcE5xcURDdWI1MjROcjhvNkVNSkZsaXJGTHZfTVh3UG9DMHZRWkVtYzFwbUtObFFnNV9LVjBDV2I1ZFlydVN6UmJiMUxUc2JNSEZLTVhRb1ZjcnBhOWRMa0xqeDBjaGlZaFp3VC14R2k1M3U0MlpzVUZFN2VQamhhUDg2Um1NT0dFWE9iQUFNQVYyYnFjTExBNGF6WUVmV3VHVEZVYjQxbW56X2Q?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-26T21:47:43+00:00",
-    "s": "NewsNation",
-    "t": "China threatens retaliation over US AI chip export bill",
-    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1hNaDUwYzFCaWg5cXR1LXhEdGNmLWxWcnRJYWNZNUx2a2pKbUxnMFNsUVNEVFZSWFlaajVmLThmYXg4RUhnWm1xZmh2MkNpSmlyX0N4SThabURvbGRkTUlyajdNTEFsOXBfa004WjQwWEIyWUc1WGs4dXFkZlZUMkw1Qzl0SEd5LTRWeDdrM3ZqMnhRZG9UYTJkX01TTDjSAaQBQVVfeXFMUFRGdHJCSk5KdlJ4TC1rTXc3NVNleG9VamJ4MGhNanRMc1lMUjN6QklqdUtoS0Jqc25VNVpqZGNEN0NZdm1kY1Z4NlBBZDhlTHpmU1FPaGFWT2VDODdrXzMxcGtyeFhaVTlvRVFpVUFHdkVwVWJfMkxxbFRLd2xKQzdxWkY3LWo5T0d3a0UyX1dvb2l4eWNmdkt4TEpRMXZwNFJjbkE?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-26T18:30:03+00:00",
-    "s": "Barchart.com",
-    "t": "Micron Has Rallied in 2026. Here\u2019s How High MU Stock Can Go in 2027.",
-    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb3RNand0MVJLaTlYRnJkWURBcnoydlZsNGl6QllYNG9WdmdOR3hiMi1oNmI4LUZJdjJGS2dsUGJldzcxNWJqOFRyS0IwZ3BhanN1QmtIdXV5T0o3QjdYbGVoNlJtNWZTaDg4RnNNSVM1XzNUVEFhcllraEtydGs4enQ5UmVCYmo4U3lRT3VlZElzTmdGRGh6N0xJYVo1WjZfYTYxRU5TWTZSY0UyWUE?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-26T21:00:02+00:00",
-    "s": "The Motley Fool",
-    "t": "4 Unstoppable Growth Stocks I'm Buying Right Now for 2027",
-    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSU1Ib3FfU1ROTG1UZ2VpUzVBOU9wd2ZxaXNXQ1J0X0p2ZFN0RHdodU1ORzFJU19BZEFFNHNsNk9aa1ZiODRDUnMxSWRGLWRiVDd2QkdzYWt6WXZiX0hxdHIwcnY2VmRhOGdyNm9KUG5YVnBuY1JYM2RxdFZhN2t6blB3anQ1bGVLZWFoN2pEV1VKa2dxMlZRSDZhamFpeHRw?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-27T12:00:00+00:00",
-    "s": "Fox Business",
-    "t": "From cocktail waitress to billionaire's broker: Inside the Miami sanctuary of luxury real estate's top closer",
-    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ3B4MWk0YjNUWnRBX1N4ZGdCOEc1ZGNMQXN4c19CT2puRXZKXzdmUG1BMFgxY0ZOamZYZ2pHU2JhVDlVTEE1ZmVSWkhFdjhUcUhUSDgydkk0WkwzeGRCS0h3SUhiQy0xM0hnMnhtWU5qWFZ2eTdMa2psbnhDUzN0cnZUcFhEWl9KNXNWQjBpYldrZkJIc1ppOTgzZ1k0TEtEZEhJY21KbUV1dTBZRnRETFRHc29mQ05zSHFmUGxaZU4yRWN3UXdYM09ySmdKU25XZ2fSAdcBQVVfeXFMTjY0R1I0UWxBcjlYOEFsSUZYYU43VnJpVG5HT2JpVmoyYmpIUDZrOHdOaWZoY041cldIdkZoanNBdTR2NnZUbDRQSnJtU00tMC1BVy1JSTExY3BBUkZyVTI1LTVrWnI2SDc2QWk5QWh6NXAxOTFLY3ZFZFBjUnRqRFBxTjNiMUFFV3loaFpESXVyc2g4cXR1NkV4NDM2ZG9leUlnODh5TVYteDVrTGhURENCdE9paldfLVdTZ2g4S0pKYTN0eGRmQ2RqTjVSMzhGVGhfVGxIMVk?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-27T12:01:00+00:00",
-    "s": "USA Today",
-    "t": "I tested over 30 cars in 2026. These 5 I'd buy with my own money",
-    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU09udEwtMjUtU253TkFNcDZ3LVBwa3p5cHAwcEx6R01DclVLNlhiWEl1NW9Iamh2OFdEVDdkdEl5NmI5dTVpNDNRZml4bzJLTlo1M094OXR5akcwWWpLZ0Nfem5jb2cxd0g5NEJsWjFPSkU3YVBtWXppZnNoN1RjYjBqQzR1MDltZ3VMdEV3TjdmVFdmVkZ0SDdqWnhjbzFRT3R0bzBSUUxCN3VScjJn?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-27T00:52:33+00:00",
-    "s": "KOMO",
-    "t": "Second storm knocks out power across western Washington as crews restore earlier damage",
-    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYUtQWEZsYmR3cWpCdl9VWlBNRUxINmsxQVNfTG9lMnM5VE5XbEEyTEN0anRDWksxazFUQnlJNFYtenlLWV9XUWpkci1yZ2ZsZjFWT3BtLWF4d2I0UXFjR1BKd2d0TDk4NmExZ3c1R3hZZjZHMmlZWFN2UWhLeGVIWHc4ejFITnc4aWlCM1lGdkhGeWVaVUVBX21VQTZpZEJJVXRySXZuWjdUbFRmQ096aWJyY3FzTG5pQlBv?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-26T19:15:00+00:00",
-    "s": "Business Insider",
-    "t": "Mercedes-Benz CEO says the company's business model needs to change: 'We have to adapt'",
-    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN0g3a3lWTmFubTlLMjQtdkRaWU5nektrN1BkTVVBNXUyVC1LWnRTZnFEbDMzeWtsbkZzcUNpRWVVSEk2bGx5ajVTSFdIRXhVaXFWcDc3Tm8wc2VzZzFPNk9tWEFMckVFUWxNY2o3RmVUYmRIYW5MeTRvaFJpZTRBV1NZMm5wMFB4aVNsaC1VdFAzWUJVSUtWdGpMMGNDNnhrcExqaEh4SHFRekEzYjdz?oc=5"
+    "p": "2026-12-26T08:47:00+00:00",
+    "s": "The Hacker News",
+    "t": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53TlV2c2x0YzNCZXIzc09UWEFOMVlPX1E3LTlKdGVlclM0NmwzY0R2R2VFMWRmUDE5ck0xVFdmeVBGaWJiSkZUNFFjMzRPdC0wbjY1UWFiVnROVG9adE5JM0FWS0tBRUh6NFo0MU9SbGdEd3pXY2thOVJqNkNldw?oc=5"
    },
    {
     "f": "business",
@@ -95,17 +51,24 @@
    },
    {
     "f": "business",
-    "p": "2026-12-27T16:42:00+00:00",
-    "s": "New York Post",
-    "t": "Disney pulls the plug on spousal insurance for 200,000 employees",
-    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVWFYcTYzQ2dUamRHSlFWTDcyZTU5cV9HRndweUZoMDFwRHNvQ2lZVUIwaGFvT2pVQVZEY3Jta01hYm9oQ1o2dDVRYXdBVHVFaGV2aUhtSnlKVnA2YlhuMzV6WmlfNGJYNnFBWFRQVE9nanpadThXQWVDSHdvUjRxTmFWNEpoQVdXa0lpTDhBOW9GOWFjVUUyT29YTm1QRlRHZmg2X1VVRlQ?oc=5"
-   },
-   {
-    "f": "business",
     "p": "2026-12-26T16:49:38+00:00",
     "s": "BleepingComputer",
     "t": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYlRxdExvdVpZb0M2dGV2YVhlaWFUc0lDR280eVpfbGNYSjFXVzZUV2t0RE1fUEtpNzFOdkNoZmtGMUp3S20tVk9sbEVkMlM1bDV6dVhUYmYxbTVfZEdleTl0c3ZQdUlON0o2LW9fTzdfLU03bGhMcWRQUkctZ1c5M0hqQV84UWVrd21jRTF4blJXYVBXSGdDYWxsQTZYN0lWbkE?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-26T17:01:01+00:00",
+    "s": "The Motley Fool",
+    "t": "Prediction: A $3,000 Investment in Nvidia Made Today Will Be Worth This Much 12 Months From Now",
+    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdmNWcjBtNEJudHNRX01BSldHTW92a0JKSXFTV1NjMnJJd3FPclJFZEI4akFmRFc4NXBEb3JKM0hkaDNYX2V5a3ZHZzNucl9QXzJpeUZxWHNYYXlYMDM4SVVmRGQ0NzRvVFl4Wk1lQjFVdkxkMVZ0eTVLN04zb29vTW9YOERHUGtQaFJTU1BKRXZrWmhuVW9jV0Flb1JscVpaZXNUNDNLOVpWeUwtZW95RU9QNC1yRFBhSzNRbWt6cGVfZTlOWjFrSVdOeG5BN05IVkFfTWZ3?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-27T16:42:00+00:00",
+    "s": "New York Post",
+    "t": "Disney pulls the plug on spousal insurance for 200,000 employees",
+    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVWFYcTYzQ2dUamRHSlFWTDcyZTU5cV9HRndweUZoMDFwRHNvQ2lZVUIwaGFvT2pVQVZEY3Jta01hYm9oQ1o2dDVRYXdBVHVFaGV2aUhtSnlKVnA2YlhuMzV6WmlfNGJYNnFBWFRQVE9nanpadThXQWVDSHdvUjRxTmFWNEpoQVdXa0lpTDhBOW9GOWFjVUUyT29YTm1QRlRHZmg2X1VVRlQ?oc=5"
    },
    {
     "f": "business",
@@ -116,24 +79,17 @@
    },
    {
     "f": "business",
-    "p": "2026-12-27T01:53:00+00:00",
+    "p": "2026-12-27T15:10:49+00:00",
+    "s": "WSJ",
+    "t": "North Korea\u2019s Hackers Used American AI to Steal Faces, Files and Crypto",
+    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-27T01:54:14+00:00",
     "s": "WSJ",
     "t": "China Industrial Profit Growth Slows in November",
     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeDBGeE1BYjJpYTNvVDJINldiWHZhbndjWUZtd0xEc0VGc1BsMXRhaXh2a0liMjkzdlFrQmpxX1VDdlpha3JvbzJpamxrMjlnNUVkbEZrOUcwNTFGSk9laENGTkNIVUZJQi1ibThIX2VKX0dJZUtyeE0yeFppYXZTbnh2cmtiSnQ0MGdVeTRVMA?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-26T21:30:32+00:00",
-    "s": "TechCrunch",
-    "t": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYjZDSWR6Y0ZkSTdRTFZqeFhlcHg0OHJUaDVLYjhUWmljQWJ5Tm5pSXY2STd5MXV4eUFlSEQyeWtvYXdvZF9lMjhRT1BlT0ZZRHJCWVRPRkFFeHNXMl93c0pvU0h5QlcyMGpyX0hMMUdsSUhhbWsybUQxTjhnUV9rcFpCaE43U2dLeTB0d0M0aTBGTHVRYWhKemNyVWFSOUh3UzdSLUNzWmRhd0h5ZFlLaU9R?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-26T16:00:00+00:00",
-    "s": "The Guardian",
-    "t": "The year the big tech backlash got real",
-    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa3M5QUdGV3lLdEg5dUpka09nVE1Wak8taU1kV05nMVdtbXU0cFhFeE1EdlE4Y2ZhTmp1WEs4YmFtUjBRY18tVVRpUERGUkhacjViMnEtSjgwS0dHODQwN2RzNUxBUExaSHhzSm1lSkNTOWlSVm5peVVaSWRtb09mVDR5bHl1SVkxN0taMUxpbDhiaVBh?oc=5"
    },
    {
     "f": "business",
@@ -151,31 +107,38 @@
    },
    {
     "f": "business",
-    "p": "2026-12-26T13:30:14+00:00",
-    "s": "The Mercury News",
-    "t": "Bay Area toll, transit fare hikes take effect in the new year",
-    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSlY1Tno1TlpWMTdfVmtOX2hOMkhfcEllRzdQdGZEM2R6cHZ0U183aVhuSGNsSXh0aUEzaWlWV2Q4bGRBU0V0d01HbC1KWUd3MXBLRVBQM2NrZkhTNThRamI0MFliZzNPcFc0UXV1aTJlQ1hmZ3NGcVFWdTlFQjBHN1BtMmFkQXhRMnN4dTlhaw?oc=5"
+    "p": "2026-12-26T09:00:00+00:00",
+    "s": "AP News",
+    "t": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTltYVpidEhHVVVlSkFIZTdIRktDSkxBbUxnaFRfTWtabjVJTUxqX1hxMmNhcjM4QzJNQjVRMmpRVlBENEd0X0dVU1dfWTJMLWplMFF0bWVveUlHYk90NFlxNEJYemF4YXF1VHZuM1R2OVNreHdiVUpfSDNDT1FCX0VTenNMbndhX3pQRnFJQlFXMm9XNU94bUczQ0FpbnY5MEZTNUxoczM?oc=5"
    },
    {
     "f": "business",
-    "p": "2026-12-26T17:56:56+00:00",
-    "s": "Fox News",
-    "t": "Christmas Day shooting at Mississippi Waffle House leaves one dead, another injured",
-    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTy1MMTdrLVlOVEMybFFYcm55eDJ3bEl5TUlIZTNHS2pmdm8wdXd6aG1NZWowSzdMNkt3cHRIMnNnSUZiZjNjdTlCUDNIaG54N0UxNjMzZ1doMzY4Y1ZQSlQ3UV9QcTJPYzctOG8walhwRDZLVF93T2E4SXN1cFk4WHBydUdsLXdqYlNCLXA3blhKYkxoQzZwaVlPWE9IWkh1cHYzV3BRbWRuUQ?oc=5"
+    "p": "2026-12-26T16:00:00+00:00",
+    "s": "The Guardian",
+    "t": "The year the big tech backlash got real",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa3M5QUdGV3lLdEg5dUpka09nVE1Wak8taU1kV05nMVdtbXU0cFhFeE1EdlE4Y2ZhTmp1WEs4YmFtUjBRY18tVVRpUERGUkhacjViMnEtSjgwS0dHODQwN2RzNUxBUExaSHhzSm1lSkNTOWlSVm5peVVaSWRtb09mVDR5bHl1SVkxN0taMUxpbDhiaVBh?oc=5"
    },
    {
     "f": "business",
-    "p": "2026-12-26T16:49:38+00:00",
-    "s": "FOX 29 Philadelphia",
-    "t": "Sinkhole opens in Northeast Philadelphia after car reportedly hits fire hydrant",
-    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVJKa2JnaS1oMkNNQmI0S3hYXzBVd1k1WmlNcW9jZmxzcGJ4cFRrZkJUUV9vcDBpX0FpZy1pZnRkUDVZbjhPRTBZUkVSNHdnZEdWak42OC1yTDhfSTRYR3hwS2FzYWhOMERGVkcwd3FZcnAxMWtLME15aDNsQmxNdU45NGhRbmk4a2RUdExrejE0TVNZZEtFWDJTTDFKY2vSAaQBQVVfeXFMUGYybXlGdUNSVUxvRGlKclVmeFpFazZrRl83QTNHUUo3T1c2NWFWSkR4bFlhWnJVb0xmeUNNS2hoNXNFZUxFTjZlZzQxZm1oNGltcXhOcXFOSjRlVU56d04xVFNKd1dlVjZzSV9MeVZpV0ZvVVU0X3VuRDlyckRSWmV4RXpTYUdmR2J0amlHMktUeWRQQUVvOWRMVnpFQjhPT3dySWE?oc=5"
+    "p": "2026-12-27T16:47:31+00:00",
+    "s": "PetaPixel",
+    "t": "Photographer Loses Lawsuit Against Amazon Over Sellers Using His Images Without Permission",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX296RFlKcXFWcVNpZm1mZ0IxY3BhZVk2S3dSZTAwYUVvRzRjcHZRc2JhTE5aWVFfa0cwcG9yaF9Oc21NRVRick96b1J4UlV5TFM0djZlZXBrT0QyMzlodUJfTHU2VGRzTE4xNVZhWi1sblZ0YWxBOC1hMm15Yk5UVzNYRENybFl6RXJuUDBsbGpUOWtZb1F4MGVIMExRQm9fZTlmRzdRazdNdUZ4VDJPYW9tUnRINzRBb2pkR1BneDJUQQ?oc=5"
    },
    {
     "f": "business",
-    "p": "2026-12-27T04:15:00+00:00",
-    "s": "Bloomberg.com",
-    "t": "China\u2019s Stock Market Group Calls for Coordinated Support: Report",
-    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS25BSU5HVXQtTlBPeE9YZkJHMExTUXF5MmlOZTFuaWZ1RkVoaktuZmRRbE94dlJrRTFRRjB6T1pYTWlZamJGeGljY0RoNnl3T1dueTg5eHJkQWlIeGk0d3JhelhQQjBHdkJQRXJJRHpTdUNiUXhpcThhLVpfNDFfVXF5ODFZTldfdDY4S0M2eGNfVVVoOXJPd1lLaUNkb3RuMVpELU1LVFFoQWtFYjAtVmxYM1E?oc=5"
+    "p": "2026-12-27T12:00:00+00:00",
+    "s": "Yahoo Finance",
+    "t": "The stock market's biggest 2027 trap could be hiding behind the S&P 500 rally",
+    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLUwwWTFYY25GV01nTzJ3OFViN0JGaHB4VjNTaFAyNGttcE5xcURDdWI1MjROcjhvNkVNSkZsaXJGTHZfTVh3UG9DMHZRWkVtYzFwbUtObFFnNV9LVjBDV2I1ZFlydVN6UmJiMUxUc2JNSEZLTVhRb1ZjcnBhOWRMa0xqeDBjaGlZaFp3VC14R2k1M3U0MlpzVUZFN2VQamhhUDg2Um1NT0dFWE9iQUFNQVYyYnFjTExBNGF6WUVmV3VHVEZVYjQxbW56X2Q?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-27T21:10:46+00:00",
+    "s": "New York Post",
+    "t": "Exclusive | Outrageous shoplifter who stole from same NYC Starbucks three straight days strikes again: video",
+    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT1kwa0kyV1VUWm5sLWlRak5TYVcxeXpKeDhGMnVfTG9ncHY0eXQ0aVBGcWJ3dXo5VWJibTQ3cl8yUURvS0lxV3p1UW5xdlNXWXRoYUtMTmdVVmlZeGhMdXNqT3pFdUFaY2RxLVlpUW0xSFp2ZmZhRmp5OHJLeXFYNDNwa3pLTUloV2o0cEx2Y0pYOEZZWTRnTnBKSlBNSnAyYmU3R0R3WVBJNUdSM28xNWtJUjZSUXBZaXJF?oc=5"
    },
    {
     "f": "business",
@@ -186,6 +149,27 @@
    },
    {
     "f": "business",
+    "p": "2026-12-27T18:15:50+00:00",
+    "s": "KSAT",
+    "t": "Motorcyclist dies after crash on North Side, police say",
+    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdFpuaGgyOWZBMG0xcEY0RnRvWU1MaHZnZVRIZEd2Uy1Felg1cjYtV3FfYTBJQ2xQdjNBWkdxN2N4TlZQTW5VY0JCZVllX0FSMkpxaXVxUnNTTlNVSTZkWUIwcHJZRDc2VkxZOTRMeWJCTU1ZY2FKVWRpaFJCVVF1cDRyNzRsRHhNMi1mUVlyM09aWnd4cVRoc0pzMm1jMkk?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-27T12:00:00+00:00",
+    "s": "Fox Business",
+    "t": "From cocktail waitress to billionaire's broker: Inside the Miami sanctuary of luxury real estate's top closer",
+    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ3B4MWk0YjNUWnRBX1N4ZGdCOEc1ZGNMQXN4c19CT2puRXZKXzdmUG1BMFgxY0ZOamZYZ2pHU2JhVDlVTEE1ZmVSWkhFdjhUcUhUSDgydkk0WkwzeGRCS0h3SUhiQy0xM0hnMnhtWU5qWFZ2eTdMa2psbnhDUzN0cnZUcFhEWl9KNXNWQjBpYldrZkJIc1ppOTgzZ1k0TEtEZEhJY21KbUV1dTBZRnRETFRHc29mQ05zSHFmUGxaZU4yRWN3UXdYM09ySmdKU25XZ2fSAdcBQVVfeXFMTjY0R1I0UWxBcjlYOEFsSUZYYU43VnJpVG5HT2JpVmoyYmpIUDZrOHdOaWZoY041cldIdkZoanNBdTR2NnZUbDRQSnJtU00tMC1BVy1JSTExY3BBUkZyVTI1LTVrWnI2SDc2QWk5QWh6NXAxOTFLY3ZFZFBjUnRqRFBxTjNiMUFFV3loaFpESXVyc2g4cXR1NkV4NDM2ZG9leUlnODh5TVYteDVrTGhURENCdE9paldfLVdTZ2g4S0pKYTN0eGRmQ2RqTjVSMzhGVGhfVGxIMVk?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-26T17:56:56+00:00",
+    "s": "Fox News",
+    "t": "Christmas Day shooting at Mississippi Waffle House leaves one dead, another injured",
+    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTy1MMTdrLVlOVEMybFFYcm55eDJ3bEl5TUlIZTNHS2pmdm8wdXd6aG1NZWowSzdMNkt3cHRIMnNnSUZiZjNjdTlCUDNIaG54N0UxNjMzZ1doMzY4Y1ZQSlQ3UV9QcTJPYzctOG8walhwRDZLVF93T2E4SXN1cFk4WHBydUdsLXdqYlNCLXA3blhKYkxoQzZwaVlPWE9IWkh1cHYzV3BRbWRuUQ?oc=5"
+   },
+   {
+    "f": "business",
     "p": "2026-12-27T11:00:00+00:00",
     "s": "WMUR",
     "t": "Global billionaire count tops 3,000 for the first time. Here's the country that had the most",
@@ -193,10 +177,24 @@
    },
    {
     "f": "business",
-    "p": "2026-12-27T11:00:00+00:00",
-    "s": "Travel + Leisure",
-    "t": "Prime Members Get Exclusive Access to Amazon\u2019s Best End-of-year Deals\u2014Up to 83% Off",
-    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMm5TcFJzRFBVX2pickV3ekswZU9vX3Q4bmp3QThsWDZlRWZzQUY3ZEQ4bjk4c3dhRjhJdE1WTlh0QTlGZmd2MzNYVXJjMkJDalhGMjlmY0gzdWk4RWoyWUlhNFBRUVl6RHdIZmRQS2ZudFZEWDB1SWQwdzZvVTg3Z21kblNnakx1Ny1IRmE0R2FKeS15YmpuYy0wQm5lNkVmcG9Ec0FGMA?oc=5"
+    "p": "2026-12-24T10:00:23+00:00",
+    "s": "CNN",
+    "t": "How traveling by plane will change in 2027",
+    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tSm5tbE9jRmZfRS1fZjBpUzBlTWJleHRrZEE4Q2JfNkdoMC16QlpadWRsZEVyWnRCY2NzMnhTZW0xdzBSc01Kbmc4V3VCWkgwYlJUblA2T1hDMkozVF90aURIN2JJWHRzTy1Da1hhQkZ6QWpRekVnWGNGWQ?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-27T17:05:01+00:00",
+    "s": "Yahoo Finance",
+    "t": "Will the Stock Market Crash in 2027? What History Says.",
+    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcWxkajRVVUV6T1dLbEpHSC1ldGxSVkxSams0SktXc1laeGgxWDR3VVQzS3FWQUF6NUhONmxoeFVKb0tzc1ktcVZZNG1ZRXE2R1FaRFFCVWt5S0pBbVowWjZpd3RSQWRpeUhBTWVfcjJtNldSbk56N1FRZmdEN0pyc2wxcUZpLWhLUjVlWXN5VVhNQ05uUW9uamFsM3U?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-27T18:12:01+00:00",
+    "s": "Fox News",
+    "t": "McDonald's plans to test extended operating hours and a simplified late-night menu in 2027",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU2VxM0xXaUVFLXNKdkZueldHeDRPREFUZXhfdHZZQTB3Tmg2dGRxX1c5ejFuaEQzTF9tZWdFUmtPd1Vhd2hBSTJ3S0QxdVpqWXlHQVdiNnBZRlp5UVdybV90RFM4d3BTdjZScmxZTXVvYVA0elBweUdPeGNpdjd6ME5fSVpsVGFHOUQxQ3NVbV9WelFVWkNWMUpMWVRsZUd1TUpuM21YZms3V0dNeDVqNWdn0gG3AUFVX3lxTE5iOUhBLVV0d0RnaUlQN1FRbEd5UUx6WDdUSE5ISVU0aG9nSzlZMnpYOEhVNGNLU09BNFVFSm44U0xpREQtd3lqZnBVdVZLVlI1QmZuY09JWFUtblh0Vlp3eFlfTEN0X1A0azNMSlY3RjZJSUY4emJrNk1qOVpjX29TQkFBbEs4VFExblVuOTFXTGZROGFPd18tQk9EdE5ZNnFaZ0RZU3NkcmFZei1id2ZnUUZjdzdUcw?oc=5"
    },
    {
     "f": "business",
@@ -207,59 +205,17 @@
    },
    {
     "f": "business",
-    "p": "2026-12-26T18:18:35+00:00",
-    "s": "Simple Flying",
-    "t": "United Express Bombardier CRJ200 Squawks Emergency & Diverts After 22,000-Foot Plunge",
-    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdnRacm1UYUJyd1RPUFczQzV3UXdjS1RiaUxjMWF5S1ZHQjZ1dWtNWGhyTjdRa0RhakpGbm9PQmc0Wm5SSzRvdmNCbmhCekxXN1B2aFUzeVdPbnhiSUljM0xISHNaeEhNUDNRMkxtZV8waDZ2SWNpUmdZZ1hjZUdkOHJHWHE2NklJOGwxMHVMRUdXaHBoNkZNU3ZQQnVFNGlycTJQUg?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-26T15:21:31+00:00",
-    "s": "ABC7 New York",
-    "t": "Man charged after Newark Airport shuttle stolen with 4 aboard",
-    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZGQtWExJNU5EMUMySC01Ml96WFNCRzM3dkt6RWEtTUxvd2FQNmhJV0MzZGdiR3NUMVBnUUFfWjZkYWh2UG5MR2VaVEJET3ZyeHVUYmNxVkVSV0hYbjRVSGxkczBaWGJvN2RlR1Q1SHVTLUIzQ2JxLWY1dWIydkJlUjgzZUZYRDlsT084SNIBkgFBVV95cUxNbEpTZ3E4UkJSc0RmRFk2ZHlZZWJlenhSdHZrXzBEakxqNGJzOF94SDhqc2VlVTFrN2JWVXFJQ3h0Y2VzVE5kUkFIU253S3NhNzZOa0p2a05paGw2UFhZaEcxU1p5c2szcTl4R1duRk9qbm16cE1EQ3h2RUExS0Z5dkFMMWpPQjM2TjBoT3B1U01CZw?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-26T14:53:52+00:00",
-    "s": "NewsNation",
-    "t": "GLP-1 price changes are coming \u2014 here\u2019s what to know before Jan. 1",
-    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RUmdPZWF3ejdoUklMT0NDWXBHT1h3M1JUakRMSDFuUE9NeWN0RHROZW5WUnFwWEZBcFRDVXNkcFc2aUd0Y3lHV09HODkxNVhwQXJoODI1MzJDUkVSQUxpclZyeWZIU3pHTEUzeEY0X2XSAXZBVV95cUxPSlJvRld6cWpXMklpSUZyWVlhaDhCNXl3UVBYempYZjhKWGRuOXVhZ2ZTQm5ramxPTWt3VGllbGNZS1F4YzVmc0k3ZGpMSXhXQTdHUlQ3dHBZdzFPN0JKZDlZb3hGUGl1OGVRdHJKaWFvWExzeS1n?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-26T05:02:27+00:00",
-    "s": "Financial Times",
-    "t": "Amazon falls further behind Starlink in satellite internet race",
-    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWRROThHaTJSRWhLTjQxcklIWWxjdzJFVEtITmpHUDh4YXF6RjdpWHpEb1F4QzBoODgwVGZPVy1YVmk1N1FsSXBfM0NGOG9YVkY3X0ZoSVU3cW9rWktVOWJ0Ukx1UVFHYnFYTXBYdFVIZFgtZ0dwSUlySUFkWGlfVGg3c1g?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-26T17:01:01+00:00",
-    "s": "The Motley Fool",
-    "t": "Prediction: A $3,000 Investment in Nvidia Made Today Will Be Worth This Much 12 Months From Now",
-    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdmNWcjBtNEJudHNRX01BSldHTW92a0JKSXFTV1NjMnJJd3FPclJFZEI4akFmRFc4NXBEb3JKM0hkaDNYX2V5a3ZHZzNucl9QXzJpeUZxWHNYYXlYMDM4SVVmRGQ0NzRvVFl4Wk1lQjFVdkxkMVZ0eTVLN04zb29vTW9YOERHUGtQaFJTU1BKRXZrWmhuVW9jV0Flb1JscVpaZXNUNDNLOVpWeUwtZW95RU9QNC1yRFBhSzNRbWt6cGVfZTlOWjFrSVdOeG5BN05IVkFfTWZ3?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-27T02:16:00+00:00",
+    "p": "2026-12-27T04:15:00+00:00",
     "s": "Bloomberg.com",
-    "t": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
-    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZnozbmtRTkRKZ1I4YXE2bTVtNlU4Yi1xal9mV2drSFpqYkhxSVdud1BDb3dFQnFhQjN3ejR6OUo2OTRnNmtKRjZQaEt2WE9rRnN3a2JDNmkzS0RQZVdSbW9BbGFFYk9qSThDSDJ4cjVMSVZLQmg1TTFUSDdtLWRfT1ZpZVpDTXkydlFvd2gxSTdMUDUyckhLS2wzVzdCazVzT0ZPa3lMcXh4aTRxSVR0TDJZU28?oc=5"
+    "t": "China\u2019s Stock Market Group Calls for Coordinated Support: Report",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS25BSU5HVXQtTlBPeE9YZkJHMExTUXF5MmlOZTFuaWZ1RkVoaktuZmRRbE94dlJrRTFRRjB6T1pYTWlZamJGeGljY0RoNnl3T1dueTg5eHJkQWlIeGk0d3JhelhQQjBHdkJQRXJJRHpTdUNiUXhpcThhLVpfNDFfVXF5ODFZTldfdDY4S0M2eGNfVVVoOXJPd1lLaUNkb3RuMVpELU1LVFFoQWtFYjAtVmxYM1E?oc=5"
    },
    {
     "f": "business",
-    "p": "2026-12-27T11:04:57+00:00",
-    "s": "Colorado Public Radio",
-    "t": "Jobs a sore spot for Colorado\u2019s economy",
-    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUVjVoV3k1ZGpLVzZwaFRjUDgzdnFGVDFZUE4wcUtISGZWaktZcUNiNURfdDhhc2pUZ0pYLVdjWWw1Zi16OUhNSkFvcUdLVkhlNVk3R2JHQTVXRXRzQjV2U0VEME9hZHJhb1B2aQ?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-27T12:19:25+00:00",
-    "s": "Fox News",
-    "t": "Blood test giant's data breach exposes 2.45 million patients",
-    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWUZRZ3VNRHdQNXJ1eXZ1TGhWd0xCQ3lIR3k4MUFRS095ZHVXUU9LZG5FbzlwQlNSUzlFX1dldlNMR3Vjb2lCVTZhTlFuaTZFTzNCVDhVeV82czlNU19wQjNyZ2V6ZjB4VUlPUVBvVjNIclJaUDVDeDFQemlPRm4xOTZkLWVpU2pQTDUtdHEySE3SAZYBQVVfeXFMUGJVTExaVklkOTZaLThqUWZ3dHFKbE5NYWtaeERUbHdnM2Z1ZXFIV0VVRzNsUHZfN2xreXdyNjFpdklUZkNGSldxY1l6eGFoQTlqUkhCdlN6R21fMUxNR1BBT0JPc1AwMlZ4VTRpQjVWcWpsa1hES01aRUpydWxHSGZLaHd4YzBvOWJvYVdtQkQ1T1BFT3h3?oc=5"
+    "p": "2026-12-26T23:04:00+00:00",
+    "s": "Newsweek",
+    "t": "Ozempic, Wegovy Among Medicare Drugs Getting Cheaper January 1: Full List",
+    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWDdvaGJVa0VCYm01N25QUFRwUS1kODdQVC1Cc3RzTHM1T0Y1RTlIZEhNZDRRYktqYXdNbGFra1pBd3NpVkJGM1pPVHhSOWRXWmlNNG9lbkNaNU9LQ1NBTE1XUXZGajVXVkZhc25QVzJvNG5nbXFLUUJJVTlycTlUaFNyXzF3dGtsVGd0dFNCZjFlSThTNHp0allvVEZLdlhYUkd2MDV6SXA?oc=5"
    },
    {
     "f": "business",
@@ -270,129 +226,10 @@
    },
    {
     "f": "business",
-    "p": "2026-12-26T19:09:13+00:00",
-    "s": "Newser",
-    "t": "Altman Wants New AI Agency",
-    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZU5jOEtTTzh5c2I1WXQ0eEx4a2VwY3VYOGZ1Sm10VTJDeUdzNlFfTkVrWnVuVGRybVFIem1TTXBYQTRLcFBwbWpCbFp3TG5kZlExbjlab1dwVnZWaUJVN2hLLXpvU3J1Q0hIVjMxRjBDV1hLQkV3RGR5djBtU3BZR1FyYUZTYjBISFFFdDQ3cmlSa08zOFgxYTIzdzQ?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-27T08:27:00+00:00",
-    "s": "New York Post",
-    "t": "Jetstar flight forced to land 460 miles from destination after missing airport curfew by less than a minute",
-    "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNEM5UDBGU3FCUVhOY25FbksxTF9LalNRc0NuX09lMVJOVy1TY1VjUkFRMlg5ZzZpTjlYUUk1WTlULTRHdXlLT3ZEaWZCaFZmLUlSWk5zbEZnOU1BY0hDR3ItLTRWWGZuUlJmbWJNdHhqMU80bkZyYndyaXpDYjdHYTBLdGhGd05XT2R2MHZSYmlNSFV4c2tJVFctOUxsZlp6WEd3M1JUanpmUWZQbWRBWGZ5VklDZ3FYek5ZWXF1SjM2YzluZ3VlY3JBVFdoQ2dzeloyZmxMQWhiYVY0RlZ4Y0xsVQ?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-27T10:01:57+00:00",
-    "s": "The New York Times",
-    "t": "Warm Weather Disrupt Peru\u2019s Potato Harvests, Forcing Restaurants to Ration",
-    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWHRUNnJ2RkxsaVNFLTVOeThDNHcyMmlpRDJyT3VGdDBiaVRWWWxzN1JOUndMTnZnS1EyMjR0aXFjZ1VTQ1ZqQl9Ka2p2TjhGaU51d2M0VXNxczNTVzFqN1NFVFBieWktc3NKcUZEOWVUUmlhdk5QMzZTXzJ1aFBQUWducWxueHJHOEdlMQ?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-26T11:36:02+00:00",
-    "s": "The Motley Fool",
-    "t": "A Special \"Bonus\" Awaits Up to 35 Million Social Security Retirees in the New Year, Courtesy of President Donald Trump",
-    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZEJXMHA1dHNjN0xScmMtaVFHYU5Tb0ZnTHBIZmRFVmZxZ0tOVHpKemUxTXB5ZkVaTTJMQVRpMFRUMFh1M0ZpUWktR3BlVGxXYjlvRGY2UkdxaEdXMHRtOTNEUGVHenpRVE9DbkVlUUtBVW1TRWdYUjZXcDZrTWdsZFpkS2pIMVM1dXVnV0lEQ0tZeGkzSmx5eVo2NWRyZjUzT0JPZU1VdXNzT2lSN0xNckxFVFphcDRyNFFJTlVrSDYzel9UTHp1UjVkaDRvcUdKU3NfYnFUMHM0V0pGN0R2cw?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-27T12:00:00+00:00",
-    "s": "The Verge",
-    "t": "How China\u2019s EVs became an existential threat to the US",
-    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRzdZZlcxVy1JbUVFQlJOY3czYlJQWEZER3VlMUxPdDdoenZGMjZmWjVfZEVNUG1NTGdXSm5UQlZKaV9XUV9hWkxHRUI3d2daUzNSbVFWZHY4cmhQcDBMZEdIcXNfX2RlNElzS1B2bDFPWE9ZcF9qc0lrZVZYeVdNWkpXWEVfRnQwWTdqZ1VGTlg?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-26T14:09:00+00:00",
-    "s": "WBAL-TV",
-    "t": "Simple steps that can help block cyberattacks - WBAL-TV",
-    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ3AtTFZBWU5RRmgtRkRXZnMtRmsxamprckdMbVVoTnoxQ2NZdXFIUDhtODN0WnNvU1g1T1hCa0tjc3hDczB5RGhzaDNPT0NOUktUZzRVckxnSjZSWVNGREZrbG1EeXhIUWxrUVVhdXZSQXBTQlZ1X05QSlltQTl0TEVka1lrWjB6TWxjd2tzNmp3Zw?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-27T10:00:40+00:00",
-    "s": "The New York Times",
-    "t": "Writers Facing a Shrinking TV Industry Find a New Home: Advertising",
-    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMTV3VExicEcyWEpzWTYtOFZhS0tLY2pxMDdhU0pPbnQ1Qzd2azhMNEtWWTdoMUVYMkdRVjNScjNTR3ZVOEZ6bEY0cDlaVHJtYkx0LUV5YWNNa2x0NEx6MGdUS2g2aW5ydjhydDJUWGhFVk4yUXF3ckVhNFJzR1M2dUh4bEZ1cmJwQzZOX3R3?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-26T19:03:38+00:00",
-    "s": "Reuters",
-    "t": "Why fire departments are waiting years for new trucks",
-    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN3VfZWhxWVZrT0htSkdYRDlEZnhkQVBkZWJYYlpSa0dhWUpVQkxKR2tCUkYxQWRxV2t2LWZlQzlidFE3ek51RnhzcjcxVzM1MjZVcHkzX2VqZGVQeUNoY2IxdGk3bzRxV20zSG5oOXU0Rmp6bFdsa2RMaHBVbUV6SDZvbFJyVmJ1TkVjYUlYaklhRGxHbnlnbkhzRE1PS29EVmFXV3lFQTh6ZGs1cXVKZkdwTEE4cENJYjdya3BpRTJoNXhIV0E?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-27T14:39:30+00:00",
-    "s": "LoyaltyLobby",
-    "t": "Marriott Bonvoy Points Now Worth As Little As One Tenth Of A Cent?",
-    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNUNWMFE3VkFUTWJNdlBwdkc4aEpWQ25sd1g4ZzBiQXVxcUpyM05uUnNKcVpFLTdhZlRjWmJzbG05TnZObUxZOTFhMWpaS2RDZ0hta3YxNXlrS3dXaXNDQmwyX1BXMTV0VVQ1UEQ5SVNyR2xaV1Y3M2oxa0o5ak5VTVZpZVVpZnpBR2hLbk9EWFY2Z0ZIM2hLNml5ekJnTXRINmU4eg?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-25T22:54:00+00:00",
-    "s": "The Hill",
-    "t": "LinkedIn founder warns of \u2018cybersecurity apocalypse\u2019 in 2027",
-    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUUQ5WGZUUEY4R3RYNi1YdnJVYkZGZHNkbERFLWVKMG1pNmV4cmVHNWluVG01cjZaeWljeFdRUjlFaVVITndOVV9wc1N5LVM3bXNmMHljcXVNLXIxU2M5Ymhfa2RmazIyNklYR3lMbm9HNkFVQS1RcHcxeFNDOG45REhqNlVITUV2RHhWNl9WeVlfd9IBlwFBVV95cUxPNTFPLWNTNGlSTHRTX25kQ0EtamExZEZPZElIUDl0d1pPYjVpUFdCcFFuUlBsaDMteGhMTUoyNXNVU3I2V1RaWmpsOE9vcm1sbzY0ZVh5eVhod2tyYzY3NEdRREhHUUVwcWZiUUlWNGVLNWEtWjd3Q2wwVXNoZ0RhN19heWlyRHFhUTdDakJULWZKSTRqbnhz?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-26T05:30:00+00:00",
-    "s": "Cleveland.com",
-    "t": "Delta plane carrying 196 people slides off icy taxiway on Christmas Eve. What happened?",
-    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX0VfaTdtRHdmaHhEMHFaZUlFeWJKRGNYRTZVbUIxX3BuNFV3SDdzdWx2SEotTm1TZW9LM2RhcmpicDBwUUpYdHRiWWFfblgtdHdlaTYtVUgwOG1QZDdIM3dYMDhzVkNOT1FWWElkQ1VzVHltOUFZbWpFWXJTMHBMUzhnbDFEOHJGZU5KZjBZQ1BWS0czMDNlVVJmS1ZoME1IZzRLVWRqX245bG91SWdPLU10RGRJck5DSWlCWVJiYkVRVlVpZFJLYtIB3AFBVV95cUxQelpCYjJPNHZJUGE4Umc1XzRnc2FsR1MtcTBmOFZ3WFY5ME9xTktERTdMLTZhR01reTIzdHRJdEJIN1Z3VWZIaXpnOGVyWWN1SUlTOXFvM3lSRWFWU3hMTVN2bFlwaURjNGtKSlh2THJVZXFFZ2lzV3hXSmJfRUcwWEVSNHczbld3LU9zX1ZTSUQybHE1Ny1Da3hIZEJkQ0UzdVBjVTBMRG5pYmUxT3d4X2pDMS1rRXpFa1pvMDU3OXFJcDlxcTNmSFl4YXhEcXJpa21tRlQtZXlLR05z?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-27T15:22:00+00:00",
-    "s": "Newser",
-    "t": "Altman's Rural Ranch Has a Prepper's Vibe",
-    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONGcwX0RMZ3dEaWlxcldEMGg2dHdNNEFORVB4T2VmTWZlanRvQTJ1TkJTdTBUOEtKU2hHZzhlMVRuUV9oSy1VLWQ4SE16UlN3M00yWDF2MlNjTGdSZGFKOEZnOE5SckZEZllKRlFRUXV0RjdKUjU3Y1JiU2ZXRVFfVGdRZW9obWc?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-26T09:56:00+00:00",
-    "s": "Fortune",
-    "t": "MacKenzie Scott was a waitress worried about rent before she gave away $1 billion in one gift",
-    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ3BINzhSVXFTSS1nU256M3RnYzB5c1F0S3hsM0tGMkFIMG1YeVc3MmJnZHVpNEt1OTRZaU14Y2FMNnIzdFpyZnpxeFhJRUJzczVsbmJQRDFYd1NVZmZTbEFVTEp4LWhVeUJXR25taEJuYUpTa1E4X1dTV3hXVlNXYTEwNnhWck5VWFA3ZnR6cC1Fa1h3SlNGY19UWFh0cjR6d3VrY041ZnZOWUV6WmZRd2lHSm8?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-26T19:22:17+00:00",
-    "s": "Bloomberg.com",
-    "t": "Houlihan Terminates Head of Special Situations in Middle East",
-    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVkRwT0xVTS1hOUt6cjdkcUE3RkJsTV9XZS1pamVuZ05ZcVlBYmtOWVE3aGhWQ3dHVHdpREVZRm12WkhseTRsMkRqQnJHN3JuYXFzN1ZjNVFvUVg3WlpNOWxzWHBZaHc4SDZtTkgzX3BWbl8yWXd1YlhSX01xUlNrWGNla1NJNllVbnotZUlwbk9NaS04UXlNYTFrZkc5VUcyTzVqMW5VU0Z4NUN1VFNxVnN3?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-26T19:12:40+00:00",
-    "s": "NEWS10 ABC",
-    "t": "Schaghticoke restaurant to close doors in 2027",
-    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTGhxV0VCVXZKTy1BRk85LUY1aWdxQjA2LVZxbHB4dVVRM19QQmg0dHRteW9lMU1ZLW1TWC1WNWc2MXRQVklOYUZFV0RWeExJVmxSUmE0U1p1cGRkZVhTZG9zUlk2X0QwNENFNkkyMDZMdktFS0x3SkhXV0R3Y3lVTHFwNFQzWXIwa0xRLXU2ZlA2cGowLWE3UXdGMHFvWjDSAaQBQVVfeXFMTnFZejFRSnhiYVF0MEt1cTVTUkF1cHozX256T3ZTaDVKSmJVQjBSUk9fZDkxMkdDVURaOWhaamFNc0h1dEJmV3RxV3JHR3NKeFh2aFNvdE9ROUJCSXZyY3FNaXNLV01vWjNlVWNicC1INkZKUHFLQ1pFQmFfYV9Wa0hFZHU2VXhqOWFEN1UzSjVvM2lYU0RvVUhxaFdTTFp4WWFPU2k?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-26T09:00:24+00:00",
-    "s": "Fox News",
-    "t": "Retailers are closing out 2026 with big price cuts \u2014 here's what's worth buying",
-    "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ldlN3UjZtMVI4LW4xbDc5N3FPdmFNQThCZktjc2hXbHBxUkZFT0x3QlBRbUZwVVFUYXRKLWxtTS1lVU9oUUtTSXdKVGt5RVRjaGlENXN3TUNsWjg?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-26T23:53:15+00:00",
-    "s": "Gizmodo",
-    "t": "Report Says Days Are 32 Hours-Long Due to Overlapping Tech and Media Use",
-    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaUNiZHVXQW9mSTVaYWlUVFFDRnhmNXcwYUNWUXFqM3F4QWljNk90OTdwTmJGZm1wUDFneUhyZTV3ZjBoU1FoT20zbkY0OEp2dThPWU1sTU84M3dvVkY4YnBDaHprcU9SQW5DaWVKTGdYZWJjSHZ3Q2FHMjZORkZXbWt2cG5waVZmdk4wdTJ4T19LMnk0NTQ3c1Z2OGNHUQ?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-27T11:00:59+00:00",
-    "s": "Fox News",
-    "t": "Drinking on Ozempic or Wegovy? Here's why your regular glass of wine may hit differently",
-    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUjR3anE0a0R6ZjgxUGNLNXZkbnJ5dFJHczg4cktadHFRczFFc1I3QlRQS04yR1VpNjRFUlZaSGxiMFB6VVpUYzRSVTdkaTZhNmRDVGJSc01KdnF2YkdrT0hlb2FFQkJ2eGUtbjM2cFpqd1RCckJUN21QSjFPQ2gwVUJxaDF5RFAtMWYtU0UzMkJYeXZmTk85S21ITnlNcFhwNXhhaTB4dlVSa3JNSUtrdVhn0gG3AUFVX3lxTFB5Wks5VmpiaXE1U1duMEJhWGZHM01tNEdBbVFWY3FSWHlvZ2dKSEljay1xSEtyMy00eEN3LXZJQjJnSHVzNGh6ZGRpMXlsWFc0V1ZLbWRBT0FDX3RFeE5BNXhqc0VnTldxWVNMeUpMNTRRTzFyS2JreHJMU0lGVloxU2ZJRmFEX2owUkZrNVBNWXVTcWF6dkYtY1R1dmtWb2hJb2dETkgydXpQeXkzUUlDSmllRlRWNA?oc=5"
+    "p": "2026-12-26T15:21:31+00:00",
+    "s": "ABC7 New York",
+    "t": "Man charged after Newark Airport shuttle stolen with 4 aboard",
+    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZGQtWExJNU5EMUMySC01Ml96WFNCRzM3dkt6RWEtTUxvd2FQNmhJV0MzZGdiR3NUMVBnUUFfWjZkYWh2UG5MR2VaVEJET3ZyeHVUYmNxVkVSV0hYbjRVSGxkczBaWGJvN2RlR1Q1SHVTLUIzQ2JxLWY1dWIydkJlUjgzZUZYRDlsT084SNIBkgFBVV95cUxNbEpTZ3E4UkJSc0RmRFk2ZHlZZWJlenhSdHZrXzBEakxqNGJzOF94SDhqc2VlVTFrN2JWVXFJQ3h0Y2VzVE5kUkFIU253S3NhNzZOa0p2a05paGw2UFhZaEcxU1p5c2szcTl4R1duRk9qbm16cE1EQ3h2RUExS0Z5dkFMMWpPQjM2TjBoT3B1U01CZw?oc=5"
    },
    {
     "f": "business",
@@ -403,31 +240,31 @@
    },
    {
     "f": "business",
-    "p": "2026-12-26T18:17:00+00:00",
+    "p": "2026-12-27T10:01:58+00:00",
+    "s": "The New York Times",
+    "t": "Warm Weather Disrupt Peru\u2019s Potato Harvests, Forcing Restaurants to Ration",
+    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWHRUNnJ2RkxsaVNFLTVOeThDNHcyMmlpRDJyT3VGdDBiaVRWWWxzN1JOUndMTnZnS1EyMjR0aXFjZ1VTQ1ZqQl9Ka2p2TjhGaU51d2M0VXNxczNTVzFqN1NFVFBieWktc3NKcUZEOWVUUmlhdk5QMzZTXzJ1aFBQUWducWxueHJHOEdlMQ?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-27T15:07:00+00:00",
     "s": "TheStreet",
-    "t": "161-year-old mall retail chain closes nearly 40 more stores",
-    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTDN3MXdnZmxwNUoyNDRlNFNrRFRmeEZZcmR2RVExRjZrV0MxM1dBN2hRRjNBMEFYS1cwVnpNbTNuaERmZEw3QnpGa1VtcjhQSU1GSlVyU2Vnd3o1WWhlajQ1bC1TZm5FSmdnU2tMRmJrSVhLaU1VczFfTW9JcVRUSTZrN29XSkFFMTM4anVNX1oxZw?oc=5"
+    "t": "A $2,700 engagement ring gap is shaking up the jewelry business",
+    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMmZ1eEM0Ul9zNnF6YzBjNUdVSlUxSGJna2IyOExsMTQwRVVVRUlvNGhleHQ0UlI5TzhJdFRsc1huaHFBUjRIbDJZeS1ULW9rTFlwZTVJbjYtMFBHd0hzUzJfcVRhdkQzQW5XV29VLUhNZ3JhUWFKOW5uUmFwdWJhVlcxa1hOYmtTNVIzS2RKblpBdUlIajJWaXl4azdUNDBV?oc=5"
    },
    {
     "f": "business",
-    "p": "2026-12-26T02:00:00+00:00",
-    "s": "WSJ",
-    "t": "Silicon Valley\u2019s \u2018Willy Wonka\u2019 Helps Rescue Tech Founders From AI Despair",
-    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VcVFLbk9BVFpUaXVTZDRWT2R0QTFseEwzcGJ6NHJMeWJZQS1YdmRWYXB3OHdaVGRXMFVvVGhtSk1xZTlRNGJhYTMwX2ZkR1pqNktDQlZMV2MzRGxVQmxLYTRGUFhDLTNWbW82a0Ywbjh1ZDRwTVh1eF9kVEVUQQ?oc=5"
+    "p": "2026-12-26T19:09:13+00:00",
+    "s": "Newser",
+    "t": "Altman Wants New AI Agency",
+    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZU5jOEtTTzh5c2I1WXQ0eEx4a2VwY3VYOGZ1Sm10VTJDeUdzNlFfTkVrWnVuVGRybVFIem1TTXBYQTRLcFBwbWpCbFp3TG5kZlExbjlab1dwVnZWaUJVN2hLLXpvU3J1Q0hIVjMxRjBDV1hLQkV3RGR5djBtU3BZR1FyYUZTYjBISFFFdDQ3cmlSa08zOFgxYTIzdzQ?oc=5"
    },
    {
     "f": "business",
-    "p": "2026-12-26T12:02:34+00:00",
-    "s": "SFGATE",
-    "t": "California's most expensive home sales of 2026",
-    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ1RDcWdfRk5WQTE0WGFTVy1mWHg0Y0dvN1BfSy02UzVBc09vRjN2RU1IMWxsMXF2TE1wYlp6UFdBUDdpQlJnbjc1dUhwUzljUlU2RW50MTJhek1uMGJlN25SVEZXZkNPSWlaUUJOaERqcGhKSXYzeUtCWTM0QTkzeGQzYmY3NFFGRlJ2c1FQTlBtc0lTbEE?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-26T04:02:35+00:00",
-    "s": "ABC7 Chicago",
-    "t": "Home Run Inn Pizza recall alert: Chicago-area company recalling more than 55,000 pounds of frozen pizzas due to plastic, USDA says",
-    "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNS1pGRGJjQUlWNUpIYnRYbkpoZUdnNkg4QWNPSEk0dVYtSUtJYl9WcEtyRUJBb3ljUldadjZTLWNhQXBjcmVXN1RHV2cwTGxSZ2JDVy1ReU1vRXNtNmdRMmp2TDUzMGMyaHdTVGZ6QTd2U0RaT1VhT0Q0Y05kRmRHampuTGNZWGFQNVNOOGFSV2RjOVZiU2RTRVlzTWNFdGN5TFRUVWJXZHpwVU9aVEtDUFdERnV0YmdUQkF0a2pzVFBkbDIyTTFQMHZWaUk3NmRTOTNQWUM4N0I4UlR6YlVTTGlHMFRxekQ0STk00gHwAUFVX3lxTE9QUWg4X0JwS1h5VmJCN2hVbXktWl8xYkZtUUFSUW1lRlc0QXVUekU5Wi1wWlNfVmZ2MjNSNjlpdDItQWlUYm5oc3BQS0RhQTR2TUxtNXdxTEo3QlF1cW96NVFqTWpSbUs0dVNkY05sMDVudTMtSThsNWRCRW9jN1E3RlFOeEdDY0xlQWdzTnIycmRGRU1hR1BTa2tWTG1jOFBKZVdmWGxYN1c2djEtTENUelJodzhzY193NXNDZjB5Rmw1b3hyUGtVX2R6cGZ1cFh2LVl6RDVyZFMyTENKbDB3VWRSRHVkN3JmZ0VncV9uMQ?oc=5"
+    "p": "2026-12-26T08:00:00+00:00",
+    "s": "The Guardian",
+    "t": "From AI crash to El Ni\u00f1o: five threats to the global economy in 2027",
+    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQelJwX29GU0Z6UVhLSE9SXzZNLXJUM0lIUFM2NFVwTFIxelljUTBDUzFwM0JRWGRFSk5JYXZTeXVDRzk4QVZ4dS1RdUtBUWRhOGRFOGlQM2pMMTBnLUFLckhOTkZmekVuS3labExrNlkwWUwtMEdJekNEcF9fUXlDamx0RVF2OHJWSTNIcUNYd2hvd1FGVFFaOQ?oc=5"
    },
    {
     "f": "business",
@@ -438,31 +275,31 @@
    },
    {
     "f": "business",
-    "p": "2026-12-26T11:31:58+00:00",
+    "p": "2026-12-27T12:00:00+00:00",
+    "s": "WSJ",
+    "t": "Wealthy Buyers Are Finding Their \u2018Spiritual Home\u2019 in the Scottish Highlands",
+    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT1Jfak1KTnRNZ3kxVHdQWnkwaUsydEhIVEFqWkN1bGw1TFBVdGtWMjFyYjdtemxvdlhCQ2I1cWxGdVdZMGVmNmkwWExVR3hMaG5SeGtuQVRaRlpFZV9LT09PVDNqRnNPRUd4M21GbDFpSnp6Tmh3R1ZNMDB6VmdqbFJtSy0tbGRDTlM0Rg?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-27T14:13:45+00:00",
     "s": "Axios",
-    "t": "Workers don't want to be AI's fall guy",
-    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IZU5zRXFqdGU0YXB1c2dTYmkyRXlSb0t1bVFRRmE0bHlITS04Ri1sUHltLTRGdm8wcGE3SlZHZXJlMVJHYWNhbmk5NEQ0d2pJRTg1d1pzY0V5N2hEc2tXaFNLU3JVc2RfTjhHaDZ4R21IQU1kei1DUlBlVk5FUQ?oc=5"
+    "t": "AI is done waiting for your prompts, heralding a new era",
+    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tM2F3d0dzZjlSQ0ttWmFhbXVIRUZSUWQtZzRQQk1XT1dTSWJEWjdlaERlUW5wV2M4RUxLZ0hUZGlYdlowZGdHWnZxMy1KWTBfTUVfbnMyZ1NDZXBSY2dZRTRlS09zczg1LUpsLQ?oc=5"
    },
    {
     "f": "business",
-    "p": "2026-12-27T05:35:44+00:00",
-    "s": "Reuters",
-    "t": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5"
+    "p": "2026-12-26T14:09:00+00:00",
+    "s": "WBAL-TV",
+    "t": "Simple steps that can help block cyberattacks - WBAL-TV",
+    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ3AtTFZBWU5RRmgtRkRXZnMtRmsxamprckdMbVVoTnoxQ2NZdXFIUDhtODN0WnNvU1g1T1hCa0tjc3hDczB5RGhzaDNPT0NOUktUZzRVckxnSjZSWVNGREZrbG1EeXhIUWxrUVVhdXZSQXBTQlZ1X05QSlltQTl0TEVka1lrWjB6TWxjd2tzNmp3Zw?oc=5"
    },
    {
     "f": "business",
-    "p": "2026-12-27T10:00:00+00:00",
-    "s": "FinanceBuzz",
-    "t": "10 Dollar Tree Items That Are Identical to Crate & Barrel (For Half the Price)",
-    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KanJhQ0tLYk51ZFpDNHllbE55R0lXWFZxcHp4TUdMZlA4T0pLY2VoX3JUNl8wOXUwQWtHTHVBdWdMRDhud0Jsd3VlUzF2aEpRd1pnSzBRS0NMa3pqWGJVX1I0NDZsdk4yTVRqMU5haVpIUQ?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-26T19:07:00+00:00",
-    "s": "New York Post",
-    "t": "Iconic California Mexican restaurant shuts down on Christmas Day after parent company stops paying rent",
-    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcjVCeVZyOF9jazZoVXJHdi1vNjd6eXBBTFNjR0YtM0hqNkZ4bm5peGVueGdhMktoNDV4SklXMFVQYUZUNmtPSVlsOFRuMmxobFpOcE1PNGRjLXFBckVkaDV5YVV3RHJQUkNpYjM4QmlKT00zRjE0WG15eE5PQk1HclRkZXpuaEtwc3p4VTdnSlozZGtEYndXRTdUVm9xNlpfMzBVQWRZeTNlX19RTEE?oc=5"
+    "p": "2026-12-26T23:31:00+00:00",
+    "s": "WCVB",
+    "t": "Pilot boards wrong plane at Logan Airport causing hourslong delay",
+    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUTBaX2pSQ1hOUDEzUGNUS0xVRGpoWU1CMm82RVUzRGJEU1BsaUh4ZnUxa2VLTTQ2cXQ0RHdLR0E1U1l0TkxDX3hRaHE0djZmM1c2NmpKaFVQcG5VMFJNNUdQSk10WW9CV2Fja3ctbGNjSmhFOTJUakJ0MkFRRktNc3JTTTQwN1k?oc=5"
    },
    {
     "f": "business",
@@ -473,31 +310,192 @@
    },
    {
     "f": "business",
+    "p": "2026-12-27T12:00:00+00:00",
+    "s": "The Verge",
+    "t": "How China\u2019s EVs became an existential threat to the US",
+    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRzdZZlcxVy1JbUVFQlJOY3czYlJQWEZER3VlMUxPdDdoenZGMjZmWjVfZEVNUG1NTGdXSm5UQlZKaV9XUV9hWkxHRUI3d2daUzNSbVFWZHY4cmhQcDBMZEdIcXNfX2RlNElzS1B2bDFPWE9ZcF9qc0lrZVZYeVdNWkpXWEVfRnQwWTdqZ1VGTlg?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-26T05:02:27+00:00",
+    "s": "Financial Times",
+    "t": "Amazon falls further behind Starlink in satellite internet race",
+    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWRROThHaTJSRWhLTjQxcklIWWxjdzJFVEtITmpHUDh4YXF6RjdpWHpEb1F4QzBoODgwVGZPVy1YVmk1N1FsSXBfM0NGOG9YVkY3X0ZoSVU3cW9rWktVOWJ0Ukx1UVFHYnFYTXBYdFVIZFgtZ0dwSUlySUFkWGlfVGg3c1g?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-27T02:16:00+00:00",
+    "s": "Bloomberg.com",
+    "t": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZnozbmtRTkRKZ1I4YXE2bTVtNlU4Yi1xal9mV2drSFpqYkhxSVdud1BDb3dFQnFhQjN3ejR6OUo2OTRnNmtKRjZQaEt2WE9rRnN3a2JDNmkzS0RQZVdSbW9BbGFFYk9qSThDSDJ4cjVMSVZLQmg1TTFUSDdtLWRfT1ZpZVpDTXkydlFvd2gxSTdMUDUyckhLS2wzVzdCazVzT0ZPa3lMcXh4aTRxSVR0TDJZU28?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-26T18:18:35+00:00",
+    "s": "Simple Flying",
+    "t": "United Express Bombardier CRJ200 Squawks Emergency & Diverts After 22,000-Foot Plunge",
+    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdnRacm1UYUJyd1RPUFczQzV3UXdjS1RiaUxjMWF5S1ZHQjZ1dWtNWGhyTjdRa0RhakpGbm9PQmc0Wm5SSzRvdmNCbmhCekxXN1B2aFUzeVdPbnhiSUljM0xISHNaeEhNUDNRMkxtZV8waDZ2SWNpUmdZZ1hjZUdkOHJHWHE2NklJOGwxMHVMRUdXaHBoNkZNU3ZQQnVFNGlycTJQUg?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-27T18:22:00+00:00",
+    "s": "USA Today",
+    "t": "I tested over 30 cars in 2026. These 5 I'd buy with my own money",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU09udEwtMjUtU253TkFNcDZ3LVBwa3p5cHAwcEx6R01DclVLNlhiWEl1NW9Iamh2OFdEVDdkdEl5NmI5dTVpNDNRZml4bzJLTlo1M094OXR5akcwWWpLZ0Nfem5jb2cxd0g5NEJsWjFPSkU3YVBtWXppZnNoN1RjYjBqQzR1MDltZ3VMdEV3TjdmVFdmVkZ0SDdqWnhjbzFRT3R0bzBSUUxCN3VScjJn?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-27T11:00:00+00:00",
+    "s": "Travel + Leisure",
+    "t": "Prime Members Get Exclusive Access to Amazon\u2019s Best End-of-year Deals\u2014Up to 83% Off",
+    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMm5TcFJzRFBVX2pickV3ekswZU9vX3Q4bmp3QThsWDZlRWZzQUY3ZEQ4bjk4c3dhRjhJdE1WTlh0QTlGZmd2MzNYVXJjMkJDalhGMjlmY0gzdWk4RWoyWUlhNFBRUVl6RHdIZmRQS2ZudFZEWDB1SWQwdzZvVTg3Z21kblNnakx1Ny1IRmE0R2FKeS15YmpuYy0wQm5lNkVmcG9Ec0FGMA?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-26T09:56:00+00:00",
+    "s": "Fortune",
+    "t": "MacKenzie Scott was a waitress worried about rent before she gave away $1 billion in one gift",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ3BINzhSVXFTSS1nU256M3RnYzB5c1F0S3hsM0tGMkFIMG1YeVc3MmJnZHVpNEt1OTRZaU14Y2FMNnIzdFpyZnpxeFhJRUJzczVsbmJQRDFYd1NVZmZTbEFVTEp4LWhVeUJXR25taEJuYUpTa1E4X1dTV3hXVlNXYTEwNnhWck5VWFA3ZnR6cC1Fa1h3SlNGY19UWFh0cjR6d3VrY041ZnZOWUV6WmZRd2lHSm8?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-26T19:03:38+00:00",
+    "s": "Reuters",
+    "t": "Why fire departments are waiting years for new trucks",
+    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN3VfZWhxWVZrT0htSkdYRDlEZnhkQVBkZWJYYlpSa0dhWUpVQkxKR2tCUkYxQWRxV2t2LWZlQzlidFE3ek51RnhzcjcxVzM1MjZVcHkzX2VqZGVQeUNoY2IxdGk3bzRxV20zSG5oOXU0Rmp6bFdsa2RMaHBVbUV6SDZvbFJyVmJ1TkVjYUlYaklhRGxHbnlnbkhzRE1PS29EVmFXV3lFQTh6ZGs1cXVKZkdwTEE4cENJYjdya3BpRTJoNXhIV0E?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-26T05:30:00+00:00",
+    "s": "Cleveland.com",
+    "t": "Delta plane carrying 196 people slides off icy taxiway on Christmas Eve. What happened?",
+    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX0VfaTdtRHdmaHhEMHFaZUlFeWJKRGNYRTZVbUIxX3BuNFV3SDdzdWx2SEotTm1TZW9LM2RhcmpicDBwUUpYdHRiWWFfblgtdHdlaTYtVUgwOG1QZDdIM3dYMDhzVkNOT1FWWElkQ1VzVHltOUFZbWpFWXJTMHBMUzhnbDFEOHJGZU5KZjBZQ1BWS0czMDNlVVJmS1ZoME1IZzRLVWRqX245bG91SWdPLU10RGRJck5DSWlCWVJiYkVRVlVpZFJLYtIB3AFBVV95cUxQelpCYjJPNHZJUGE4Umc1XzRnc2FsR1MtcTBmOFZ3WFY5ME9xTktERTdMLTZhR01reTIzdHRJdEJIN1Z3VWZIaXpnOGVyWWN1SUlTOXFvM3lSRWFWU3hMTVN2bFlwaURjNGtKSlh2THJVZXFFZ2lzV3hXSmJfRUcwWEVSNHczbld3LU9zX1ZTSUQybHE1Ny1Da3hIZEJkQ0UzdVBjVTBMRG5pYmUxT3d4X2pDMS1rRXpFa1pvMDU3OXFJcDlxcTNmSFl4YXhEcXJpa21tRlQtZXlLR05z?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-26T11:36:02+00:00",
+    "s": "The Motley Fool",
+    "t": "A Special \"Bonus\" Awaits Up to 35 Million Social Security Retirees in the New Year, Courtesy of President Donald Trump",
+    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZEJXMHA1dHNjN0xScmMtaVFHYU5Tb0ZnTHBIZmRFVmZxZ0tOVHpKemUxTXB5ZkVaTTJMQVRpMFRUMFh1M0ZpUWktR3BlVGxXYjlvRGY2UkdxaEdXMHRtOTNEUGVHenpRVE9DbkVlUUtBVW1TRWdYUjZXcDZrTWdsZFpkS2pIMVM1dXVnV0lEQ0tZeGkzSmx5eVo2NWRyZjUzT0JPZU1VdXNzT2lSN0xNckxFVFphcDRyNFFJTlVrSDYzel9UTHp1UjVkaDRvcUdKU3NfYnFUMHM0V0pGN0R2cw?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-27T18:00:00+00:00",
+    "s": "EatingWell",
+    "t": "Never Buy Canned Tomatoes If You See This Ingredient",
+    "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pVXdoR3NLdXpPLUR5eWpRTnUwVFdLZk9DNGp0c0VEOFdjYnFLS0Z2NV9SblVKV3JTQ2czQURjeTNZLUsxem5SMlp1V3VaZWFjLXBVdjlaMHlpYWlubFFhT2JOVXhqVEhURWZaeA?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-27T10:01:46+00:00",
+    "s": "The New York Times",
+    "t": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
+    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVFF3OUdrZG5CV3VIdmMzWjZKVmtkNDB2NjBwb2ZrQl9Cc3M4Y1hMUC1HeVQwdkNKSXQwY0dqT2lWcXcwQmNZNHpPOVRlMFlublRqMkZxVHFYT3RIZWtJZ3UxeXZOLWVTSWFGUUU5SVdzQW9mMy1uNjVDeXRvLXZkME4yNGljd20yYlMwT1pNMzBEaVNST3c?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-27T09:02:20+00:00",
+    "s": "Bloomberg.com",
+    "t": "China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGtMTlNSQ1lUOGcxRzV1YVhFLXJhMlVHNTdzeGtYZ3hSVGpWbU95SC1KTTY0Mm0ybjQzcDlVbHVYOHgyTDJ4Vm5PRTdlcVEwYkR0aWEzUmlDUHlFMVYxZ2gtU3NQVDhmZDhSaXRGcDJQSnNuQ3NnX2VWZ2Q1OTNHdjI1WDVIRGxIQ2JMSi1DVlVDV1NFUFRIMEQ1ZVhzSXBFbEhUTl9wQ2kzbTdITmw4U0IxNUI?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-26T12:00:00+00:00",
+    "s": "Fortune",
+    "t": "We thought quantum computing was encryption\u2019s next big threat. Then came AI",
+    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYzNwNHVvanN3MGlEbU05Nmh3a3Q2NFE1MktMWk5fY1VKZDRabDVhOUxPTXd3OUJkb002c2UyS2x3NWhNNXhJUnhiQ3hIMXM0WE9CbDY0UUtMbTBqR3RVVnJoVm94NnFwZGNseTJkek9XVFNRbERIYURoamlSWS1ybnhjYTJ4R0FaeWwwM0Q4TGZOZFVsX1NR?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-26T18:17:00+00:00",
+    "s": "TheStreet",
+    "t": "161-year-old mall retail chain closes nearly 40 more stores",
+    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTDN3MXdnZmxwNUoyNDRlNFNrRFRmeEZZcmR2RVExRjZrV0MxM1dBN2hRRjNBMEFYS1cwVnpNbTNuaERmZEw3QnpGa1VtcjhQSU1GSlVyU2Vnd3o1WWhlajQ1bC1TZm5FSmdnU2tMRmJrSVhLaU1VczFfTW9JcVRUSTZrN29XSkFFMTM4anVNX1oxZw?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-26T04:02:35+00:00",
+    "s": "ABC7 Chicago",
+    "t": "Home Run Inn Pizza recall alert: Chicago-area company recalling more than 55,000 pounds of frozen pizzas due to plastic, USDA says",
+    "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNS1pGRGJjQUlWNUpIYnRYbkpoZUdnNkg4QWNPSEk0dVYtSUtJYl9WcEtyRUJBb3ljUldadjZTLWNhQXBjcmVXN1RHV2cwTGxSZ2JDVy1ReU1vRXNtNmdRMmp2TDUzMGMyaHdTVGZ6QTd2U0RaT1VhT0Q0Y05kRmRHampuTGNZWGFQNVNOOGFSV2RjOVZiU2RTRVlzTWNFdGN5TFRUVWJXZHpwVU9aVEtDUFdERnV0YmdUQkF0a2pzVFBkbDIyTTFQMHZWaUk3NmRTOTNQWUM4N0I4UlR6YlVTTGlHMFRxekQ0STk00gHwAUFVX3lxTE9QUWg4X0JwS1h5VmJCN2hVbXktWl8xYkZtUUFSUW1lRlc0QXVUekU5Wi1wWlNfVmZ2MjNSNjlpdDItQWlUYm5oc3BQS0RhQTR2TUxtNXdxTEo3QlF1cW96NVFqTWpSbUs0dVNkY05sMDVudTMtSThsNWRCRW9jN1E3RlFOeEdDY0xlQWdzTnIycmRGRU1hR1BTa2tWTG1jOFBKZVdmWGxYN1c2djEtTENUelJodzhzY193NXNDZjB5Rmw1b3hyUGtVX2R6cGZ1cFh2LVl6RDVyZFMyTENKbDB3VWRSRHVkN3JmZ0VncV9uMQ?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-27T05:01:06+00:00",
+    "s": "Financial Times",
+    "t": "Wall Street\u2019s value stocks beat growth by widest margin in decades",
+    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdlN3cGVfMjBjZEhYcDJHVWNjQXlHM0hYWU9GTUtGWjd1Zmhhb2NaZ2Z2SXhKX1R4bXJXUklvMFlodFVuWUlQczRhc0hXbUFqbW9mNjMxR05IbzJuZm4tTi10dTQ5OVpmNkNhN21DZklZM1AyODFucUlnakRMM0Z4YmlwbTU?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-27T10:35:00+00:00",
+    "s": "Business Insider",
+    "t": "An investment bank flags 9 tech stocks to buy in a \u2018make-or-break year\u2019 for the AI trade",
+    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa3g4VDBwXzc5S3J1SS1aT0lTakp0aFJWMlQ2Y1ZOQlk3YlZVMWV3Q2wxLWltS0hUSTdpRXI4YlFvVVZGZGZOWjBhUHZ1UlRhSTE1T0RiUkZHNlhfMVNzdUFObjFNMS1jV3pjdTREX1V5LVdRQXBtelJROVl2Q0kwV3dpWlZnUQ?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-26T19:22:17+00:00",
+    "s": "Bloomberg.com",
+    "t": "Houlihan Terminates Head of Special Situations in Middle East",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVkRwT0xVTS1hOUt6cjdkcUE3RkJsTV9XZS1pamVuZ05ZcVlBYmtOWVE3aGhWQ3dHVHdpREVZRm12WkhseTRsMkRqQnJHN3JuYXFzN1ZjNVFvUVg3WlpNOWxzWHBZaHc4SDZtTkgzX3BWbl8yWXd1YlhSX01xUlNrWGNla1NJNllVbnotZUlwbk9NaS04UXlNYTFrZkc5VUcyTzVqMW5VU0Z4NUN1VFNxVnN3?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-27T15:16:09+00:00",
+    "s": "SFGATE",
+    "t": "Two Northern California Chevys restaurants to permanently close",
+    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WVjhHdnB4U0dGelY2Zkp3bmMzNzhtUGFsc2wxTVltQUdyLXdIT2UzQlcwLVlaRjdQaWpwR2dNcXRhbWNGWWNqd3dKU3Ywc3BreE9aXzE0QjR2TldJTTRiZElVQ3pKVTE0ZTdZRXhLSVRCSmI5ODJkT0N0VU9kZw?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-27T11:28:23+00:00",
+    "s": "Bring Me The News",
+    "t": "Minimum wage in Minnesota, Minneapolis and St. Paul rises on Jan. 1",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUFlFejFpMFpHRTI1NVh6YURxR2pEYXd6eGV3c3cwUVc3VXV2Rm5MTXpCb3BoWm9vUGVaQWhmcGJNSl9rYmVtVlNHTlVpRUlIUWxhNS1oUndrVlR2X0cxQkFHWlJRbU0zMDBkenU1bUtrNHRsT2I4UDFqMGt4ekgzelNoRWxUMXhKRlpaRE5EUFNzNGNpLVBFSVFwcnplRzJESVhxbjlkQUhJT0pHSmdN?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-27T15:00:00+00:00",
+    "s": "Allrecipes",
+    "t": "I Just Learned the Most Delicious Way To Make Eggs, and Now I\u2019m Never Going Back to Butter",
+    "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1Yi1xSmZkSHMtcDJmZGpSbElrTWJRQlI3OVhhN3dUSG94RVdzelIyb3psdzFWYklhaGNjUFZFVktDVmdPOVI0ZC1BM0toZkpTNkpQOXF4T1h6dVAweHBSbmlsRmE0TUJ3RkZaXzdR?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-27T11:00:59+00:00",
+    "s": "Fox News",
+    "t": "Drinking on Ozempic or Wegovy? Here's why your regular glass of wine may hit differently",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUjR3anE0a0R6ZjgxUGNLNXZkbnJ5dFJHczg4cktadHFRczFFc1I3QlRQS04yR1VpNjRFUlZaSGxiMFB6VVpUYzRSVTdkaTZhNmRDVGJSc01KdnF2YkdrT0hlb2FFQkJ2eGUtbjM2cFpqd1RCckJUN21QSjFPQ2gwVUJxaDF5RFAtMWYtU0UzMkJYeXZmTk85S21ITnlNcFhwNXhhaTB4dlVSa3JNSUtrdVhn0gG3AUFVX3lxTFB5Wks5VmpiaXE1U1duMEJhWGZHM01tNEdBbVFWY3FSWHlvZ2dKSEljay1xSEtyMy00eEN3LXZJQjJnSHVzNGh6ZGRpMXlsWFc0V1ZLbWRBT0FDX3RFeE5BNXhqc0VnTldxWVNMeUpMNTRRTzFyS2JreHJMU0lGVloxU2ZJRmFEX2owUkZrNVBNWXVTcWF6dkYtY1R1dmtWb2hJb2dETkgydXpQeXkzUUlDSmllRlRWNA?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-26T19:12:40+00:00",
+    "s": "NEWS10 ABC",
+    "t": "Schaghticoke restaurant to close doors in 2027",
+    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTGhxV0VCVXZKTy1BRk85LUY1aWdxQjA2LVZxbHB4dVVRM19QQmg0dHRteW9lMU1ZLW1TWC1WNWc2MXRQVklOYUZFV0RWeExJVmxSUmE0U1p1cGRkZVhTZG9zUlk2X0QwNENFNkkyMDZMdktFS0x3SkhXV0R3Y3lVTHFwNFQzWXIwa0xRLXU2ZlA2cGowLWE3UXdGMHFvWjDSAaQBQVVfeXFMTnFZejFRSnhiYVF0MEt1cTVTUkF1cHozX256T3ZTaDVKSmJVQjBSUk9fZDkxMkdDVURaOWhaamFNc0h1dEJmV3RxV3JHR3NKeFh2aFNvdE9ROUJCSXZyY3FNaXNLV01vWjNlVWNicC1INkZKUHFLQ1pFQmFfYV9Wa0hFZHU2VXhqOWFEN1UzSjVvM2lYU0RvVUhxaFdTTFp4WWFPU2k?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-27T15:00:00+00:00",
+    "s": "New York Post",
+    "t": "Luxury home sales see record-breaking year along SoCal coast",
+    "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcTA0dXA1eEFDcXVMOW9qaS1KSzhLdkIzRU1GZTllNDNxZWxuVUg3eEJxRTAybXVPb0YzNEhhaGpHNnVzQ244TVpYeUdncDFIYWFmN21CcHp2Umd1aHIwS2QxdmhVdFRjUVBlcGJVR1ROM2UwLUI0bHRib0ludG9NYUE0c2kzcF9HcDRhbktUMlpfNnRvd08tTWdiQW1SbmU3emhzSjY5aUc4WnN3WUFrSjVkWWtoeF9RT0tNRTUzWi05SHI4eVotUU9GQWNvdXVXZU9FVHRlbVU?oc=5"
+   },
+   {
+    "f": "business",
+    "p": "2026-12-26T23:53:15+00:00",
+    "s": "Gizmodo",
+    "t": "Report Says Days Are 32 Hours-Long Due to Overlapping Tech and Media Use",
+    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaUNiZHVXQW9mSTVaYWlUVFFDRnhmNXcwYUNWUXFqM3F4QWljNk90OTdwTmJGZm1wUDFneUhyZTV3ZjBoU1FoT20zbkY0OEp2dThPWU1sTU84M3dvVkY4YnBDaHprcU9SQW5DaWVKTGdYZWJjSHZ3Q2FHMjZORkZXbWt2cG5waVZmdk4wdTJ4T19LMnk0NTQ3c1Z2OGNHUQ?oc=5"
+   },
+   {
+    "f": "business",
     "p": "2026-12-26T20:07:00+00:00",
     "s": "TheStreet",
     "t": "Palantir CEO Alex Karp sends strong warning to wealthy Americans",
     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQno1VGkwakhxUnBhcE9peHpKY2N3ejhDU2pNYzZWdjRvRVk3aldmclVYTFZQNlc3N2N6S3JwcnozLUh2ZEJHQWRDYWdwaVNGaGlHOE1fcU1ub1RIRUlqQWhEMEZHclU2bHIzUTAzQ05NdUtObDR0RE5sNDBOUkN6WVBSdW1FYW05NjJ5bGpMMTJ5SDNpR3ZGTkFzUlNnN3c4aXhqZkJjMGxUVXpOdE9z?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-26T10:01:08+00:00",
-    "s": "The New York Times",
-    "t": "Do We Really Need All Those Pickleball Courts?",
-    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdkw3Vl9pVDRwVV9ITEgwQzFIeWtJOFhiTWxvdmxXWmxSdGdxSmQ4VDB5U2ZFa3lFM2NweEpNVkZPb29PQnNzUmFINkR5QWhqQTR5Yjg1TU5XYVJYSTE0QTVSdVo2SUMxSWJCdmZYZTBvU1k0MzBsendERkZhUF9kYUlMb3dMcU9oa3hN?oc=5"
-   },
-   {
-    "f": "business",
-    "p": "2026-12-27T05:01:11+00:00",
-    "s": "The New York Times",
-    "t": "In Shenzhen\u2019s Electronics Bazaar, a Chinese Dream and a U.S. Headache",
-    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdVI0Ykw1NVYtSHZGWXZUT2F6MnhUb0lJWjN4ZXcyRDlEZldGeG1IOXhZZW9TZ19pSVhFSzdUaGhqbkRqTjl5NzRpekVSd0RNa0tCcjFXVktvZ1dZemVfY1JsalhYNlktWXpFQVNkY1R3dFNzQ2w0MVJqSFFfY0JnY2xGaUU?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-27T14:23:15+00:00",
-    "s": "Forbes",
-    "t": "\u2018Harry Potter\u2019 Rotten Tomatoes Audience Scores Tie \u2018Sorcerer\u2019s Stone\u2019",
-    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYmQyMDBPdGhWdWdGZDAwLVRNSXpvM3JtTjV2cEkyYkVONkN0RkxUTWZtV1phUlZpbXg0amlmc1Z5WGZ0VWkzQ29UdFZqWk82S3BIOFVRSFcyTHlRM1p2bW84SEFFUE5fWjFzS2JxMTI0S2w5X2xtZHM5T1NhTk5TeTN4cEtmWEdjOFdPVlBjenZ6WW1sM1Nub0x4Rm4zazM4Mm5zcTJUSGhWY2NFaWFSYWQ4aFdvUQ?oc=5"
    },
    {
     "f": "entertainment",
@@ -508,395 +506,80 @@
    },
    {
     "f": "entertainment",
-    "p": "2026-12-27T16:26:00+00:00",
-    "s": "Variety",
-    "t": "Box Office: \u2018Avengers: Doomsday\u2019 Dominates With $118 Million Over Christmas Weekend, \u2018Jumanji: Open World\u2019 Launches to $56 Million",
-    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZGdrYTZLMzhPSGtHZ3hjOV9URTVQSVJ3dlNCcllWYXI3QWJlVUFIZDhYSkc5X3RKclYyRUJQeTFxNURoZWNpOUZmR2gtR1B3NlF4eGlhQmxwTE5paUZ1U05CWTNQUElBaWg3OXJnZXlQNkNjaVBLNkdTbDNrbkZVVHNEZFY5NncybzhxYUc0WElRZ1BIQVdFT05oMVJQa1N0V0ZxUFpRdTR6aDMyLXVOMkhHTVlWU01hdGFfUTB6aDU5Mzg?oc=5"
+    "p": "2026-12-27T18:13:00+00:00",
+    "s": "AP News",
+    "t": "\u2018Avengers: Doomsday\u2019 fights off newcomers \u2018Jumanji\u2019 and \u2018Werwulf\u2019 at the box office",
+    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbjNpODU5N2RBQjlvT0V0ZEt2bUxaN1h5YkUzMDJuMnQyZVM1OURlOTBQM2ZweEZRTWltVFl6UVZCN2VsbzRlbVEyNHpNRnY4Z2x3QzJ1ZEdOOVRFLUFqVVhvRlI3dHkySjdvOWI1UUtEeWlIT1h1bDk5eEdlbVVsWF9PUnQ4ZUtISEtlMUFJLWhtQQ?oc=5"
    },
    {
     "f": "entertainment",
-    "p": "2026-12-27T13:42:05+00:00",
-    "s": "TMZ",
-    "t": "Blueface\u2019s Mom Karlissa Speaks Out on Viral Christmas Fight",
-    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGpkNm81dHgyd3NFYnVYaUQ5cGNZa0VrV1dFWnpEYWNJYUI1MTZyVUdTekE2b1FTTWhGdTNNZnhlV3BWU0wxMTFqTlVtNl9ZcW10dnV0ZTBQMDNjdm9ESWZqZE1KQnhFV3I2OG9wT3pkVTcyMU55dHFGTXJGSldfRFFhSDhETG0xNjdoOHd6QmRPQ3RwaHIwaXV1QVh0QQ?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-27T02:57:00+00:00",
-    "s": "Page Six",
-    "t": "Gwyneth Paltrow and Chris Martin\u2019s kids Apple, 22, and Moses, 20, pose for rare sibling snapshot",
-    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR0FiMEUxZ0lnZGpocHpWNXlINUNHbWh4dmNPeWdBV2xHaG5MSnpiWmIzTFRvbHZLTDN5ZDJGRGtpdlUwQnBLTWpqeVZkZEhPYVpweEZJZG5XX09hSUVKZGZRcWo3Y3I1R1ZSOFhlblBWOGNnSzY2V2hiY3VNV0dQNTJULXRtcDRVMVpEZFJ1S0tUbjFIZmRtcS1kNVFLVFdyalc1bXBxZzlRZ2ZNWFYyWkszRFkyNVBtdFhrQg?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-27T17:22:48+00:00",
-    "s": "The Hollywood Reporter",
-    "t": "\u2018Jumanji\u2019 Devours Second-Best Franchise Opening With $56M as \u2018Doomsday\u2019 Hits $1.5B Globally",
-    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb3g3bExhNjducGNyaW5DWmgxOEVkel9Tc0ZNcGszdjVOT0haOWRXblZUSHNQX3NVam9UWmQ1b2NVV1N6Q3ZBVGNiNGlBNmdJMEtIQXlYRGRhX3djaF9uTjE0N2FWbE5lbERRRkVCblJlcTBhS3l3WlVTNGM1T0JfN3RlMEFqazVyQy02ZVdhQ0k5ZnBDbV8tWTlaZTlGZTZBbHFHQ3lBOVkxR2Q3X0x2WXJwNEtKYWpCeDAxTERkOA?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-26T22:10:34+00:00",
-    "s": "TMZ",
-    "t": "Jessica Simpson & Estranged Husband Eric Johnson Reunite for Family Christmas",
-    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdWNDTGpTS3NHcmpodnhpVVhYcWNickwzRkMxWS1WMmdnaFVyZlUzN0h1QWpTX2R6a3d3SkxkbjVPOWpzaktXb2lrdEtEVVQ3bEN2aFNpM3FIMnJfeWdPZ0F1QXhaOGtGaVpvakdQTnBZSGVJQ2hMRVFON0VlV0NhTkRGYllzTzQ2WW8yb1R3?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-26T22:49:19+00:00",
-    "s": "Yahoo",
-    "t": "Alabama Barker Explains Why She Won\u2019t Share 2026 Christmas Gift Haul After Previous Controversy",
-    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNei1CMFl1emRuc2RLczI2dGhwVEItLUpSU0hWSFcwTU82TUJxaUZ5S1B2MjE0YTRZSXhrdHk4TG53em9WTmNydi1LXy0xamZfZGdvVldBTm1USk9faXNFOFpJb3hSV3kxSmhnQkY2c2VHSUtCenFPVWVCQnkxaE5pLTgxRm9mUU9OcUtnMmJ0S2c5aHZhSjVPSTFIc3ktSGJBbEVR?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-27T13:51:38+00:00",
-    "s": "Pitchfork",
-    "t": "Frank Ocean Debuts New Song",
-    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GMWVSdkF5WDJkejBoa0hXVVBDMGxIM2ZoMjdELXFJdmVaUEY3ZkNZM3FhOHJGcFVTbnRsdXpndmxEY2VvM1lDYVAwZGNmaXUzWng4Mzk5dVZRcXlwTlZsNkVfdFFGV00?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-27T06:01:00+00:00",
-    "s": "Chicago Sun-Times",
-    "t": "Horoscope for Sunday, December 27, 2026 - Chicago Sun-Times",
-    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM2g0TjBHTzNWREJpbkprczF5RXpwSEhiNDRNQmFwdWFHc2pva1E2VlFvS3R0QjdxZ2F5VGpfZnMtbTl1R1haemRPSG00Qkc5QndBWGhKZDdiX29ERngtc3psLVloWjJZc2lGVlJCVFlFcUVFQ1FzaWREcE1ZR2pDSDhsS0Z0NjFHTW1VUFc2d1ROVEEzb1E?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-26T21:18:00+00:00",
-    "s": "E! News",
-    "t": "Rugby Star Charlie Willett Announces Divorce in \"Plot Twist\" Christmas Message",
-    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSXFLQzBpSnFHeXBIRXlQUm9JUW1hV01VYU5NUmlJNWc4WkVhRjgzZWF1NUxpaWhDYjlhX2RsRmFZTnZnTGQ2NkFUdVB5MnFXNXRHU3JGNXAzTExnb1JSSU5RN01UVmEwTWNtd0hrZk5zYjROd29lYk94VnJkQmN0YWdZbW1tQV8ycTJHdzlTVGVnTHRUUGFZRDcxOEctWEI3VVFxcXA0bmEwTG9iRHZF?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-26T18:11:45+00:00",
-    "s": "TV Insider",
-    "t": "Khlo\u00e9 Kardashian Welcomes 2 New Members to Her Family",
-    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQmJyTXR6TjlxREZ0dWJIcmtUdWVzSmRST0QyOUFMZFA0aFEtZURSdHl1WXppOHdaYUtkcnpvRG44T3J3dWJyTjhoM3I2UTRWbTdrVXFrdEQxS29RZDctRjkzRlU4d1Nxb3J1S2pEX1BsNnVtMk9nLXkzTUVUamZlbkM4WFpobVBvdTlLSGhsNA?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-27T15:11:00+00:00",
-    "s": "CBS News",
-    "t": "\"Hail and Farewell\": A tribute to those we lost in 2026",
-    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeFE1aDZ2aXlSMWU0UlFEaW1pWkF2TFBYczljTURQR1hWUjhlUXVld2JjYXVVZGtjVU9mUXM0VjFZSnMyS0U3b3FJWXRoN1k0Q2Yzck5vcW5ZRWZkTWlnSGhGRXl4d0VqejFhN1FjejhvSFZQUk5tU2JJYVJVa2dKOEktaWdlbkY4X2c?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-27T14:41:00+00:00",
-    "s": "Page Six",
-    "t": "The truth behind Kate Middleton\u2019s viral exchange with teen royal on Christmas walk revealed: body language expert",
-    "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaHNMZDdhTlNURW9xbDBxMmhlQ1FUQlkzZjdqZ3ZjVlZSaWdhS2lvWC1WN013UE5IM3ptbnJUSWdmbG0tVXI3ZlRzcWxjc291dU9icl9Da0FhaUZib05OUHZ0c0VXbHFOa3dRZGFsOHZidlMtUmZjN0NFdExjcGZLckd0ejJrdFdSaVViODVhNWcxVTBfYXVTT2d5MHduMHg5X2s4LWZWWUg5S05UcW84S0VyOGVneHo5YUtUemhjcW9YbDNpc2dqN091YVZ0VlZwUGZicmhSR1dpREF6YUtWbFRNUjNtMUNuNkpwTQ?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-27T12:30:02+00:00",
-    "s": "BuzzFeed",
-    "t": "\"Everyone Knew That Her Death Was Coming, But It Was Still Horrible\": 9 Celebrities Whose Lives Took Devastatingly Tragic Turns",
-    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMUNiU0w0N0NveUV1emxGbG54MHpGZGxIX0FNYnY0TzZKSloyMEZBU2F6QU5pelNIZmNDc3NxUW9veWRfd3lBM3BSVVRndTB2RHpqYTdHN0pOVWxGd1dmZER0eHppNzVTNkRteW9Nd0tJLUxVX2Q3cFQwdTAzOTJHVWJJWWMtcEU?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-26T18:43:00+00:00",
-    "s": "E! News",
-    "t": "Dave Keuning\u2019s Wife Emilie \u201cCompletely Wheelchair-Bound\u201d After Escaping Home Invasion With Baby",
-    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQenZGUnBXVGdzeUowbUQwb0g2UEM0eDllbDRqeWUxcDNwNGFtQmFWYVk3U3loaWxMckRGbkh4X1ZjVXh4QjdZOHpqX3BteDM5U3I2OTdmRmZSM1d3bml3VnZhaC0xN0FKMkNXcnEwandzdFFGNlAwREhabFpQZHota211VXVYQzJKM3dKQ0ExS3lqSUNJY3ZITXBKWGtWa25ocGZubFZob0hFelFa?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-26T22:39:00+00:00",
-    "s": "E! News",
-    "t": "Jacob Elordi, Lewis Hamilton Just Reached a Major Kardashian-Jenner Boyfriend Milestone",
-    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZk1Va1EyZkQ0VTAxS3F6dnAtWWFpczZlRC02RnpXeTNBLTNIRUJXX1dnVHdadm1WbXpnLWRLTDZoUk1IbEdkRGl1cnJKTWlJelBHSFpXeGxIc0x1SWFYWVBDUl9VaEdLQ3BISmdSSVVzS3g2bGhzV2t3RGtVVkNLYzE2bUdGZG5PdTRxM1JTNzJHam44b2Z4NURaS3ZMLV80cXVsdmlVamV1R3Uz?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-26T17:55:00+00:00",
-    "s": "Variety",
-    "t": "Aaron Taylor-Johnson Spent Four Hours Putting on His 'Werwulf' Makeup",
-    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdFNoMlJPX1ZiNzM0akI4YnJsbVZXajZGc2xpQWlYMDN1NEIyQzBtOG1yOUZJbGhHMElNNi1GZlFpMHp2MHlwUFI2S2VOS3R5QXNuNWNXVDVtX3lPMmx3R3BJR3pYclh4bURwdE10SFA0Vkx5SW9YQW9BRXJTTkJyMEpMNG0yMDJnandnSF90TFlkSnh5QmJVRmtXNzk3S0U?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-26T17:00:20+00:00",
-    "s": "Fox News",
-    "t": "\u2018Star Trek\u2019 icon William Shatner says he was broke and living in a truck after show\u2019s cancellation",
-    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWWQwanJGRktVcFJZSW8taXpTNjFVMDRpVnhMb0tRNzdqLTBiNmxJN3RfRzg0QkFmUlNndkpHUkRNYzB5RFJvUk9wS2hwb0d1V3psM2luNHVCYzB5TC1XWUo4Sk1md2owMkxhb0FfenI3ZS1IUG1mUXVsd01HaTFJTXlndGVRc2N4MHNvLWFoRGUxa3VyU2MyTmRqM2NiX1A0ekl30gGoAUFVX3lxTFByT1VkeHN0SXRQZlpMR0xLTlZqRWVRZlU3MmQzSzhjemhORnh3a3hySTJZZjNUdXUwMUl1c1RMX3NZN1RzeGZRZlJTb2FWNDExRVNkenpHSENJOWt6M0xKSUxIUDFaYS1oUW1sbHlMcXFUc3R2UVF3Q01MMVZJLU1JT0xYODJUX1VDdFd5YVAzdmFRWU5ua1J5bWZwdkR3UUdGTTIycl9Tcg?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-26T20:17:57+00:00",
-    "s": "Cinemablend",
-    "t": "I Didn\u2019t Expect Kevin Bacon\u2019s Story About Clint Eastwood Telling Him To Flub A Line To Have Such A Sweet Ending",
-    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVkxHMkZUbkIwZGFGckFTdXN5alhVaHBfbi1FbEJ1RGVGZEtUY1ZDVy1kS0k2U0lUbnFROEE4OXNrY3VsU3BpT2pudWg3MDJoakhSajhPekZxM1pyamNUa1luaVJEdGN1UGpVVkRnLUhCWEdjUXhQSnRHcU5uWUFwdVFGU1FzeVA2YUVQY0RUVVI1bEZLd3BlMnk5UHM4QQ?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-26T13:35:59+00:00",
-    "s": "Anime News Network",
-    "t": "Gundam RG XARX-ZERO Anime's New Trailer Unveils More Cast, Mobile Suits",
-    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONUdVa24zT1ZuUm1Rd3ZiYkdER2Qyb2FPcXJ1cjZieUNuY001NXFhWDFxQjEwdnAwQ0ZEbVVOSkx6ZWFnRXkyWTZHdGNiOHVQYThPVldnNGVvcWxzemRRblFTZHlEc01UTGNDTUNvMkZ2UW03Y1NtQVp6cmlWNnc4WlM3RXJKbFV4d3JMdWJVSmFWMHVScExIaEFrZ3lSeHFnaTM2ejVkWXp2aF9abVYzbWY4bWM3SzZ4bGhMV2QxWWRiX00?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-27T15:19:00+00:00",
-    "s": "USA Today",
-    "t": "Emma Watson shares career update after stepping away from acting",
-    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb3lib1Z3OVp2VEp0dWlVSXJGTUhpUFN1V1R3ckNseUNYLUxsbzFJRFRwamJFdXZKbDBtNFpYNlpLQW15SG9zTWZrN2R2b094S01INVVqMUlTdEhmcGZwOVllS1puYTlvWDk2b3BvVmtpMTZnYW8yZ0NFbWpmbFUzclhNcmo0SHF1MW5RUGxMenM1UkFjVHA0TUlrOFRpaTBmX0VqVVo2WV9FS2Q5NTRlQnJYUGxocTlWaFBudmNYRmE?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-26T19:00:00+00:00",
-    "s": "Variety",
-    "t": "'Emily in Paris' Series Finale: How Does It End?",
-    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ3hmZWlxMDJKNTBBM05vOUpQTTRyd0tLbWtxN0U4SC1ES0lqY2JjZVYwUjRPRllnVGZFcGZzd3dMYzROc0xKNUI1ZFhGeUhtZWY0bkliWU9leVd1bUFsRDRWSXRaZ1lnY3FBWEZTcHVSa05tN0JvWGhaTXZ1Z2FXY1FwY2JVVG92WmhsN0dn?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-27T00:59:00+00:00",
+    "p": "2026-12-27T18:14:00+00:00",
     "s": "Deadline",
-    "t": "James Garner's Daughter Praises David Boreanaz In 'Rockford Files'",
-    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNXk5cHVXSVlFcVJYaV9wU3hwWEFON2liRlMtcGphN1hXRXF2bkljejdCclo2VHVFRGJKS1ZNb2dqc0VqdEhKRG9kUVh2dnpxMmhqcnZEQlFPc2oySXN2SzFKRnZLUmNBaU5RaE5yZ0I4LUhvVDFHTlBDU3drQ2pFT25Lcmd5WXFtN205dEtGUkdVSEIzekNlREtFMlptZlRVUHc?oc=5"
+    "t": "Denosh Bennett Dies: \u2018Making the Band\u2019 & \u2018Hairspray Live!\u2019 Performer Was 50",
+    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNXJFeVlQR2R5Ylk2d1ZyMlVXbmk0QjM0NmdtbW9zcmp3ZmE1WDltdU9Oek5kWmhpZUNaNWdiaWpfUXVwblRxc0N4em9GX2NMZkNpbHEwa2R5d002RFA4Tk51M3NhZTlfeEg0Nm5EaGxrS0o4bWVMcEV6cmNoNjZOV2p3?oc=5"
    },
    {
     "f": "entertainment",
-    "p": "2026-12-26T14:30:00+00:00",
-    "s": "Entertainment Weekly",
-    "t": "Justin Timberlake says his kids get \u2018uncomfortable\u2019 when Jessica Biel dresses up for the red carpet",
-    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdEI4WHI0WWJ4dEV2ajdiMkNvY2JWUkcwWVpyRi1xdEZZUzhnRGktZzJYZFdsd2JDcFlZYmpBU3dfTk5ocjVUSDFUZ3JKMmxtNEJ2T3pWZlJsNVdOUHNEOFI4ajZBOHFaLUIxbmtlMEVCZHhaazJNeDNYRHZ0U3JOLXd2RkhpNjlMQmk4bw?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-27T12:51:00+00:00",
-    "s": "Fortune",
-    "t": "Clint Eastwood helped buy Pebble Beach for $820 million in 1999. Each $2 million share later quadrupled",
-    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMEdxSFhzZEV6V3kwdnliUnVxNDMxbW9qUUE2akY1Ymd6bUlOallnTE5ycTdRQkVqLXZsbE1kWU5WcEtlX3ItQk5fQWEySlcxSXA2OVc3dTM5TkRyVDRud0s3aGphM0I0RmpxclUxdlhWY2RLdkw4RTVpb3pRcEJ6S1FqMXVlamRXTmVrLTZ2UQ?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-26T13:50:00+00:00",
+    "p": "2026-12-27T16:15:00+00:00",
     "s": "E! News",
-    "t": "See Pink and Carey Hart Reunite for Christmas With Their Kids After Breakup",
-    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWUNqQk5INXl4UU1mMlY4MWpKSUtCTmpGRjBub1Y1TjRhNmlxOFpNenJ5azdqc215OWE4Z2JCa3cwOGFuWHdvenRrRmhSRFNyaHk2eV9ET2ZxSG56NENZRFRmVVRkbzB5eG1qaG43TE0wRmowcUVZTmN3ZXU5M3M0c1N2aWcxRHlONEItYlllVFVFOFhwQ21pVkpGeG9FV1k?oc=5"
+    "t": "Alabama Barker's Christmas Haul Reveals Pricey Presents From Kylie Jenner, Kourtney Kardashian & More",
+    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWHFTQ2VNNzYtdE42X01HYVNRcHczNG1zQTNJWldUM3ZoVzRfcmZTbS1CV0gwQkprMy04NGxvc29sN0pheUVoeDdiU3ktWXVncGZHbGNNZ09paG9aRzdwWHpzRUlhU1pBMHd4alBtSFZrdFJJUDMxUkZRd1poYmd2NWVMS3JoNGNlMXBxV2dodmNadmctMFA2Y3A3RVlYcVl0b1lzN1BFZ2RRUQ?oc=5"
    },
    {
     "f": "entertainment",
-    "p": "2026-12-26T21:39:02+00:00",
-    "s": "MovieWeb",
-    "t": "Audiences Officially Deliver Their Verdict on David Corenswet's New 125-Minute Rocky-Esque Movie",
-    "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00WFdwVnhXX3RDV1VXSkZ2SzhSeUVBUFIydkhWMnNHNDhtUG1qVlRRdGJhUXBodGtmMldHQnN5bmg4TFhWTFZCcjl2N3N4bUxja2JDcTRha20yZk1Uc3g4?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-26T14:45:29+00:00",
-    "s": "The Hollywood Reporter",
-    "t": "\u2018Harry Potter\u2019 Premiere: Bel Powley and Daniel Rigby on That Mega Opener \u2014 and Showing a New Side to the Dursleys",
-    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTzVtQnFhMXh3U1RSQ1BrTXZaeFd1cHVKb1M4LTZIVFRxMDZxcjFqbG9FY2JVcXBDY3BucnNpalNnZHRqM2FMVnB4Z3lWNko5ZlVVLXVqZ1hNUW5CWngwZDJ0ZU9ZNHFzWjRaRUZ5MU1YOHYtRWpfcjcwOWF1bTAtbDlUbGt6WFEzY0tYa3FsQmc1NnVPcnhSeWJaU3lCczN3WUxPYVNVQVgwMkFfVUNJWEpnTTlfWkw4X0VONg?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-26T15:00:00+00:00",
-    "s": "Newser",
-    "t": "King Charles Warns Against the 'White Heat of Technology'",
-    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcVh6UkNBNU1XQVdrUW1xVWdoSnVXRUJTU2JKRHJsYldwcUdyVE1TM1lxVGVhVEJjc1pTazVXWVIwQVg5anZla1FDRzFHQmZMME1ob1YyMEk5Q05qcHpNMG5TSmZiZ1VQOGs0UjkwZEFGd0wzRktoVlh0Z1J4UXhva25YOFNwWEduY0ozc3dkQkhHb2JfeTNkbXM2Z2pPbDZ5?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-26T13:10:45+00:00",
-    "s": "PinkNews",
-    "t": "Elizabeth Hurley, 61, poses nude behind a Christmas stocking in cheeky photo",
-    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQnJRVURLN2tIUXR6Wll3MG1kMlR3WnVMQVN0MEcyUjRBM2lNS04xRm1GeE54SC1BSl9lTTk2M0tFWVJQX2k5MEZRR2k0T2hVTEdzNzdZU3psNjBUZy1PQ2hOLS1FekZSMHFHMXNfakpyQ1N6OTd5SlVUVnJtWXBRa2Nn?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-27T16:04:00+00:00",
-    "s": "The Guardian",
-    "t": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
-    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYklSZ2p2SjNDUkxYUzJlcTYzZ2FBU3g1Z083bHV3bk5pTGU1VExtSm5hV2p2dzBVdllITXlMOUxmVWtHYk05QkxaaWw2aDQ3ck5hM09NV0I4OFpMLWpEczktdDdjaDhkNmszSFpOT3pJTEE5SS1TcUpUb2t2Rm9pcU9UbC1qcXZZSHl0WUsyU3BnekRnWl9KdllHSXBRblo2NDF6WGsyUUNsOG1naHpWajJR?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-27T17:09:00+00:00",
-    "s": "Deadline",
-    "t": "\u2018Terrifier\u2019s David Howard Thornton Reacts To Robert Eggers\u2019 Criticism With Scathing \u2018Werwulf\u2019 Dig",
-    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSk54ZktNUDBPMDhvMmtMY05zVTY1am53Y2pFOS1QZnd2NjlxSndzWWZ1U1hlcWJLYzZORHIySFlZa1hsWWpYamN0VWhVX2FTaDFxaVpwWmp3SXVRWW9taGxZSFZKbDNxcFpzeUFFNHM1R1J6VFFLLWVWZEp0OXJDV3doV0JjVjNWLUV0VHlfYXV1UmE1Q2s1NFlvTll6TWxUOHhJMFFn?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-25T20:00:12+00:00",
-    "s": "Collider",
-    "t": "Taylor Sheridan\u2019s \u2018Mayor of Kingstown\u2019 Officially Ends in Less Than 4 Weeks",
-    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XcFhtMk1nbWotcDJlQ2pmNGZYXzk5d2J3X0o2dm5wUkNkWWw4aXpPSWl4NkVmc1N4NC1lZUpndVFjWlA0NW5VeGpaeHpRVXc4NU1xX051LWYwN1o3SlZ4cXpuMzREWkVkSW16T2tOWlcwQQ?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-26T20:51:00+00:00",
-    "s": "Page Six",
-    "t": "\u2018Supernanny\u2019 star Jo Frost unleashes scathing takedown of \u2018narcissistic\u2019 Nick Cannon over his parenting of 12 children",
-    "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQd3VzbGpndXhld09NOTRqOHBYb0hvbmNWd2ZGdHZuNHAwRjFacnMyZ2MwMTlKUzhpdWNSWkpxVnotMHFOZjY1eDFZLU80VU5COUZtVXFIMDdNVFhEOU5rMmdpSndKU3hhUTJDWjFIM0dCOEZHMzdpX2lfOXh2X0huQUlJMGxFYW5ScXVPa0cxeTR2c1psdEZOb1AycWxyOXFrNlVxMEhydC1zQWFBNm9qQzdEVHM5dGFaVGUyMjNLM0xnNnJ0MG9PY1ZycERNem9yYjZObm5XSG5RY2tCRkVoUkVSeDU2V2Rycmc?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-27T05:45:00+00:00",
-    "s": "Cageside Seats",
-    "t": "AAA\u2019s new mystery masked man looks a lot like an NXT wrestler",
-    "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbkVUcnoxUXdvY2xPNDF1NGdHTVZyb0VFdXJ5S0Zpc0dPWDdrVk1fV0M5NFFfc0dqaExWaDVDNy16enE0NW1RNHJZSjBlWlpZRGc1VEpYbktVSnctcUJ0TVV4Q2U1N2NZZU04LXVMa1Z6c1ptYmRaSkp4Rkw4cnZGR1c0ZTRZZUFPb2I4dTRoc0FfZXQtLXZfaXVwTlgybEhUaWI2RGdldW44RnA4MHZuY05OcHFGd1d5YVVIdTZLYllseVJIVVZjYlo2cEIyVkk0cVdZSUZGNU54bUQ2RHNN?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-26T06:00:00+00:00",
-    "s": "Homes and Gardens",
-    "t": "Designers Share the Living Room Colors Going Out of Style in 2027 \u2013 And What to Use Instead",
-    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV1hOYW90MHdWRW1ZTUFoRWRuTjdyR0pDd1RrYkl3UWl5cndkQXNvRjFXRXdLc0xpdEdNbjNIR1JVYkxPdmRXbHdxY0Vmb3RrRUQyaVdkSGJHbzFBUUZycGpXalNQY1U5SEl0c1NYRTJxT1hBM0pXYm44OW5oZ002SXU0bFk5TU04Vkc3Wi1YUWlDMjg?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-26T22:41:26+00:00",
-    "s": "www.hellomagazine.com",
-    "t": "Anna Duggar's shocking new look four years after husband Josh Duggar's sentencing",
-    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeE1admtIMlhSUlRVcFBjb0NIdlJtbm5JTmtwLUU0YXRKVDBMdV9jRmV5SFRMbVpBX0lFVHZwOHdLVkpBU0tUNUh5RFRMcnIzcGNzeDRLclZUQ2lSMGNrNEdRa1Z3emxaVTFXcENBUlc4UmhueDV4TDMtdnR6WXlmT0o3MnZGOXlXU0JKbWl6VGt2R2F1Q3ZVQ1dwWnFiclRjZlgtQndkTHpheUJmYmI0?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-26T22:50:00+00:00",
-    "s": "USA Today",
-    "t": "Demi Moore shares Christmas photos with 3 daughters and granddaughter",
-    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdmZrZHNaaThhbmhQQkVNNE5JUjdpeGtGZ1JTVFJHU2FXbFZwWmxJMTVjTmtwdjVDYm9LRVF6S1NsVGcxNV9PTE5mcWRXS3RYRnp6eUNkRlpRbWd6TUVnYmJEanBqZlI1dDVGLWI3eGlNLUdPWDRweUxKZjYtZjFBOFo4a2hGaEsycWlybmlzV1RIdGM0RzMzb2h4Vm1lZUYwbFF4NFJ5VDJFRUt3NGFRZzhwcE1TTlF5c3Q0ajZQOHdpRTRoSHc?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-26T14:20:00+00:00",
+    "p": "2026-12-27T14:30:57+00:00",
     "s": "InStyle",
-    "t": "Reese Witherspoon\u2019s 3 Lookalike Kids Nearly Towered Over Her in Rare Holiday Photo",
-    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNlJKRnRzQ2JydGZ3WUlua0cyR0U1THQ0LVU4Mk5Fb1lmV3pyYTJuVWpVajNTazR1bUJacmVBbHBWMTd2X09YRElOeHlDaUF6bGIwb2Q2Rnc4M2YxZVhfQjVhd2x4RUNGMFhLS2dlZnFJQUhGTG80eEh0N0U4ejNaOWJ0MkJKU1VKOFVCampoMlZtQ25iU2EzR1NzMA?oc=5"
+    "t": "Jessica Simpson and Ex Eric Johnson Reunite for Matching Christmas With Their Kids Two Years After Split",
+    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNVBBVGVfZVYxSHpUbzFpcUx2R2hrMFN4dENYVUdXU1NCVC0teDV4dHByblQyWkpWLV9fbTljOTEyeXZ5RkdvMnlrbEZUSUdFSGVnOGlmYTYxUll2OFNsaUpPcHVBanhsY0FZaTJZREJyTHVuSUVJbHBEQjJkMTBUcERpUHVqeDdXcTdTa21QZm4?oc=5"
    },
    {
     "f": "entertainment",
-    "p": "2026-12-26T12:03:43+00:00",
-    "s": "Cosmopolitan",
-    "t": "Your Aries Monthly Horoscope for January 2027",
-    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUjBKVWlIOENWWWpBVDdFZjRzRXBETVF1V3hDUUtzbnE0RzdtTmJ4TllzamZkb2JsOGMxZk9lWUlPZ0pxUWhOVWxUZ3pWYnZrb2NDcFdlM1JjekFQSzFqRnc4dzc1aDJzcXZOT1ZYQ3lMMC0yOWVmcW1ZY3JEaEd2S04tX1lBdlBNSDNoWjhjSQ?oc=5"
+    "p": "2026-12-27T18:40:00+00:00",
+    "s": "Variety",
+    "t": "Emma Watson Earns a Masters Degree as 'Harry Potter' Series Premieres",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZlFpY0x3Y0NZaWs2ZkFwbVhKbnFPUmJhbVNqOVdSRC1jdW1fRHhkbXFXbmR0dGlCZjlvM2JGNmc4SVNJU0o0MWQ3czYtWmp4Wk55dFJrS215ci1kdWFtalgwUGNqb080MnFaTU95OVdGMFBTbS1leWxDbTMwN0IyRUdmeUFuWlNXRzJ1NnNtbWZOX0Vsbkl5Q3UzU0lzTlFkXzJMRWRR?oc=5"
    },
    {
     "f": "entertainment",
-    "p": "2026-12-27T02:50:00+00:00",
-    "s": "CBS News",
-    "t": "Pending closure of New York City's iconic Plaza Hotel for repairs raises questions",
-    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYkY4RkJTOXBpYk9mM2dlRE5aWGdPSm9TNHBDQzBHU3lHYXBlUXRyQ09mUXVtdTNKLWpSaFFXbmdIWWNzTVIxdE8xM0VxVWNWZlBSUmhsdlp6enc3MjJWMlE5V3pnV3dfU3dHSnJlQ0VvdTlKLUdIeWpFT3M2SHdsTUVOMVVOdw?oc=5"
+    "p": "2026-12-27T15:30:10+00:00",
+    "s": "Gizmodo",
+    "t": "'Dark Matter,' 'Sugar,' Other Genre Shows Cancelled as 2026 Ends",
+    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVUxIRzRUYjhFQTZ5VlhKLTJmRm9aQVpoR1FfWnF6UWJOZUEwY0kxaTRZd2Nua2dYN21sNlNNSU15eHJNaHVQc29GVEVQUzJTRms0YWJzRHBXbjBkd3ZjVUkyNTdjUWlXVUZIeU5hZlBVeWJhZ281NGJaUVJLbGlBNjNNcEVnN3QxeFVHeElacFIwcHRidEE5X1ZvT041MWM?oc=5"
    },
    {
     "f": "entertainment",
-    "p": "2026-12-26T19:13:32+00:00",
-    "s": "MovieWeb",
-    "t": "Netflix\u2019s New 6-Episode Thriller Series Hits Nearly a Billion Minutes Viewed in Less Than 1 Week",
-    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOUhfWVctWnlrSnNOM25MODh5TkZZWXBCc05oMktueUxyZkU3T09WWDRIZmZzUFVvQkgtTm9nR0d5enl1dHNiTkZLaGktQzQxaGFya0RZNHY0aFZvRnZicmd1ajZncjlhcVZ3RjhuMUQ0aXdPQW9kbVd1QVo1Y014bVJhU1NSUFh3V2RyZEs5NXUtam8?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-27T02:01:18+00:00",
+    "p": "2026-12-27T14:23:15+00:00",
     "s": "Forbes",
-    "t": "Michael Jai White Says Adult Gaming Is Wasted Time",
-    "u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNTXJiNEZxS2EtTkc2UW9NYWQ3TUNheTU1dGZ0amFEZHBmbUh4UHRVUUJXV2V2UjhxSjJHMTRzYlRxRUg2anl5SlhVbUhxZERSYlFZZmtRLWRxOXdQN29QY3l6RjlpVDd5cWpjazhhWHkycWtZZ2pLbGc4SC1Hc3dIekljRXEwVlptWTZVSWV6enEzcDB2RzlnNVdEb01QUVl5MEhNYWlGMzhaT3pUcGpnTlY4X2dCMlk1RlJEZ3dabnZOWTl4NmZ5TXBLbGdBQi1kdFZkODdsZnNfUHlDVVFwNDBuakFmN2JYRFNqaFBtVWNNeFI5MkR2QUFrT1BOU1lvNUdzejJxam0?oc=5"
+    "t": "\u2018Harry Potter\u2019 Rotten Tomatoes Audience Scores Tie \u2018Sorcerer\u2019s Stone\u2019",
+    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYmQyMDBPdGhWdWdGZDAwLVRNSXpvM3JtTjV2cEkyYkVONkN0RkxUTWZtV1phUlZpbXg0amlmc1Z5WGZ0VWkzQ29UdFZqWk82S3BIOFVRSFcyTHlRM1p2bW84SEFFUE5fWjFzS2JxMTI0S2w5X2xtZHM5T1NhTk5TeTN4cEtmWEdjOFdPVlBjenZ6WW1sM1Nub0x4Rm4zazM4Mm5zcTJUSGhWY2NFaWFSYWQ4aFdvUQ?oc=5"
    },
    {
     "f": "entertainment",
-    "p": "2026-12-26T18:14:55+00:00",
-    "s": "Entertainment Weekly",
-    "t": "Melissa Gilbert made unusual offer for \u2018Little House\u2019 costar to get them to stop smoking",
-    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdEJvNHBpRExxY0dlelhjNFc3N1NybTF1Wlh3a3ExbUJjb2ZWVmFhYVFXb2dROFljb0I2YlFHMEtSdTFsam9UMXVKSVhOeGt6d2ZSQVM0TlBWR1F5MnByRW81bmZMaFJqU1NrS1VMTVZOWkt5eUxfZ1J0UU9Pazc5RWdIbDBVV3RwM3FqSVVTbVN2QQ?oc=5"
+    "p": "2026-12-27T06:42:00+00:00",
+    "s": "Yahoo",
+    "t": "Dwayne Johnson's New Movie Just Beat a 17-Year-Old Box Office Record",
+    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPalB5ZmJQTGYwT2xiNFo4Q08xSVc1ZTZDUGRfUTZEVlVybHNsTVZDTEd4VWQxUzFnN3hwYTJCNmpBTHR3aWZzMDNHaHBBU0tqVmhHLTkzQm05VzFxZUdXLTl5TjEwdmRZNFlzU2NuT0djZXpUTVI2d0NtTEtrQnEtYjhlNFhoVTZmOUlOTTRHblp6VzBuRVAwalJCTXNKNkt0cDBxNDZ4R21tSEhlNm1kenJxOHpJTzVG?oc=5"
    },
    {
     "f": "entertainment",
-    "p": "2026-12-27T02:34:00+00:00",
-    "s": "Page Six",
-    "t": "TV legend\u2019s cause of death revealed 2 months after he died at 79",
-    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLVFiMUYwd3NpVmxXWHFNcUMtR3pCY0N5dloxNEZsNWtGNEdNTlE2UkxiNDVuRmFJWDAwMEhsRVM5bTlSTkE4TXlHUTJHVzV0QTRiR1dVSk5tcG1qX193Yk96czNxRmcxNEd2TExIOGtsSm1Vc0NwM2xzYXduU1hfYURBMUJzVzUyTXNuTU50b0JSUlpwRHFSQjlIcjBqdw?oc=5"
+    "p": "2026-12-27T00:27:00+00:00",
+    "s": "Yahoo",
+    "t": "Kanye West Plays Nirvana's \"Smells Like Teen Spirit\" During Vow Renewal",
+    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY1VKTUsxemtnNTktNnBlTllmc2hhQVJHMmhTclhMaU1YQzBDdzl0TmJITHFUclBVbGNRUGY5eHJVUm1aMy05MnZvSXkycjVpYXNMdjY0aTNKa1ZQXzEwX2tUalV1LWZmWW1XMDVPdlFTdVFaYWVqY252bW5QUk85N1lMZ3p4TTRzSF83ZVhzNTdCdGxfR1hScmRaUHR0cUFXdldpQw?oc=5"
    },
    {
     "f": "entertainment",
-    "p": "2026-12-27T18:16:00+00:00",
-    "s": "USA Today",
-    "t": "TV's 11 most shocking deaths of 2026, from heartbreaking to horrifying",
-    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSVpsLWVrQXZfUGszaDRIS0hKQ2xwZEd1Q2VYUElVZHlHT3BqdENlZzQxeHlKWDVrQlRXYmt4dnJJT2J4RGxUQjBhZTZrdURnNGV2amdXSl9tNDdQQk1TX0QzTWdSZmNxbm1Hdm1nb3JXeE4yX0VGMjlzLThOd3J0UmczMFBVWmxQbVN3SDZnSmFtcnZwMlEzZVk2eEJxeVFzYXgwTVR6U3FRQ1lsc1ViVjlLeWM3U25KT3ZwaA?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-26T16:02:00+00:00",
-    "s": "TVLine",
-    "t": "What Happened To The Cast Of Sons Of Anarchy?",
-    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5uaVlrNl9jSjVkRzZyemN5dlh0VXlkNFJicDEySENUSk5lX2JneUhqMWo5YTdUenVMbEZjdkNIRDZtUHRQOUttVmZCTFBkWmxLaHNsel82UnExNm1aMkhMS05kN2VaNGsza1h4LUpaWHV1RFNk?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-26T22:30:00+00:00",
-    "s": "TVLine",
-    "t": "Is SNL New Tonight? (December 26, 2026)? Host, Musical Guest, Episode Details",
-    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQkkyaDg5U0hmbzVEd0JqTnNEdGo1MzZnRjR6enpPa2k0bTlQY1U4NkZZb3hVWm9TX1VKbFNhSUpwdlNGSGF6WmY4R196b2JVMVgtNF9feURGWDJYSFpESkVuN3k5QnhhaFBtTUFxUmwtQU1QNDdGdFdtMllSUGUwU01rbm1FNFFmWUdLRnBhYktNdnZ2NDRrX0NFY0dOSEZHYXc?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-27T13:00:00+00:00",
-    "s": "Entertainment Weekly",
-    "t": "Florence Pugh has a very hilarious plan for facing Robert Downey Jr. and Robert Pattinson",
-    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcW1LOTJPWllSY05nekdtd1BUNG8zMWdWaFUtM0dHWG1pUm1WOFpKV0JwUFE3WDVNSkdqN0pvbnVybWJNaC00QzVWcGN0dXY3RnBrX0hfM1JKOUVZdnlrbzZ2NHRuSGNoX0xLb1ZzLTJ1eV9ENU51VWlleVNPQjhmZm9HVUlzeXpHNTZMdFNB?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-27T07:32:00+00:00",
-    "s": "The Independent",
-    "t": "Netflix quietly cancels beloved teen drama as a dozen other streaming programs axed",
-    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWXliOUppcTdNRXRTS3pYZ2tDcENvYy1Nb1B2YWMtV09Wa2xqZjBxWWljQndJWmNCbEt2OENlcUdYR3hVRnYzTTdERlU5c1diWDZaZ3NQUllMWlpRTTFReW5mT2xtTTV2RWV2M1h5bGxsUnBFWGZrcHNmdC1vS3dKMmNGSE1kOXZ1T2M0LUpIZVZkSUFVZ096RWFPZlY5TlRBeVowREZZSDhmYlgwQWQ4NXFTazFpUQ?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-27T03:55:52+00:00",
-    "s": "WWD",
-    "t": "Mariah Carey Doubles Up on Designer Boots from Gucci & Christian Louboutin While in Aspen",
-    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTllhY0twb3JmUURPZWVfd2VIN2dGd3dkaXdCZHZkbnhicDA4MHQ3LVU5OC16OWp0OFlUb3pNR253TGxYT2pod1NGdy1KTkRpUHVBeEs4dlhBOU1UWFBDNk1tWFJzdUU2Z1JYNUZKLUg3SnVkSEowcEYzZDNGTUhjX25WblRpQ3hGelJyQTBhczNoaXFGc3duSVdLQjBVS3YxRk1fdldvNnp1Vy1nY2ZXRjVvVQ?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-26T17:05:00+00:00",
-    "s": "Page Six",
-    "t": "\u2018RHOBH\u2019 star Bozoma Saint John celebrates Christmas \u2018miracle\u2019 with family after near-fatal honeymoon fall",
-    "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPX2p3Yy1vdkR0clNtSDdVNjIxS2p6QnllR1UzczZpRDNOb055QWlzdjR3c2ZJN0ZZRUotSTBpMk1laFZJdkhta1NfMktBUEo1TFBXSF91ak5HbE9WaDVqS2dPQ2NoLWtZOUtIUkRzZ1BiNm5kT0piU3hXUnlkalE3ODd6dzRrS1BJaU5pRzFPVHlPczVrWE5LSnEwWmNxdHhSem51VzFxalpZRG5Ia044SWE0bzhtOER2Uk5KbURJdFpCTExRbVY3MkpMblRnR3Nzdm5BLXBPV1RnN2o3Vi0zYnNn?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-27T04:30:00+00:00",
+    "p": "2026-12-27T17:40:00+00:00",
     "s": "Deadline",
-    "t": "Robert Eggers' 'Christmas Carol' Was Shelved Because Of Ti West's",
-    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSzhzMVZBOWphMlZDbjRrNWNTc2NhdVJSUkVRUHV0eXZfa1RrQVkwdDhYRHYzMmdXbGQ1YV9xaGQyNXowRVJQT1M2MktjYzhKS2doWGE1UFZiS0o3UXJrZEZXbEtNVFJhaWlBQklyWjFLMDNaQnRxc1FCU0hjWjBRSWFHMTB4ODdDZGRsZmRLdk5Kc3lsZGt1dVVrSHh1OHVUejBYRmo5UDUtUFN0MzhZYQ?oc=5"
+    "t": "Billie Lourd Remembers Mom Carrie Fisher 10 Years After Her Death: \u201cMy Momby\u2019s Love Was Perfect\u201d",
+    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZnNNWElSdUVSZ2ZoeUs5VkdSQ2U1YzlNdGVGdy1xMGd3QldVZ0NqWnk1TzZEN1gtRk41MFJsaGx0LTJseWZHeXlMWC1SUGNVZWlLWk1yS25pYkdvLXVDQkJJeUl2TTA1NllKZzFtRFk5dnFFZWE1aEYzQTFQdmI4aE1Cam1KZXZheEhkY0dlSEU0ZndubU9jRlpQcC1uR1E?oc=5"
    },
    {
     "f": "entertainment",
-    "p": "2026-12-26T22:13:11+00:00",
-    "s": "ScreenRant",
-    "t": "Avengers: Doomsday Spared 2 Heroes From Doom\u2019s Most Twisted Secret Wars Punishment",
-    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ibDZicTBiR0hFdmltSEJ0OU1xbnV6bVV1UHpGMWpjQXZYWEFRZEhUQ1dxMS1nV1Z0dXBVZFh1enVONV9BQ0dSdHc5eFRaZEM3VExRUTBGMzNfQTNrb2ZBUHVFSm1tWjhYN0ZoZDY3ZVBUenVXaHJnOFNGZTdyZGc?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-27T17:14:33+00:00",
-    "s": "TVLine",
-    "t": "What To Watch This Week: 40+ Premieres, Finales, And More",
-    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZDY0Vy1BSnB4WHpSdzFmenkwUC1kQXNmOUNXNGtBamNPOEcwcnVBYmpCTVdHZWcyNm5Jc3FvUHI4QVRuaFdnZGs3d0V6WDZLRE13ZlphOFFYdmF5bzdoUUZXcjJBc2s4cXFhT1JuNHZIblVPUUp5Y0lRNU9jM0hvNjdUU29wYVcwYzB4bDhONlpaQURZSzVWLTMtLUo?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-26T21:25:26+00:00",
-    "s": "BroadwayWorld",
-    "t": "HAMILTON China And Hong Kong Performances Canceled After Required Approvals Not Secured",
-    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMVVTcXQ4a0lrODZZMzVGay1aU3AxMnZhcFA1a1RmQUhXMkZBS1hwc0R3cUsxUkNfa050TEhFOWFZbGF6OUJKYkt2OTVmMndETzY2dEdTYlctbTRnU1JvRURNYjh6T2tIMEsyd3gyVjFJMXN6ZnRYVEhzWjNfWkJocmtESGhCRFV6SWlPa2kzMGZhQWhRTG5TM2ZTN0VoR2tteHY5SWdaZUxDdDFXSmhxenRZU0JqbkQ1ZTktV0ZYSnNrdmxsNG42X2Jfajhwd0E?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-27T01:46:00+00:00",
-    "s": "The Guardian",
-    "t": "Greg Roberts, drummer from Big Audio Dynamite, dies aged 70",
-    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWEs1Y2llTWFzTnZWZkFza0MtMlhjWTJaWVhiS19oV2tydTFHZEVpdjVGQS1JNlRuc1d4UGZwZ0FYd1o2a0RzMGhCdkZ6ZUZZOThoNGFYOTRkdFJPMXRPQTVwZ0ZmXzNnQkFKY3FYWW95R1NxMUFYSnRwWlFPd0Vua1NabUFzOVRCcUE3YnVMREk0YnE5dlRxa0VJd1F0clZuZVE?oc=5"
+    "p": "2026-12-27T16:18:00+00:00",
+    "s": "Variety",
+    "t": "Frank Ocean Surprise-Drops His First New Song in Nearly Seven Years",
+    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNanpVZWlaWk5ZM2haUzZVTkhvcVFrYUJvZFBJc2VDbnp3QmNudGFELUFFSTE2UlhXd0prNDl3eERJakJRdDNFZjV2SGsydUw0Z0xTeUtmMFFUWDd2VENNd185TlRuTHN5OUtheTNoSWtPeHVEMzZEYTczbmwyOEZyczFrM1E4dWZ6MGc?oc=5"
    },
    {
     "f": "entertainment",
@@ -907,38 +590,367 @@
    },
    {
     "f": "entertainment",
-    "p": "2026-12-26T22:59:36+00:00",
-    "s": "Fox News",
-    "t": "Riley Green has a blunt message for anti-hunting critics leaving nasty comments on his posts",
-    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2xvb25aMXg5ckc1a1h6LW1LQVVWX1B6QS1SNHhZY2ZIUHFRWm1TVjdxNmQxaE5zdlctZjBONncwUHFGNHdLMU8xb2pkV0g5dUJXSUJYRHhBYWZoSnp0Nm1Fa0dFb1hUaGZuSGIyM0lVMGJEX0x3emZZVjNZM1VfeTl2NVgyMi1FdHN6MG5Lck5BcVAxR2I5ckFpLWs1V1FsQWRvQjNqaG7SAa4BQVVfeXFMTlRFVHZhMjFJQ1hlTTlWd2ZtLTk1aWpNRjAzbWdyUDVIcVV6RzEwckxTTmRxNmFicjE1TF9lV3hsX0paclQ4Wl93RThEYm9HR2l1bUYtQUE4U2gwV2JiUVd2T1JQeU9DZ0FwVC1YeC0xbmMtUUR3MWJ1OEM4TXN5R3l5RnFiX3pDQW93RFJIRnQxR1FkQTNPZDRsOHZoSzBISnBQMjNUaU52aWoyUFhn?oc=5"
+    "p": "2026-12-26T21:32:00+00:00",
+    "s": "USA Today",
+    "t": "J.K. Rowling's reaction to HBO's 'Harry Potter' draws pushback from film fans",
+    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQV9KZV9BSWRVVFAxNjdUb2MzdmlDSVdiRnJTeTh0ajBWay1HQ1JUbDFmXzBnTWFLTnA2MXQ2ZHFaQm1yRkh6bkM2OHRvekZWVEllRG9udWdSTFIwSVhWWjRuWllXT0VNMl9QdEZZSW85dFZ4cnFCOEQ2RkdjZmdPRktRV3BSZ1FpWHhUZjNYRnRZN1NqVUN5NHhvdktVc3BiNEVkMVVxZlF3SGFxQ0xrVnYtMVRTUHEzM2RQb1pZZFBSNy1TbzZUSEV3?oc=5"
    },
    {
     "f": "entertainment",
-    "p": "2026-12-26T16:29:00+00:00",
-    "s": "AL.com",
-    "t": "Chevy Chase\u2019s wife gives health update on \u2018Christmas Vacation\u2019 star",
-    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUF2a0RNZS1NRTl0dEtPS1BKQnhNaGlwQlhqMmV2TmRqVnhxY2VEbk10NWJQa1NoRXQ4Znp4RjQyRE1oYVQ4anZyc29wLXVSN21xei1WbkY1TThPZW5uLWFTMS0tUHZ2NkZoQ2tOejdtV3E2bE5vTU03YXQ1SlBxamlJVlR0cHg3aTktRGJLc01DRjJsTHpUWDAtYmhEUC1HVXNR0gG3AUFVX3lxTE5sOHBDVzRrNHNsMmxYZmhaX0VSNzFrZVAxTzBMcHlVTGk1RG5zY1Y4bENuekhNNTE3aVJyRzRhaFBXdTV3eFctNlJaM09YNnJTNjZnZEQxdDNRY0Y2eUVzY2RXNkJVTVZQUHotYnptVU5XNjZ3NFdRWHlvQVVnanNpdFBNU3VRRFdnT2JuUUMzNDlfZ2ZvQmxoTF9XTDhMTjVhWmFzaHNrWVlJWENPbFhiR08xR1N6SQ?oc=5"
+    "p": "2026-12-27T06:01:00+00:00",
+    "s": "Chicago Sun-Times",
+    "t": "Horoscope for Sunday, December 27, 2026 - Chicago Sun-Times",
+    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM2g0TjBHTzNWREJpbkprczF5RXpwSEhiNDRNQmFwdWFHc2pva1E2VlFvS3R0QjdxZ2F5VGpfZnMtbTl1R1haemRPSG00Qkc5QndBWGhKZDdiX29ERngtc3psLVloWjJZc2lGVlJCVFlFcUVFQ1FzaWREcE1ZR2pDSDhsS0Z0NjFHTW1VUFc2d1ROVEEzb1E?oc=5"
    },
    {
     "f": "entertainment",
-    "p": "2026-12-26T22:19:19+00:00",
+    "p": "2026-12-27T17:44:13+00:00",
+    "s": "IndieWire",
+    "t": "'Werwulf' Box Office: Robert Eggers' Film Earns Impressive $20 Million",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY3g0ZlU2YkZIaEdpLUwzVjBUWld4aW9idVpyMlM2alhKYXU5cl9fN3p1NjlXTmlIbHUyRDNocExFcmVMdXB2N0c0X2FuRXJqU2xzWkdHZVVTOGFaMTg2UlFQV2NaNUhVVE1PQ2pBa2htYmUxcWgzT0ZJazBVb1JRTXRsMExLZUc2WEw0UmRYTU9BbF9Qd1h5LUcxLWoySFRXZ2xlajMzNmd0VFNaWHVhag?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-27T00:18:29+00:00",
+    "s": "Billboard",
+    "t": "Lana Del Rey Teases New Ballad, Says There\u2019s More to Come on New Year\u2019s Eve",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNejMxelA1ME9JdTQ5UnVqeWlUSFZnaDlMMzA3a2NYbVdXRWJUNE9XYlNoV1ZBd3JJN3BaZXBIdTc4ck9HUzU0MnJsMTUyOFBMbUVqWnZrdlExV01lWm53RmlaaGFQZ1lSX0JWbENyZHFhaXJXSzd4Mk10NWl3RWR3c2xUaGJ5OERxcmtrRUpEVjBucnZ3TWxpQ252RUhNa0psZVhpckM3TkFkQUZvVmlCdVhB?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-27T13:00:00+00:00",
     "s": "Entertainment Weekly",
-    "t": "Brandi Glanville blasts ex Eddie Cibrian, says she\u2019s done \u2018trying to keep the family together\u2019",
-    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYkdhZmhTSEFtZTZyTnhGQy1EaTEzVy1jYjRob1cwMFViczJDVEpHSU9rSldWQ0Itc0g0SVJVaUZsLVhfOFNzUVJsRmc2RUlPZGhobF9CeVVYcVhpZ0xxVFZ5dWY0bWRKVkN5X2JyWDVaeXY2a2hETWhZakVRNEVydEFuN3I?oc=5"
+    "t": "Florence Pugh has a very hilarious plan for facing Robert Downey Jr. and Robert Pattinson",
+    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcW1LOTJPWllSY05nekdtd1BUNG8zMWdWaFUtM0dHWG1pUm1WOFpKV0JwUFE3WDVNSkdqN0pvbnVybWJNaC00QzVWcGN0dXY3RnBrX0hfM1JKOUVZdnlrbzZ2NHRuSGNoX0xLb1ZzLTJ1eV9ENU51VWlleVNPQjhmZm9HVUlzeXpHNTZMdFNB?oc=5"
    },
    {
     "f": "entertainment",
-    "p": "2026-12-26T16:37:00+00:00",
+    "p": "2026-12-27T15:37:00+00:00",
+    "s": "Page Six",
+    "t": "\u2018Dynasty\u2019 star Maxwell Caulfield reveals how 18-year age gap with older wife benefited him",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRkFYOUJUbmw5N3RmZ1Z0Ql8wMW5KRWJBUDFnRDIwNUMzMnBrR1R2dHlWb252MmJGVkY0V2RSeXdfa3BublBHZ1kzQV85RTZGYzZYQll5U3BKUTY5NmFuREhNNFJkaG55R2FrZFhxeWs4OEpTT0NRX1IzbDJhSTJ1LVZUZjZTYlhPOWVlc19tWlZkMk1qd1RLaEI1R0JJV2xLZm81aHJJMS1sdVIxMl9tdjVTX3ZnTURzcUNUM1Zfcw?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-27T16:11:04+00:00",
+    "s": "TMZ",
+    "t": "Josh Duggar's Wife Anna Makes Rare Appearance Amid His Incarceration",
+    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQjFYUmY2eVRyVFF1VklvMlkyZ1lZTTBFTm4xVE43dzBDQ0NKUjJVbTl2UzBoUFV4RWV4S01ua2dfR0NtQjEtN3Y3R0dyWjA4b3VSdzM2YTg0bWoxRFlyaVhwbGl3TlFwOENCU2JvUW5mbEFLdkxwcDVoUUhBRnUxNkMwcS10YU9ReENpVA?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-27T12:00:00+00:00",
+    "s": "AOL.com",
+    "t": "Remembering Legendary Musicians Who Died in 2026",
+    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb3ltbjJiVFFTWjRGRzRKeUlFdXFnSVgzS3Z1WTBic3JVbXpxbVAyYi1ENEZsMUFKWVVjRnF4Tk42WGYtZEFvSGRGTlFvQzFCZ0hkU2VESkxnUlU4c2doVW5yNXlIN1JEekZGN2RlZGpiZVMxcG0wRmNTQ2l0anhqNUxZcE1WTkVUMlo4R2RR?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-27T15:00:29+00:00",
+    "s": "Fox News",
+    "t": "HGTV star Ben Napier says two habits help him maintain nearly 100-pound weight loss",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLXFTM29XLVpBMVUwMXNaVkZ5RlI0UUdMMTItcE9oTlhxYjhwbVNEVGh6Ujhld3ItYkYwZW45NmI0WU5fM3RxVDBLNkJLbWJWNW45c3VSdEx6MXU0RlhxT0dBVlhTQ3JzNm5LdTJHanhzdlQ0cFhhLVcxaTEtMjdHaHZUTFJ6YUh6Z2hvZlJGUW80dnZNQXgwRzFyUC01VXFSYXJfY2NlamYzOUt6VGx2cUVhY1hFd1llU0R6Si1R0gHDAUFVX3lxTE1sYTNEWF9DWnRhU3dWSDB0aVJzSVhBNUdkSzQ4U1FjbXBuNFRHcUtiRi1KMGxvOHZYQXlac3ZVNHFYRjN5NExCQzFmbkdDTUIzSjFySnJvZWZ6M3QxVU0tRFRacWRuWXdwNmRzU1EzV19kdmZrdy1VNjhYc1pVOG5SMEN3Qk94dGZtZTktM0FuV2Ywa0o4Qk90MDJfWnFKREhlUnVQcEtxU3ZGZWRkcGJ6S1AtN0J1Q1ZtR2pheDNBSmFocw?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-27T01:00:22+00:00",
+    "s": "The Hollywood Reporter",
+    "t": "Italian Filmmaker Pier Paolo Pasolini\u2019s Brutal Murder Is Being Investigated Again, 51 Years Later",
+    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU2RXaXZiV0JKQmZZb1l1dV8tSkxINk9OdE9nWUNBVS05MlJwY0lPUjhIcU9XM19CXzl2X0FFekhYLVNfamZjQXl4ek9kLXhDamU0d0hPZElsa1Z1ZWFiN295RnRkQ3J5SFZVZDhOcXlCYXNhVmkzSzFCWlRsUEs2V01xZjVWNEl5Ukx2Mzh0YzRMLWhXYlZ3LWRyRmxYU3VtTHVFSG5vckdURjZsSXlKRTktbWRnLW9ERGE0?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-27T00:59:00+00:00",
+    "s": "Deadline",
+    "t": "James Garner's Daughter Praises David Boreanaz In 'Rockford Files'",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNXk5cHVXSVlFcVJYaV9wU3hwWEFON2liRlMtcGphN1hXRXF2bkljejdCclo2VHVFRGJKS1ZNb2dqc0VqdEhKRG9kUVh2dnpxMmhqcnZEQlFPc2oySXN2SzFKRnZLUmNBaU5RaE5yZ0I4LUhvVDFHTlBDU3drQ2pFT25Lcmd5WXFtN205dEtGUkdVSEIzekNlREtFMlptZlRVUHc?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-27T16:14:04+00:00",
+    "s": "Complex",
+    "t": "Kate Middleton Faces Bullying Accusations After Awkward Christmas Exchange with Young Royals",
+    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPREpfUnZkVkZwaG95SkVpcGIwZkN4TkU1ODR6ODQ5MHVoY25SRG9EbkROcjY3eFhIcEhBVkZreWhiVXpRb2FaOWZlSHIxenV1THdabmowRVRsaGdPYTZzdWJTSlNsZm1YdWIzYkZDaFFYaGJNWHlBRjJGSlAzWGl5aTBHVTVDb0hwQUF4aWpfVEJsc1duc0s0Sw?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-27T13:09:47+00:00",
+    "s": "NPR",
+    "t": "NPR staffers recommend their fiction picks of 2026",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTjV0NWs1VG5qMnNTZlEwSEVudWNUV0hFUTh4dFVxRUs0dFJOd2I3NXh1X3JndG5sbm1DeThnbFFyYTlHU0ttU2xRNUk5TVY4TV90aHBISjJYQXFwRFJQTVVfbmJHaU1wT0paX2tBaHluY2FtY00wR2ZRQlQzeUEwUmRjV2xTSmFEX2lSVDB4U1h1eGVXTm4tYzh6WQ?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-27T12:30:02+00:00",
+    "s": "BuzzFeed",
+    "t": "\"Everyone Knew That Her Death Was Coming, But It Was Still Horrible\": 9 Celebrities Whose Lives Took Devastatingly Tragic Turns",
+    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMUNiU0w0N0NveUV1emxGbG54MHpGZGxIX0FNYnY0TzZKSloyMEZBU2F6QU5pelNIZmNDc3NxUW9veWRfd3lBM3BSVVRndTB2RHpqYTdHN0pOVWxGd1dmZER0eHppNzVTNkRteW9Nd0tJLUxVX2Q3cFQwdTAzOTJHVWJJWWMtcEU?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-27T17:32:31+00:00",
+    "s": "InStyle",
+    "t": "Kaley Cuoco Twins With Newborn Baby and Daughter Matilda, 3, in Adorable Christmas Pajamas",
+    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa09fdzh0ZU83NFhJa3Q5VGJOOUNHSFY0Q1NldTVob0ctVDdISVF6ZE9qOGlOMk5HSjJjalNLVjRhRGRGQUczalRjSC1lR3BtQ19hdllxNTR4X0ZzRzZsdWhpeWs1dTk5UkZENHo4bHhxOHB5OVhKVm1uMXBDQ2hiOGU3cmRneDN6TEZFQTN2VVBvaG44MXdFQVVUdFJISjdMdzlLMjFNblR3Qzg?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-27T19:49:07+00:00",
+    "s": "MovieWeb",
+    "t": "Paramount's 24-Part Military Thriller Hit Scores Over Half a Billion Minutes Viewed in 1 Week",
+    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VQ1dZVDBxMl9vRHZnNXdtNTZGbm9obEN3NzJHdmlPdl9CUENKY1RJWTNySnp2MTVIa0J2SXVVUy14bHZNV2lfZ1hwZEI5LWVlTktyck1HLVUxUVJTclhPVVZTYXRkeXR6eWFDN21tdWdnT1JF?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-26T20:17:57+00:00",
+    "s": "Cinemablend",
+    "t": "I Didn\u2019t Expect Kevin Bacon\u2019s Story About Clint Eastwood Telling Him To Flub A Line To Have Such A Sweet Ending",
+    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVkxHMkZUbkIwZGFGckFTdXN5alhVaHBfbi1FbEJ1RGVGZEtUY1ZDVy1kS0k2U0lUbnFROEE4OXNrY3VsU3BpT2pudWg3MDJoakhSajhPekZxM1pyamNUa1luaVJEdGN1UGpVVkRnLUhCWEdjUXhQSnRHcU5uWUFwdVFGU1FzeVA2YUVQY0RUVVI1bEZLd3BlMnk5UHM4QQ?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-26T14:45:29+00:00",
+    "s": "The Hollywood Reporter",
+    "t": "\u2018Harry Potter\u2019 Premiere: Bel Powley and Daniel Rigby on That Mega Opener \u2014 and Showing a New Side to the Dursleys",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTzVtQnFhMXh3U1RSQ1BrTXZaeFd1cHVKb1M4LTZIVFRxMDZxcjFqbG9FY2JVcXBDY3BucnNpalNnZHRqM2FMVnB4Z3lWNko5ZlVVLXVqZ1hNUW5CWngwZDJ0ZU9ZNHFzWjRaRUZ5MU1YOHYtRWpfcjcwOWF1bTAtbDlUbGt6WFEzY0tYa3FsQmc1NnVPcnhSeWJaU3lCczN3WUxPYVNVQVgwMkFfVUNJWEpnTTlfWkw4X0VONg?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-26T22:55:00+00:00",
+    "s": "Page Six",
+    "t": "\u2018Star Trek\u2019 icon William Shatner says he was broke and homeless after show\u2019s cancellation",
+    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTmFPR0JTRktobFlLN3NFLTRieVBOck42TG81NXRTU3A3LWhxLTZoeEJfQ1JuNWZQV0Yza256UWpJRFpKLWNZZHo1cVlZN3NXVmt6NDh4WDVZZUZ1UnNocWhnMkNHeFNHRDIyeVVFWkRwRHZydWR0UDI1bDNDLTBIT0l6eXRPWXFBTkNNSGZPRDFqUkpreFZKa1V4UkRsU24tQUMtdHJKMU5nSVVXSURCTlFTT2p3QTE3a1BseDNmc3VkVzkyQVp6SmVfU2E?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-27T20:02:00+00:00",
+    "s": "TVLine",
+    "t": "15 CBS Shows That Were Canceled Too Soon",
+    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tdU1MZnJrTTFVWU43ZUtvemhyeEpWRHltQ3BjRERuT01BM2ZZV0RKRW1TSmRCaGlxYVk2ZXlKWmFhc0VwOHR4WUhrRzdiWExFTXRZVm9wa20wM3V4aThhMFlsZ3pVTzVEVExN?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-27T18:00:00+00:00",
+    "s": "SlashFilm",
+    "t": "Avengers: Doomsday Cuts Out Namor's Most Controversial Marvel Moment Ever",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa25yQTFhMFpIdzR2VVdFQkJUMkd3ZWFYaUpJRWQ4QnNzWXlYcFFxUC16MkgwSHdzdDJxUGFpZlFFSF9ENm44RkxPSnY2c01LOF9EY0J3Z1Vwc0dicTRzNWpTODcwTFl3OEoyZjVQTTVJYWFPTlpjSkVlRmpuSkJpYkV1dWhZRk10czEwNW50b1Q5eGpZNFVsM2tZOA?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-26T15:37:00+00:00",
+    "s": "The Independent",
+    "t": "The 20 best movies of 2026",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWF94YlNURDBJY043Y2F1Ymx6WDR1bkxYSU82ZWtyMnMwa08tbURVVXZTaF8yU3BfaGxiRFNpa3R1MUl5VVZ3RGo5ZzI1eWNPVkotNk02X3dBbW8weGRSQ09hMGpVdm1DMExxaHV0V3BieU90cW9RWDVycmFFOE0yZG9FeHY1eko1OWlDNEVKMTMwQVV3bG5GY2p2TElkTzdnM2lGRFVtMldsWW10dGRxbW9IRl9fQ1BSdUVmYg?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-26T13:35:59+00:00",
+    "s": "Anime News Network",
+    "t": "Gundam RG XARX-ZERO Anime's New Trailer Unveils More Cast, Mobile Suits",
+    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONUdVa24zT1ZuUm1Rd3ZiYkdER2Qyb2FPcXJ1cjZieUNuY001NXFhWDFxQjEwdnAwQ0ZEbVVOSkx6ZWFnRXkyWTZHdGNiOHVQYThPVldnNGVvcWxzemRRblFTZHlEc01UTGNDTUNvMkZ2UW03Y1NtQVp6cmlWNnc4WlM3RXJKbFV4d3JMdWJVSmFWMHVScExIaEFrZ3lSeHFnaTM2ejVkWXp2aF9abVYzbWY4bWM3SzZ4bGhMV2QxWWRiX00?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-26T19:00:00+00:00",
+    "s": "Variety",
+    "t": "'Emily in Paris' Series Finale: How Does It End?",
+    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ3hmZWlxMDJKNTBBM05vOUpQTTRyd0tLbWtxN0U4SC1ES0lqY2JjZVYwUjRPRllnVGZFcGZzd3dMYzROc0xKNUI1ZFhGeUhtZWY0bkliWU9leVd1bUFsRDRWSXRaZ1lnY3FBWEZTcHVSa05tN0JvWGhaTXZ1Z2FXY1FwY2JVVG92WmhsN0dn?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-27T18:09:00+00:00",
+    "s": "Deadline",
+    "t": "\u2018Artificial\u2019 Models A Top Limited Opening, Sold-Out Screenings; \u2018The Debut\u2019 Sings In Wide Release \u2014 Specialty Box Office",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbTh1bUcwZy1sQS03d0dtNkh5LWZTdFczZEg2SWhMR1VvVWFsZ2Z4Rkx4bmpNdmpkdnM4QjJNck1KVUlpVFZsd2pwOVNHWmpwLWVhVW1lNnNBZHl5OTBYOVo3WF9TY0FydzlSOURJa1AxSS1ncVRBSndrdzZZZExueVVkTXZneEp0SlRNZVZGQmJ2dUI1ZGRCN2lfdw?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-26T14:20:00+00:00",
+    "s": "InStyle",
+    "t": "Reese Witherspoon\u2019s 3 Lookalike Kids Nearly Towered Over Her in Rare Holiday Photo",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNlJKRnRzQ2JydGZ3WUlua0cyR0U1THQ0LVU4Mk5Fb1lmV3pyYTJuVWpVajNTazR1bUJacmVBbHBWMTd2X09YRElOeHlDaUF6bGIwb2Q2Rnc4M2YxZVhfQjVhd2x4RUNGMFhLS2dlZnFJQUhGTG80eEh0N0U4ejNaOWJ0MkJKU1VKOFVCampoMlZtQ25iU2EzR1NzMA?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-27T20:21:00+00:00",
+    "s": "USA Today",
+    "t": "Why HGTV's Ben and Erin Napier 'say no to a lot of milestone career moments'",
+    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcVN5Si16aDhROEpsSUR0Y0VSX2xJNXhSeE5zeTlPWW03b1JlLVMtZDFOLUwxNkpRdU1rblotTzJvbW1mUE9fMHowN3VnVmhJcVVzQlZtb3RVOGtPOEFISUZpbDJqbVhUSlRzM2NqZTZoc2kwS2hJVjI3M2pRZFZHYzlJNWtjRG9VZVJFN002Q1pRU3BLa29SLU5XeDd6bm9JeUp6UWpxV29Nc2hHV0EyR1hjUzNXTm9tbl9ZMHAtQUhGNjdwS2h2Mnp5alJiNGlBRjZOQmZ2WUsyZw?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-26T21:39:02+00:00",
+    "s": "MovieWeb",
+    "t": "Audiences Officially Deliver Their Verdict on David Corenswet's New 125-Minute Rocky-Esque Movie",
+    "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00WFdwVnhXX3RDV1VXSkZ2SzhSeUVBUFIydkhWMnNHNDhtUG1qVlRRdGJhUXBodGtmMldHQnN5bmg4TFhWTFZCcjl2N3N4bUxja2JDcTRha20yZk1Uc3g4?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-27T17:23:00+00:00",
     "s": "Harper's BAZAAR",
-    "t": "Duchess Meghan Shares Yet Another Intimate Look Into the Sussex Family Christmas",
-    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbnpWa3NEQWxiQW5BcDl2ZWR3VUVKbExDMUhTV1AwZlI3UGRqOHhmNnNhSzBGWF8zT0hiblF6Ri1vTkh0MUhPZXBWMklMWkpnN2swR01IR05rU21uSnZvMDNOanc1cWRiT1VlSWdMTHFIS0JBZm9palg1VW8xLUd4NTIxeURxd016ekRNTmZ1OHByYlIxMVNsX1g5THpaQU16UzhLYUJINE42U2NCdGp0RzVmWHlOam9MME9QbHBhNA?oc=5"
+    "t": "Kylie Jenner Reveals the Ultra-Rare Christmas Present She Got From Mom Kris",
+    "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaEpFTWwxdzJZSXJqZnBSemc3aklQWTVWNC14MkpiR0dBRGdQQy1NRWtHTVVueFNNbEJERGRRY1V4cUZFanV5bEF1WGZQTENGdm9oV05IVl9fa0M1RC1rNXMydnBucERmUjhYeWZiTGV5aTFXcy1zQXdkZXdOZU1aNVZ2eWtXQVIzd19Ha2ItNTFyMHd5RnJ1Q1paZ2dDNS0zN1picFJiWDJHVUxmZDBNSTJsUm9jMkNmcDJLN3pZdFJtTHlSMXp4Z3ltQlBvUnlmN1NpUi1vcVU?oc=5"
    },
    {
     "f": "entertainment",
-    "p": "2026-12-27T12:35:52+00:00",
-    "s": "ScreenRant",
-    "t": "Harry Potter's New Hermione Granger's \"Snub\" From Emma Watson Faces Backlash",
-    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLUkzRlpkUGtrNnpNYjZUUjJCek1MYXZWVHJ5TTZVUWd1Z1NHVGNmaFNzeDBXXzV3ZzYtZzlTLTJYZDRZbW93YWZaX0pucThkdGZoSXl4aldtRENmUjV5OF9RdXlqUjMtTWFiVTU1WnpzVFkxNnJKTjFzMUdSdjdnTmN2T0Z4dUoxbG1mdFV4a2ZDQzRDRV9tSg?oc=5"
+    "p": "2026-12-26T13:10:45+00:00",
+    "s": "PinkNews",
+    "t": "Elizabeth Hurley, 61, poses nude behind a Christmas stocking in cheeky photo",
+    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQnJRVURLN2tIUXR6Wll3MG1kMlR3WnVMQVN0MEcyUjRBM2lNS04xRm1GeE54SC1BSl9lTTk2M0tFWVJQX2k5MEZRR2k0T2hVTEdzNzdZU3psNjBUZy1PQ2hOLS1FekZSMHFHMXNfakpyQ1N6OTd5SlVUVnJtWXBRa2Nn?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-27T17:09:00+00:00",
+    "s": "Deadline",
+    "t": "\u2018Terrifier\u2019s David Howard Thornton Reacts To Robert Eggers\u2019 Criticism With Scathing \u2018Werwulf\u2019 Dig",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSk54ZktNUDBPMDhvMmtMY05zVTY1am53Y2pFOS1QZnd2NjlxSndzWWZ1U1hlcWJLYzZORHIySFlZa1hsWWpYamN0VWhVX2FTaDFxaVpwWmp3SXVRWW9taGxZSFZKbDNxcFpzeUFFNHM1R1J6VFFLLWVWZEp0OXJDV3doV0JjVjNWLUV0VHlfYXV1UmE1Q2s1NFlvTll6TWxUOHhJMFFn?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-26T20:51:00+00:00",
+    "s": "Page Six",
+    "t": "\u2018Supernanny\u2019 star Jo Frost unleashes scathing takedown of \u2018narcissistic\u2019 Nick Cannon over his parenting of 12 children",
+    "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQd3VzbGpndXhld09NOTRqOHBYb0hvbmNWd2ZGdHZuNHAwRjFacnMyZ2MwMTlKUzhpdWNSWkpxVnotMHFOZjY1eDFZLU80VU5COUZtVXFIMDdNVFhEOU5rMmdpSndKU3hhUTJDWjFIM0dCOEZHMzdpX2lfOXh2X0huQUlJMGxFYW5ScXVPa0cxeTR2c1psdEZOb1AycWxyOXFrNlVxMEhydC1zQWFBNm9qQzdEVHM5dGFaVGUyMjNLM0xnNnJ0MG9PY1ZycERNem9yYjZObm5XSG5RY2tCRkVoUkVSeDU2V2Rycmc?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-26T06:00:00+00:00",
+    "s": "Homes and Gardens",
+    "t": "Designers Share the Living Room Colors Going Out of Style in 2027 \u2013 And What to Use Instead",
+    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV1hOYW90MHdWRW1ZTUFoRWRuTjdyR0pDd1RrYkl3UWl5cndkQXNvRjFXRXdLc0xpdEdNbjNIR1JVYkxPdmRXbHdxY0Vmb3RrRUQyaVdkSGJHbzFBUUZycGpXalNQY1U5SEl0c1NYRTJxT1hBM0pXYm44OW5oZ002SXU0bFk5TU04Vkc3Wi1YUWlDMjg?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-26T21:05:00+00:00",
+    "s": "USA Today",
+    "t": "Pink shares cryptic message amid Carey Hart divorce, Christmas family photo",
+    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZVd3b2QweVNQZjNydUtTVURfLVlhOFFBTU5ramU5SGk2WGdVQ3U5NXVnaENIOUZLTGZwdEdNWFN4SmxaRExfeGRNSl9NZHZ4Q1hFb21jQlB5UVdYY1VlQk41Q1F5eXRQNjJmTFZiYzZ1R3l6QXBJNHJJTElaUmwyV3lHX1BPcVM4SGUxY24tSm9qQU1fQmRsM3lOd1BNVUgtTU9kaWUzbHNLNG9sQjFNYnJsbzluaFFlV21yNnJmWlBNeG9ORFZj?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-27T15:28:19+00:00",
+    "s": "InStyle",
+    "t": "Kim Kardashian Serves Up Winter Bride in Plunging Corset Gown for Christmas With Her 4 Kids",
+    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEN0SHFVNnZxcEhVcHJQTG9tc3NTcHIyTjVUOVpaczI1Z3N4SlZjLWN3S0NBVkNrWElZUWRDcTE1VXRsRTdBR3FnZGZ0WEZ0VHJHLUtLcUQxTTRXdk9UeEhvQXhtd0xhX18xMWhTcS1RS3JzR3d2dVhsdERyakRnNmQzeF83VnhTcUZvanlLYzAtdk1KOTBqRQ?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-26T22:39:00+00:00",
+    "s": "E! News",
+    "t": "Jacob Elordi, Lewis Hamilton Just Reached a Major Kardashian-Jenner Boyfriend Milestone",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZk1Va1EyZkQ0VTAxS3F6dnAtWWFpczZlRC02RnpXeTNBLTNIRUJXX1dnVHdadm1WbXpnLWRLTDZoUk1IbEdkRGl1cnJKTWlJelBHSFpXeGxIc0x1SWFYWVBDUl9VaEdLQ3BISmdSSVVzS3g2bGhzV2t3RGtVVkNLYzE2bUdGZG5PdTRxM1JTNzJHam44b2Z4NURaS3ZMLV80cXVsdmlVamV1R3Uz?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-26T18:43:00+00:00",
+    "s": "E! News",
+    "t": "Dave Keuning\u2019s Wife Emilie \u201cCompletely Wheelchair-Bound\u201d After Escaping Home Invasion With Baby",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQenZGUnBXVGdzeUowbUQwb0g2UEM0eDllbDRqeWUxcDNwNGFtQmFWYVk3U3loaWxMckRGbkh4X1ZjVXh4QjdZOHpqX3BteDM5U3I2OTdmRmZSM1d3bml3VnZhaC0xN0FKMkNXcnEwandzdFFGNlAwREhabFpQZHota211VXVYQzJKM3dKQ0ExS3lqSUNJY3ZITXBKWGtWa25ocGZubFZob0hFelFa?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-26T19:13:32+00:00",
+    "s": "MovieWeb",
+    "t": "Netflix\u2019s New 6-Episode Thriller Series Hits Nearly a Billion Minutes Viewed in Less Than 1 Week",
+    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOUhfWVctWnlrSnNOM25MODh5TkZZWXBCc05oMktueUxyZkU3T09WWDRIZmZzUFVvQkgtTm9nR0d5enl1dHNiTkZLaGktQzQxaGFya0RZNHY0aFZvRnZicmd1ajZncjlhcVZ3RjhuMUQ0aXdPQW9kbVd1QVo1Y014bVJhU1NSUFh3V2RyZEs5NXUtam8?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-26T18:14:55+00:00",
+    "s": "Entertainment Weekly",
+    "t": "Melissa Gilbert made unusual offer for \u2018Little House\u2019 costar to get them to stop smoking",
+    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdEJvNHBpRExxY0dlelhjNFc3N1NybTF1Wlh3a3ExbUJjb2ZWVmFhYVFXb2dROFljb0I2YlFHMEtSdTFsam9UMXVKSVhOeGt6d2ZSQVM0TlBWR1F5MnByRW81bmZMaFJqU1NrS1VMTVZOWkt5eUxfZ1J0UU9Pazc5RWdIbDBVV3RwM3FqSVVTbVN2QQ?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-26T14:00:00+00:00",
+    "s": "TVLine",
+    "t": "Why Vernon Dursley From HBO's Harry Potter Looks So Familiar",
+    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd2psMkJHeEFqWEV0YUF2Y094Z1Ezc3U1Z0hQYklOOF9nTHVtUG0tbzg3TjZMc3UtRUFiRDRvVWRZOHd6QWM3OGc5Y0ZEcmlydHM1RUZQYklicUVMcXUwaERLRjlra2dDZjAyUGVfZkhBYjk4WjNVTzlnazluWERrQmNoRU8xaXFhYUlndHMwNFBEUU0?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-27T02:01:18+00:00",
+    "s": "Forbes",
+    "t": "Michael Jai White Says Adult Gaming Is Wasted Time",
+    "u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNTXJiNEZxS2EtTkc2UW9NYWQ3TUNheTU1dGZ0amFEZHBmbUh4UHRVUUJXV2V2UjhxSjJHMTRzYlRxRUg2anl5SlhVbUhxZERSYlFZZmtRLWRxOXdQN29QY3l6RjlpVDd5cWpjazhhWHkycWtZZ2pLbGc4SC1Hc3dIekljRXEwVlptWTZVSWV6enEzcDB2RzlnNVdEb01QUVl5MEhNYWlGMzhaT3pUcGpnTlY4X2dCMlk1RlJEZ3dabnZOWTl4NmZ5TXBLbGdBQi1kdFZkODdsZnNfUHlDVVFwNDBuakFmN2JYRFNqaFBtVWNNeFI5MkR2QUFrT1BOU1lvNUdzejJxam0?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-27T03:55:52+00:00",
+    "s": "WWD",
+    "t": "Mariah Carey Doubles Up on Designer Boots from Gucci & Christian Louboutin While in Aspen",
+    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTllhY0twb3JmUURPZWVfd2VIN2dGd3dkaXdCZHZkbnhicDA4MHQ3LVU5OC16OWp0OFlUb3pNR253TGxYT2pod1NGdy1KTkRpUHVBeEs4dlhBOU1UWFBDNk1tWFJzdUU2Z1JYNUZKLUg3SnVkSEowcEYzZDNGTUhjX25WblRpQ3hGelJyQTBhczNoaXFGc3duSVdLQjBVS3YxRk1fdldvNnp1Vy1nY2ZXRjVvVQ?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-27T17:52:38+00:00",
+    "s": "InStyle",
+    "t": "Prince Harry\u2019s Ex-Girlfriend Chelsy Davy Shares Rare Glimpse of Her Family of 5 in Sun-Soaked Christmas Photo",
+    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSGdLNjlHOTRYTVlGR01MTmw2d2V1M0h4dDg1d2VXdnlRQnk1bUdROFBBUkZrYnRwWlJxajBRYjZnWldKdXZYZnFzV25IT2ZyRzlabzZ4d2NfUnNEQlpnNDB5SDB1STM2dnpETXlPYnY4WnhJUmVFZEFIbG5aaV9DMA?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-27T02:50:00+00:00",
+    "s": "CBS News",
+    "t": "Pending closure of New York City's iconic Plaza Hotel for repairs raises questions",
+    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYkY4RkJTOXBpYk9mM2dlRE5aWGdPSm9TNHBDQzBHU3lHYXBlUXRyQ09mUXVtdTNKLWpSaFFXbmdIWWNzTVIxdE8xM0VxVWNWZlBSUmhsdlp6enc3MjJWMlE5V3pnV3dfU3dHSnJlQ0VvdTlKLUdIeWpFT3M2SHdsTUVOMVVOdw?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-26T17:05:00+00:00",
+    "s": "Page Six",
+    "t": "\u2018RHOBH\u2019 star Bozoma Saint John celebrates Christmas \u2018miracle\u2019 with family after near-fatal honeymoon fall",
+    "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPX2p3Yy1vdkR0clNtSDdVNjIxS2p6QnllR1UzczZpRDNOb055QWlzdjR3c2ZJN0ZZRUotSTBpMk1laFZJdkhta1NfMktBUEo1TFBXSF91ak5HbE9WaDVqS2dPQ2NoLWtZOUtIUkRzZ1BiNm5kT0piU3hXUnlkalE3ODd6dzRrS1BJaU5pRzFPVHlPczVrWE5LSnEwWmNxdHhSem51VzFxalpZRG5Ia044SWE0bzhtOER2Uk5KbURJdFpCTExRbVY3MkpMblRnR3Nzdm5BLXBPV1RnN2o3Vi0zYnNn?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-26T12:03:43+00:00",
+    "s": "Cosmopolitan",
+    "t": "Your Aries Monthly Horoscope for January 2027",
+    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUjBKVWlIOENWWWpBVDdFZjRzRXBETVF1V3hDUUtzbnE0RzdtTmJ4TllzamZkb2JsOGMxZk9lWUlPZ0pxUWhOVWxUZ3pWYnZrb2NDcFdlM1JjekFQSzFqRnc4dzc1aDJzcXZOT1ZYQ3lMMC0yOWVmcW1ZY3JEaEd2S04tX1lBdlBNSDNoWjhjSQ?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-27T01:00:00+00:00",
+    "s": "E! News",
+    "t": "Khloe Kardashian Introduces 2 New Family Members in Adorable Announcement",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZG5nNTNlVG9zWHUxRDFkT3NLTTZWaUs2emZ0bXdUejNMZ0pUUTZxbEJicDMxQkMyVWtyQ0UzeGltUFR2UVdYLXNROF9QdW5kV0R6THppR3doQjFCSlJYMGlzQnVxd25uSjBobzBNR1V6Y2xaRTlGdTJtM2NaZHEzc0FrVDlFZ093OXNBNHUwY2NrbVVpWEpwcmJxY2JmQjNMZVRwOXNoR25CNXVVaW1z?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-27T09:10:00+00:00",
+    "s": "SlashFilm",
+    "t": "33 Years Later, Robin Williams' Mrs. Doubtfire Line Is Still The Greatest Quote On Family",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQajAydndXYkhqUF9sSHg1bXJZUGZUdE40NlZCclhmYnF1eXNSVWZBOVcxSy1zdnVNWFd1WGFEM1oyOVJVVkJtT1I5aXJLcEVpVVQyWXNmZ3l4MnNrRWJiZ3hIQUlJQ3R1bV9zelVrR1ZuRmlZbkZ5b3c0MDR5MmRoSktXMmdGbkFtWnBTU3dUR28zcHpM?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-26T21:19:00+00:00",
+    "s": "The Independent",
+    "t": "Demi Moore shares glimpse into family Christmas with Bruce Willis\u2019s granddaughter and 3 children",
+    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbFA5Q2hRQjFSdHR4VFhFWkczWkJPcllYU1A5MGNycHdrNkM3QXJJakk5OE55dlJEUDB2RE55NjEwWkxoNXREUk04NEl2ZzhxV3hERFhNQkJuSFlmS2lWUzVzZDFLRy1XVnROMlMzdjk5YVhYUXM1U2FZOU1SM3BmSkJ6dENkelNmcDA2YVBTS2RGNFVDc0lqQ3N3QzN2amlGWXlWRA?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-26T15:35:00+00:00",
+    "s": "The Independent",
+    "t": "The 15 best TV shows of 2026",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR2c2R0dMTlZlUmZsS3hEbmlNbmN5SFJlVVVKMi1XOVhET1N2NXpxeTdHT2hyZ2pCRjdPQ2QzbjdmelZBdDVzQTlxOVByMFRIYWlnc3dGQjB4WTlCZ3pRa1ZPOXk4aHVJSTM3c2tjOGQ0Qkhnc2h6ak4zNEs5b1o5LXdyZzBGSGgyRGY1RThBYVVRQXF4UW9hOWt4LTM3Nm1xem95QjAwaEk0ZXBUby1WWWZfZjA?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-26T14:30:00+00:00",
+    "s": "Entertainment Weekly",
+    "t": "Justin Timberlake says his kids get \u2018uncomfortable\u2019 when Jessica Biel dresses up for the red carpet",
+    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdEI4WHI0WWJ4dEV2ajdiMkNvY2JWUkcwWVpyRi1xdEZZUzhnRGktZzJYZFdsd2JDcFlZYmpBU3dfTk5ocjVUSDFUZ3JKMmxtNEJ2T3pWZlJsNVdOUHNEOFI4ajZBOHFaLUIxbmtlMEVCZHhaazJNeDNYRHZ0U3JOLXd2RkhpNjlMQmk4bw?oc=5"
+   },
+   {
+    "f": "entertainment",
+    "p": "2026-12-26T22:28:00+00:00",
+    "s": "Variety",
+    "t": "Jamie Dornan Had Dinner With Robert Pattinson Before \u2018Fifty Shades of Grey\u2019 Was Released and Asked Him: \u2018Why Didn\u2019t You Just Do It?\u2019",
+    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMGlaQlRXNDgyWjZ1Y1JBaUpnb1FHUnpCY2JvakhqNjJyeVlZVldCLS00Tk1UOFV6ZVRBcEJNa3F5eXc2SF9qdGMteEthT3FROE5UWkpSU3ozNEZleW1JSFprRXlpbk13b1ZOamhGUmtweFd6MDg4R0dCV0xZS2dOc2FWVWpOOWVkN1I4dFd0SnU0ZGlVUVhVYkpOWVhQZw?oc=5"
    },
    {
     "f": "entertainment",
@@ -949,73 +961,66 @@
    },
    {
     "f": "entertainment",
-    "p": "2026-12-26T21:03:00+00:00",
-    "s": "USA Today",
-    "t": "Scott Bakula reveals unusual reason he was fired from 'Designing Women'",
-    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUVpTdDNxQkZpR1pNYnlUWDlVdkJIdE5fUnZyLUhidjBZT01xdU8yLUlaM0xWTi0yVXprcUptZC1iQjdFLXY1TTZtczJnTmQ1WnMxSzREOHhPbGNFdTRNNjlzV1ZrWUpQQ3lUU1B1QjhteHRzNjRYRHZkSHo5eC00dkFBVEtaY2M1dzU5TVI4S29zcG1LYWhxWnBkX1F4N2RsZDFxdGxSSDE1WUtrQUhvcUUwdnBpUQ?oc=5"
+    "p": "2026-12-27T02:34:00+00:00",
+    "s": "Page Six",
+    "t": "TV legend\u2019s cause of death revealed 2 months after he died at 79",
+    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLVFiMUYwd3NpVmxXWHFNcUMtR3pCY0N5dloxNEZsNWtGNEdNTlE2UkxiNDVuRmFJWDAwMEhsRVM5bTlSTkE4TXlHUTJHVzV0QTRiR1dVSk5tcG1qX193Yk96czNxRmcxNEd2TExIOGtsSm1Vc0NwM2xzYXduU1hfYURBMUJzVzUyTXNuTU50b0JSUlpwRHFSQjlIcjBqdw?oc=5"
    },
    {
     "f": "entertainment",
-    "p": "2026-12-27T03:10:48+00:00",
-    "s": "Fightful",
-    "t": "Wrestlers React To Tamyra Mensah Stock Claiming The Wrestling Industry \u2018Prioritizes Megalomaniacal Thots\u2019",
-    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQUJkbHJrSnAtMjMtOGZEUXBrWWh3aFluTnQ0TFRVbEFzamJ3cFAzXzhEcnFXNTNfTmRiRjJlUmV3UF8tMkpvc0pwWkdPWkFFdVVod1JTRVpjMk5FbEJGbEtUVVg4Y04tUl9IMVM1b3ZRNHptTjV2SXFJNk1fZURRWDhtcEMzdVJLWkZ5R3lGc01GbG1COXJRcU5XRGdwRXFsendnTV96QVRvUlhPWkVZVVE1b2FRN3NkWGRLX2dIcl9ESDNxMWtqRk1Gd1JXRUQxLTM4eFJ3?oc=5"
+    "p": "2026-12-26T16:29:00+00:00",
+    "s": "Cleveland.com",
+    "t": "Chevy Chase\u2019s wife gives health update on \u2018Christmas Vacation\u2019 star",
+    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObTdTWlo3WmpCLUdjYUhZdGh1dWxxVy1OeEtBRDZtOS1xMEREYjBPdmtwa2NoUU5NQ1RLUkd5UXQ4cmk2WFpGNGRpQklFTVdWLTVZRDhGbXBVNU40NVF2LXlnRVZpVVlYNW94STlCckhvUlRaYjFzajVuOGJnN2R4eV9tZWNiWGNFZjBjU2JCNjdoc0wxRzFWNTRJZFdLendIMGpjVGJ6VFpSR0VLc2dwSkxNVTk3dDhE?oc=5"
    },
    {
     "f": "entertainment",
-    "p": "2026-12-26T23:24:26+00:00",
-    "s": "Entertainment Weekly",
-    "t": "Mackenzie Phillips reveals the reason she\u2019s \u2018very happy\u2019 single months after sharing 15-year celibacy",
-    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbTk2aDZNcE9FZHBWdExRVHpjU0Rpdnh0a3hmd010TjRoMnZHcllJNFlTUjJHSWhtN1A3Rm80OUdqcGQzUThhXzdvcE5CZ3YtelJDRmp4RS01UjJNZ1VKR2lCNHQzNTZ2Y2J6N0JXdmVuMmc4aGxJOHpuV1J3NW1XZnpZVS12cUxWR2k1S1lR?oc=5"
+    "p": "2026-12-27T02:57:00+00:00",
+    "s": "Page Six",
+    "t": "Gwyneth Paltrow and Chris Martin\u2019s kids Apple, 22, and Moses, 20, pose for rare sibling snapshot",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR0FiMEUxZ0lnZGpocHpWNXlINUNHbWh4dmNPeWdBV2xHaG5MSnpiWmIzTFRvbHZLTDN5ZDJGRGtpdlUwQnBLTWpqeVZkZEhPYVpweEZJZG5XX09hSUVKZGZRcWo3Y3I1R1ZSOFhlblBWOGNnSzY2V2hiY3VNV0dQNTJULXRtcDRVMVpEZFJ1S0tUbjFIZmRtcS1kNVFLVFdyalc1bXBxZzlRZ2ZNWFYyWkszRFkyNVBtdFhrQg?oc=5"
    },
    {
     "f": "entertainment",
-    "p": "2026-12-26T16:35:35+00:00",
-    "s": "InStyle",
-    "t": "Jennifer Lopez Stuns in a Slinky Dress Dripping in Silver Sequins for Glimpse Inside Her Lavish Christmas",
-    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM1FORUlsMkE3N1RYS0RjdmR5NUJPdEd5VHFYeHltZkNZT1ZSX285TU9COVpJYjRhYks0N2VDMHNhTVlTSzJ0T2JVQmlCZUZNbHl4M0NvZWRaWDFlQjAwMkRZdmVFbXdncWJGUEpnTlZxU1ZNbHpTZ3NSZ1d6bzR2ZmNmSi1xa3FSb09lTDhaM1Q2REI4b2c?oc=5"
-   },
-   {
-    "f": "entertainment",
-    "p": "2026-12-26T17:56:52+00:00",
-    "s": "Warhammer Community",
-    "t": "Saturday Pre-orders \u2013 Hunt your next target with the Seeker Elite",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUmhXcTZtT1hscWdIZ0FpYnRqRHJmc1VXSkxaeWRtUldwRlpZR05KMGgzN2wwUlFaN1dSY1p1OFdIYjBGZi1FandwVDFWeWlTeENGOFB0cGhhU2lPVnc4QllNWm9PbHVfZGNCZ012cG5ublhRb0dyeFVTbEhKUmp3dlcwdW52MGxnd3h5dmlVeUV0TERab3d3RWozcVdFdzJQTWlXLUxYMDY3TFJJaVFMMkZEbng1U3I3ZkhuaVVpVzVKdw?oc=5"
+    "p": "2026-12-26T16:37:00+00:00",
+    "s": "Harper's BAZAAR",
+    "t": "Duchess Meghan Shares Yet Another Intimate Look Into the Sussex Family Christmas",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbnpWa3NEQWxiQW5BcDl2ZWR3VUVKbExDMUhTV1AwZlI3UGRqOHhmNnNhSzBGWF8zT0hiblF6Ri1vTkh0MUhPZXBWMklMWkpnN2swR01IR05rU21uSnZvMDNOanc1cWRiT1VlSWdMTHFIS0JBZm9palg1VW8xLUd4NTIxeURxd016ekRNTmZ1OHByYlIxMVNsX1g5THpaQU16UzhLYUJINE42U2NCdGp0RzVmWHlOam9MME9QbHBhNA?oc=5"
    },
    {
     "f": "general",
-    "p": "2026-12-27T16:17:11+00:00",
-    "s": "CBS News",
-    "t": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba",
-    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yN0ZjMGZlTUUtckhWZERfa0tVcFNGbThYcW9QWVpwTGxHWXFtZUlvQzM2RkJkQ0ZsTGY2dlA1ZHFiYllBNlZ6RFpVRTlfV0tsdVF6TXdTTHo4MlpJX0RNcnp4QjVHWWxoVG9aQ1IyTXFwcG1wamNNbEVsSVNOR1E?oc=5"
-   },
-   {
-    "f": "general",
-    "p": "2026-12-27T12:41:00+00:00",
-    "s": "FOX Weather",
-    "t": "Super El Ni\u00f1o-fueled nor'easter threatens 60M+ with rain, snow as bomb cyclone potential looms",
-    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT3BpNTJRMVRSV29Kd0xOWUppaktxeldXa0dWbHZ6dVNsWXJxYXdSY1FKY2Q4VnpyLW1tUTdnM1lXLTZQWDdZR1EtTjgzc2JYS3JKcDBJMnptN0w2Y05ua2NXX1BubUYtVkZhcXlWaWc2VFAtZXFEMW16RFlOMUlFbTc4RnJ4M3QwSzg4aGtBUUpsRmZsUXfSAZsBQVVfeXFMTmQ0UHFqUG1KSWVvYVpFOFpMWWQwY0hqV19iM1dPanlfVllld2FGRVlzU0NyQkpTYzVveHhXV0FLSXFCdGpiMjdxQnhEb2ZJMFZfX3ZXZXd3ZlJENTJldkRXQjhiYXBaUzcyOTZUbjV0U1NIdTg5a29GSUlTcHRZaXNfVlVvcU9oeUlDNHFRS1Y5YzlYazhpV2NfZ0k?oc=5"
-   },
-   {
-    "f": "general",
-    "p": "2026-12-27T14:56:47+00:00",
+    "p": "2026-12-27T21:12:10+00:00",
     "s": "NPR",
-    "t": "Israel kills Hezbollah military chief in major attack in Lebanon",
-    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGRnQnRjLWhvWU5fWDBRaGZnUlI3T21QaFVaMW9adEZITzBmY2thY1BuM1U4XzZjNWc3TTk3RmZiMHJzeWtBSzdZVGYwLXprUmRlbkE1T2p1OWhBaW5OYlJIbUliLWdWWTR0Y0FCVnd0OU93QV8wQ0tJSlBWQXFTaTZTa2NtSTZTOG5WVDQwSGk4RDBhMkFjb3RVSnF6WUViel9XamEzUktCTW8?oc=5"
+    "t": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRXBCYm4xQmxXdDlNaERPSm9rZnlvY05mNTJ2cXRhVDAtQmk0anFSclBWVmt6c3VGUkNkSEI2UEFHbnRGVmV5Nmtlai1MeUNqanZ2cm5wdnFwNHRiMzZfMGVRM0pvZWhmVlhZUWctSHZJelRRRW5vNzBSR2hORDRBNGFxVktockU3VUZDQ1JwbmxZUV9qOS1kQ25Ed29XS3NENWd1dU1QWThYeXJT?oc=5"
    },
    {
     "f": "general",
-    "p": "2026-12-27T17:13:00+00:00",
-    "s": "The Guardian",
-    "t": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
-    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcDVvNHlkLWhVVTBNbWxkazJQWTN0QnFLa1Y1VDN6NWtsM1k5elM2QW1uMlZIeVdGQnA3cl8zMjVPYU82OTVfZnB1aTB6UUNtd3dlc1RpdHY5LWZkbzRvNjljSzU0SnN2aklXZjRMQkdKSGhmemNMNnVZQ2tZZUFqRldEeHNuTWhWZWFPczE2OFpJdw?oc=5"
+    "p": "2026-12-27T22:59:34+00:00",
+    "s": "CBS News",
+    "t": "Potential nor'easter could cause another holiday travel headache",
+    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnVlMGdobXluTlUzdDFMLURCdjc5ODgxOU5QOEN5TnRITUR3bl9wUTg3TUY1cnFXTW0zbmVPWTIwbU5TUVJhanZzWVZkOXVuc0lzRjRUaVYzUzhmTUM5bk90WGdLa2RJeFhTemp5emVhWXdHeDltdll5c3RYam1SX2RuWGdLUTJYTFU4b0JTTmxzWFE?oc=5"
    },
    {
     "f": "general",
-    "p": "2026-12-27T13:00:25+00:00",
-    "s": "Fox News",
-    "t": "Russian soldier who defected to Ukraine reveals why Putin's troops keep fighting despite heavy casualties",
-    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQkZ2b19xcXp5SVVRYmtYTGxDLUtRT2RMNGhVcFRPNHZabUZ1aG5GT0VuSHQ3cVc2bEN1VUdvNk5hcXRXaW9BYXpSeGRYUVF6VDVuUy1iRy1DNU1zS2pvLXF0NGRyV1lDeVdOUUhSenUzaVpwMGE2akZEN3Jmc014b2tJZEQ1RXJwVjZWZlh1dXlnbmE0SkZ5VnVqSWdNdjBLN0tHYngwMW9hTk55MGhGT0tDWmdRNWI0akdpa0k5NGZaU1nSAcgBQVVfeXFMT2ZKT3BaYmxGbllkSW5PdlZDV1dkMjRCTlIxVEZxdl8xRTdySEV0dzNtRWJzZHd2Z01tYmRiLWVZUTYwYmNoR1ItUDRrTWNwMWx1b3F0bzNybVNYZnY5OTlZQm5YbVhYMGtRWlJDYXlxRmRTVmlMUF9jUS1hbU5rT2x4S2RGVm5mVTZIQ0kybVVYWm1DNnRqa2V4MGNzRkNjQkxYWlc5Z3JEaDRVM012aEVxYXF2T0U2d09Ga0cxcmF0aFRsbTNWNTU?oc=5"
+    "p": "2026-12-27T18:49:38+00:00",
+    "s": "Bloomberg.com",
+    "t": "Israel Kills Hezbollah Commander as Mideast Tensions Flare",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMXpXLVpOQjhnQlBjdlFRdHNSQ0xfeGV0RkRwVER5c1NSS3hzYWZ1RHFtYmV6Q1ZpTkhxUU4zRTg4aVcwSXd6X1NVTnpUanJBYUFFWUZLaXlpY3ZMZ2NFX1FWMDNMWHJCZzk5VldNYjhENjF0cnNBYXpEeVAxNEJldGw5Wi1Ya1FnMEpLN09CYjRNZDVCUHN1MEtPelNiVS03ckhhZHM3OUJwVFp2ZURFaEVvXzk?oc=5"
+   },
+   {
+    "f": "general",
+    "p": "2026-12-27T16:29:10+00:00",
+    "s": "AP News",
+    "t": "Eisenkot vows a \u2018firm hand\u2019 after violent anti-government protests, and other Mideast news",
+    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5"
+   },
+   {
+    "f": "general",
+    "p": "2026-12-27T19:55:51+00:00",
+    "s": "KTLA",
+    "t": "Atmospheric river could bring 48 hours of nonstop rain to Southern California",
+    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GaXBQUTZmVG1URTE0QjJUbklmMjhOcUpZYVFjN3Q1TnIwQzJ6dm9vcWRxazdadTVOUnZiUjdnT1pHTHR1Mzl6N2NEVktJVjdFaTlIOHdkbFF3LXEwbVQzTzVVR1Y3RW43TDk0?oc=5"
    },
    {
     "f": "general",
@@ -1026,17 +1031,17 @@
    },
    {
     "f": "general",
-    "p": "2026-12-27T16:09:49+00:00",
-    "s": "The New York Times",
-    "t": "\u2018No End in Sight.\u2019 Nancy Guthrie\u2019s Family Grieves Under a Withering Spotlight.",
-    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OVVVPMjZhNXJLbjZYR3M0VHFSazB5RURnM1Y3SGNqMmx0ZEJYVGFiWGNYeWVGaFRmcm56Y2JPODNvTDlKM20yUGU2RVBfNDE4TE5jaWQ5OGx1RnVZejF1T3VZZV96RzJxcHRTTXVrZVBSaF9C?oc=5"
+    "p": "2026-12-27T19:29:00+00:00",
+    "s": "The Guardian",
+    "t": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
+    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZUNvdnF6N194cE0tc0ZfcnFzZEZrQkhaVl8yWkF2czZ0M1VuNzhBNmxnVnpidjhucWY4YlUzendWNVdIeEZlRGI5WGgyRmlmM1JmMVhfVkw1bkZSMmtBNUlNNTVGam9TeThuV1lrdHlySExDZWNvWDlSV01EUkFzS09ETTdtQnRZbW0xY0lhUXB2N28?oc=5"
    },
    {
     "f": "general",
-    "p": "2026-12-27T01:29:46+00:00",
-    "s": "Reuters",
-    "t": "Three children, one woman stabbed to death in Florida",
-    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlRha0VaOFg2SkplMmNZeWJjRDBVTE4wMTduRmFjQ0ZLT1htckR4WkxwS3IwdDVCRzQ3WUZ4NS15bFh6ZWNkUHBTbGRBOEZjMS1RdXU0MDdNSzFvSHlCejVSRHNRZjdJSXFuSXJtS0ZZZmZ4UHFpank5cVZzZFg4ZWUwRHVrYTliUDc2bU00MmFfeDJwdjV2bnJYZW1nZm8?oc=5"
+    "p": "2026-12-27T15:15:00+00:00",
+    "s": "AP News",
+    "t": "One of nation\u2019s largest malls gets a scare when gunfire sends visitors scurrying for cover",
+    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcVNBdzdWMm5pbmUxUnRsbGFrV3RDM2YxSHgzR013NFRhSmJTOHNWZU9CbEtFeHFyZW9Cem1aTlFwN2VLSnhHTW4xWGNqMmJwMEJvc2VEOWdzUjFCVV9mXzU0WTV4Qnp3VnZRa2RxMFdtNUpENlZEWnJQR2l0bENHbGhOSGJiQTFSdENWWktia2lRakE?oc=5"
    },
    {
     "f": "general",
@@ -1047,38 +1052,52 @@
    },
    {
     "f": "general",
-    "p": "2026-12-27T12:00:42+00:00",
+    "p": "2026-12-27T18:41:21+00:00",
     "s": "NBC News",
-    "t": "Doctors worry that children glued to screens during school may be damaging their eyes",
-    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNazR4UEs3V28teVpVOHR3aDljRHRDUFNzWGQ2VGxtVkdCMmdtM0FaNjJuOHU5RmpvcU1mU1lsSVRSQU5DWC0wVjBBdkRLT2VPQ0g4VDFVTnFVZEJrYzBzbUNUMFdXaFhtTjFkN3U0anV0ajUzczVBWVVyN3ZONGJ4TVY1NWhLRzlwVlR2ZkVsT2x6akx6YTRwV3RuNGE5NjJ2cmpqM1B3?oc=5"
+    "t": "16-year-old girl allegedly killed father, stabbed mother and sister in Christmas Day dispute over a cellphone",
+    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ1N0M3Vtc2dnTDJ6UFg4c1oxZTJaT1g1aEEteWRsdHZpTDFKRE5Qb1p0UW1yQUxOa0p4eGZRWU9yT2lDalJVend1eVctdlM3TnlrdFRVZGVUQi12WkpGTWhDWllMUFl5a1JNOHlfR0tqdlRaZ2tJZ3UyTjg1QWM0Mmo2dUdkSDBENEhEOHFJQzNPekxJQXdDTWNR?oc=5"
    },
    {
     "f": "general",
-    "p": "2026-12-27T13:13:00+00:00",
-    "s": "The Hill",
-    "t": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
-    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5enh3eklSazBBc1FtRUxTZ2k4VUpvREU1cXJTdEpUR2RNZ0QyUExUZFRJQ05lOWZCaDhsdzBQWFJRV3l2aXJ1QlZ1WlVIbW52d0lUSGg0WkJOX0RMTG82aWFGOU05RGVCN0h0TXByTmQyZVZxZnp3UjA1ekJPTkXSAYQBQVVfeXFMT3IzZWxUcHRHSnBKVEl0TXpxMDQ5OW90RFJ6c0RTSDVPMl9MSFFTSUM1RFNfcE5ReFYtSG9hQVVwc1BEbXZBSUxBbzB2MmFsejV3aWtVdHFKalJMNDRBeTBWbGFoR1NtT1g3aTZveFhrMmNIdmdRa0E0MkdNNzNYU0E1OVZL?oc=5"
+    "p": "2026-12-27T20:46:00+00:00",
+    "s": "The Guardian",
+    "t": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeTBwaWNRQk5KaGU3VlZYaHExakFxVmRGWFY2QUw2TlhGR0p1bGlaa2c0MVdxTmU3UTh5WWROMHBYMjF2VGY1dHN3d24weW41ZXJFNW91NTdhdG52WFg2Zm9Jc3NjM2tRWVd3RHJ0OF83M2JEUTJYc3QwR3NldVFUQU5YZWN4UGlNdDc2dE4zT3JkRVN2?oc=5"
    },
    {
     "f": "general",
-    "p": "2026-12-27T15:53:12+00:00",
-    "s": "NBC News",
-    "t": "At least 21 killed in stampede ahead of French rapper Tiakola\u2019s concert in Cameroon, authorities say",
-    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFdzMDFWdDdnMlFXYTFhMlN2QjZNQk9xZUhDbnFaOGR1NEEzQ2luQllGWFFERlpEWmRkOGU3ODlLWVZoZWxjVldWbVNpQVdMTVpMNlZLZ25mV1dUV3d5Y0pvWFF1OU1IbXp5TmpCT010X0dvcEtHVXhMWlkyMVA0dFFiR3pHVjRmdHZ0cldiSHlxc0hZUFNHeWI0dUczWG52ZXotbw?oc=5"
+    "p": "2026-12-27T16:13:00+00:00",
+    "s": "AP News",
+    "t": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5"
    },
    {
     "f": "general",
-    "p": "2026-12-27T12:32:48+00:00",
-    "s": "WANE 15",
+    "p": "2026-12-27T20:01:29+00:00",
+    "s": "DW.com",
+    "t": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+    "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSXdnanIwMjdKenFmLVllTU96R2gxeHE3X0Z6dk1OY09qcHVtcjlkTkRGSVBRTldIQ0U0aENib3A3OXVSYlN3UzZJSmpVS1FPYzEwZU9LODFEVXFFQUx1R2JlZ2ZneTJyOU9pUkUwbE1LTHI4aVJ3enZ5SUFzM255V1VJTG1YaFR50gGIAUFVX3lxTFBtVjl0VGVoSWpzT3Y3a05wdXZUQkFqUUpyeFJwaFlieWJnVUt4c3MyZFJyLVBFdmZpbzJNMjk5ZFFZbVEwdHc4U29iYTBZRFI0NVgyWTZmVDBTY1dxZE5LUnM0aWRkQmdQWEI0bHhBck9qV0s2NTB0clN3Vm9iQmhHTFN6bTZ0MGo?oc=5"
+   },
+   {
+    "f": "general",
+    "p": "2026-12-27T17:36:00+00:00",
+    "s": "AP News",
     "t": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
-    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV3piQzNsY1kwQ3JSRFo3RlhOMnNVcWp4bkJwa0RtMkN2aHJhSThRRlNjczlmT25hMXJDTk5PdnBCNHo1cGhmTVJGSThBNXJybXJiU1NIMUZfYmVnR0xHemd1MDNUMVRGbjNSNTlKU3BoV0l2V1pWUE5CN1BfOWcwMmVnNTNYN09mNHNfR1AwaEhZemg1bnhJRGhkZC0xSWZHQTFLVHBPVXkxWElF0gGyAUFVX3lxTE42MkRtc0JrSU15OE1DczdEN2JkREtFRmx5Q1haMUdGMnVxWGlzVmZfb1pHZUxpTlVvVm5qakN3VUhzc1N0VnlfRkJxRTRzeUIzOUZzM2pOcWlGSmV5ampsWXJJLWlHX0s5WVRwd1NxNmtOcUFIdEJWLXU1VGl6cWktMnFkbks2VGs2SzhzWklhR3dNRE44QTFyZWVRcUN4RFZSaFVWNXBVbkxoSXFDWGc5WFE?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjVoTG85aWdQT3VDd25Za29MZ3FCZUtvT2RFQjRHbFRxM1hNYWU1R0RxVnRDVDFWcFF5MURISUtBeGZ1V2pEUjNKRVlUWWpGcVlJazdZWnNtQmFEd3UtaU9GY1ZDaVk1MkFNVWhfd2R1SVhNaXd2VnIycEpKZ3dta3kwUGF6alpnUzdaLTB3VUpGdWhLV29PRkFLUkE?oc=5"
    },
    {
     "f": "general",
-    "p": "2026-12-27T14:37:21+00:00",
-    "s": "Reuters",
-    "t": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion",
-    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR?oc=5"
+    "p": "2026-12-27T21:52:48+00:00",
+    "s": "Axios",
+    "t": "Trump reverses course, says he will not sign chip export bill",
+    "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wY1JEb09JaEJUZEVFeUFPOW9UVEN5RVM2V2cwb05uV2Y1eFBYWDNycXdkdzRIQU1pMENIR2h4d1VydFBDTXVBNnhwSGF4V2NHNkVjRDEydmxKbzJFaVdrenZiMmFqTjdYeHRmUC1QZw?oc=5"
+   },
+   {
+    "f": "general",
+    "p": "2026-12-27T17:00:03+00:00",
+    "s": "The Motley Fool",
+    "t": "The Best \"Magnificent Seven\" Stocks to Buy With $1,000 Right Now",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTl9GWnlkT3hLZlpXeGlUbUcwSGhyVUx1dXdnNGo4a1NOZUpIWnoxUXFOdFJmb1lHb0lncVFoTWFDRlE5RjRpdUNHSFlfSUQ1SkRXb2IwOHJNUWtHTGJKdFVqb0dYV2RDUTJkZ3ZSbGtqdE1hUnhpWW04UUYyb1JFd1VFZFlxckJRMFZfeWc5SFRzZlBZYmhsX2dCR05oc0sxQ3FvOFJn?oc=5"
    },
    {
     "f": "general",
@@ -1089,24 +1108,10 @@
    },
    {
     "f": "general",
-    "p": "2026-12-27T09:48:00+00:00",
-    "s": "Business Insider",
-    "t": "Fancy credit cards are giving customers an expensive new set of year-end errands",
-    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUlBKdTZwUXdXNnVLYTZqSFhZc215cmQxMkd2TUFqdDR4MUoydU4wMm96V0VXblZlUkRGNlNhTzJORUw2SXhUcktJV3lCeXNjdktZQXVMd2pOMmxNeTA0UERaMWRBN2E3bXZTV2pUUUJaNFJuVWtHVmdOUTBqUG5fZmtXTUxNRXlkdERwaXZCNndSdw?oc=5"
-   },
-   {
-    "f": "general",
-    "p": "2026-12-27T08:05:00+00:00",
-    "s": "Fortune",
-    "t": "The ever-longer race to build the 'holy grail' of batteries is heating up, and little-known QuantumScape is betting on itself",
-    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZE90TExjUkpCVHJFN25TUEZ0X25BT0hJVEtlTzBBZ3J5UEVZRmJzd1VJbU1lYl9DdFREQnJTNEM3eUxSUGY0dW5xSjJZVERzYWRFMS1SeXE3ZXZJU05Ud3ljWl9nODRsa1lCeEZEQ3h6M0VBTVRRTGFJUHloX0lNOS1SY3RBRkZFSFNpanI1YUQ?oc=5"
-   },
-   {
-    "f": "general",
-    "p": "2026-12-26T18:30:03+00:00",
-    "s": "Barchart.com",
-    "t": "Micron Has Rallied in 2026. Here\u2019s How High MU Stock Can Go in 2027.",
-    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb3RNand0MVJLaTlYRnJkWURBcnoydlZsNGl6QllYNG9WdmdOR3hiMi1oNmI4LUZJdjJGS2dsUGJldzcxNWJqOFRyS0IwZ3BhanN1QmtIdXV5T0o3QjdYbGVoNlJtNWZTaDg4RnNNSVM1XzNUVEFhcllraEtydGs4enQ5UmVCYmo4U3lRT3VlZElzTmdGRGh6N0xJYVo1WjZfYTYxRU5TWTZSY0UyWUE?oc=5"
+    "p": "2026-12-27T07:32:25+00:00",
+    "s": "Seeking Alpha",
+    "t": "Micron: My Main Bet Is On Physical AI By 2030 (NASDAQ:MU)",
+    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWHY4N1JUT1pxQkdPcXpqLWNkZHpUdHVBQXptb05tTVhnUENXQUtxMVg0bXppWFJhTWpWcVJIWHZvTmNWWkItQXkxYVBTUzdia0l0YkhldDN6b3BibnpjRVZhMjBPYXlfR2NIR1NMTkR4dmhUWnJGaTNvQ0NobTJLUnQ1M2lmalZ3TmRjdXln?oc=5"
    },
    {
     "f": "general",
@@ -1117,31 +1122,24 @@
    },
    {
     "f": "general",
-    "p": "2026-12-27T11:47:43+00:00",
-    "s": "TechPowerUp",
-    "t": "Samsung Display to Unveil the First 1,100Hz QD-OLED for Monitors at CES 2027",
-    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUE43a3A0QlV3NjdTSnlkc1JFMDZSTGJSN2tYZnJhODlmaG9qWHRqZjE5YXNkQXdpTDJWcHlweFdvSDl2dTVDUDc4QXRSZ1RvN3N2VlBKN2NON01kX2dHX0VIbVFhOFJyd2VjOEFjVFpUTDNQb2xpZXhRQzNOS1B2Ynp5ejMtS2xUT0lrR1FlWlFSdzVOal9vVFYwYmctTXlpbDktZ29fbXVjMTdFVVk4dtIBtgFBVV95cUxOTkI4NEI4TFNPSzl0ajFtcHc1THBrTGVQNjllTWZoX0pIS3dTeTlacmhIeVZ6MWpBNnJEdkRFNklXYVBtUWZUTUFRZU52cGJLS0ZhSnNTNWNvb3dMUnI0akhYaTNnQS1CNGthN2VtaTE1UGF0R0NydEFfZEd5ejNJZjlWbzIxeFllZzltVDNYdkRfTV9aVFJkSXAzOEFsa213TXFyQUFIXzloNThBMjBXc29PMS1UQQ?oc=5"
+    "p": "2026-12-26T18:53:00+00:00",
+    "s": "9to5Mac",
+    "t": "Remembering \u2018Project Bongo\u2019: Could solid-state buttons finally debut on iPhone 20 Pro?",
+    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOajlNVWxnRXE3b2ljaFpMSXFFWnBCbzVpUF9fWDcwZ09PUng5YnQxOEoxZTFkTEQwWGRtNGlBcTRUNzgxckhfUVRFVkp3S2lTcTBBTUdOUG1reV92cjdOVzVub0F5YTZyZ3prSi1qRnIwWTRNWkZwYm1XMGxRRzRiLVI5RQ?oc=5"
    },
    {
     "f": "general",
-    "p": "2026-12-27T10:30:00+00:00",
-    "s": "WIRED",
-    "t": "It\u2019s Official. I\u2019m a Widget Guy Now",
-    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbHY4MTRuTjBMXzh0dTV5NmJJRzJxVl9FYVliX2dqTDNBTVFkQm5JdDFUYmp5QUNFVlpBVXhUQ190OGJBMEt3NlVxRS1kVnZlOF9NcjdpNmh5elhqOXJTQzFKT3NJLUhuOFFaUWZvaG4ycTQ1VU9nLTlncVhSS29HZXJaNFU?oc=5"
+    "p": "2026-12-27T02:05:00+00:00",
+    "s": "9to5Google",
+    "t": "Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]",
+    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LX1ZXYWhkckVqeGQyMVN6UVNjcTRVMUw1blg5UnlZUS1ZWUphamtObjBHTFNVOUR5YnZSRWdZQmZvZzFlR0dzby1oWkhQb01yLTFoc2ZQTzgyTmhFUDExR2UyWHRRX21PVmtPWnEtMUdLWWtyQWt3SktJRQ?oc=5"
    },
    {
     "f": "general",
-    "p": "2026-12-27T10:09:38+00:00",
-    "s": "ABC News - Breaking News, Latest News and Videos",
-    "t": "\u2018Godfather of AI\u2019 warns world risks a \u2018very bleak future\u2019 if AI isn\u2019t adequately controlled - ABC News",
-    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmM1SFZrYXlhNHBwRG8yQkpFZU1vUkp2X3AzVUY4bkRkekJLV29FbkVlazQ2a1VCQVlZQlRxOHcyd3lKd3VFZ2w3OFNFUVVmRFZEN2FLcDU5ZUpwaV9IU0tHWnBKWjE1VUxEdHpXcWl6UFdrUzdFMlZsVGZTT1UtX29RdjBBaEtnTzJSa0lHUHRVOTd0LWNuQWFn0gGfAUFVX3lxTE5QREVtWTJqSHlmYjBpQi1VZ0VhU2FPZTRocTFIbVp4Q3FYcFBoWkROeEFPUzJzai1jV3B0ZXRHMmNGTzJGd0NfUGJ2UHZsc2FqbjZtV21WazJQeEcxWnNaR3BRY0Q0aHhVd19mQVFjaWRicUxqYUQ2X3RMaGZvSVk3NXhJcTIyNXZaeVFVYndYd1VVYkNZQllseWk5NXFodw?oc=5"
-   },
-   {
-    "f": "general",
-    "p": "2026-12-27T14:23:15+00:00",
-    "s": "Forbes",
-    "t": "\u2018Harry Potter\u2019 Rotten Tomatoes Audience Scores Tie \u2018Sorcerer\u2019s Stone\u2019",
-    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYmQyMDBPdGhWdWdGZDAwLVRNSXpvM3JtTjV2cEkyYkVONkN0RkxUTWZtV1phUlZpbXg0amlmc1Z5WGZ0VWkzQ29UdFZqWk82S3BIOFVRSFcyTHlRM1p2bW84SEFFUE5fWjFzS2JxMTI0S2w5X2xtZHM5T1NhTk5TeTN4cEtmWEdjOFdPVlBjenZ6WW1sM1Nub0x4Rm4zazM4Mm5zcTJUSGhWY2NFaWFSYWQ4aFdvUQ?oc=5"
+    "p": "2026-12-27T22:00:00+00:00",
+    "s": "MacRumors",
+    "t": "Gmail to Lose Two Features in January",
+    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CNktrR3FfVEhuSldWSWtQQkNDNXQ2X1lQSVVqd0V1bUR1S0gya291U29mcmdRVXNsck1uRG5ORVgyai1pYXlNUk5wUldlNjFDd0xLTXFkb0ZNVWl2b2pyS01mX0Y1bzE4SUh5dmwzbTlOUQ?oc=5"
    },
    {
     "f": "general",
@@ -1152,52 +1150,59 @@
    },
    {
     "f": "general",
-    "p": "2026-12-27T16:26:00+00:00",
-    "s": "Variety",
-    "t": "Box Office: \u2018Avengers: Doomsday\u2019 Dominates With $118 Million Over Christmas Weekend, \u2018Jumanji: Open World\u2019 Launches to $56 Million",
-    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZGdrYTZLMzhPSGtHZ3hjOV9URTVQSVJ3dlNCcllWYXI3QWJlVUFIZDhYSkc5X3RKclYyRUJQeTFxNURoZWNpOUZmR2gtR1B3NlF4eGlhQmxwTE5paUZ1U05CWTNQUElBaWg3OXJnZXlQNkNjaVBLNkdTbDNrbkZVVHNEZFY5NncybzhxYUc0WElRZ1BIQVdFT05oMVJQa1N0V0ZxUFpRdTR6aDMyLXVOMkhHTVlWU01hdGFfUTB6aDU5Mzg?oc=5"
+    "p": "2026-12-27T18:13:00+00:00",
+    "s": "AP News",
+    "t": "\u2018Avengers: Doomsday\u2019 fights off newcomers \u2018Jumanji\u2019 and \u2018Werwulf\u2019 at the box office",
+    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbjNpODU5N2RBQjlvT0V0ZEt2bUxaN1h5YkUzMDJuMnQyZVM1OURlOTBQM2ZweEZRTWltVFl6UVZCN2VsbzRlbVEyNHpNRnY4Z2x3QzJ1ZEdOOVRFLUFqVVhvRlI3dHkySjdvOWI1UUtEeWlIT1h1bDk5eEdlbVVsWF9PUnQ4ZUtISEtlMUFJLWhtQQ?oc=5"
    },
    {
     "f": "general",
-    "p": "2026-12-27T13:42:05+00:00",
-    "s": "TMZ",
-    "t": "Blueface\u2019s Mom Karlissa Speaks Out on Viral Christmas Fight",
-    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGpkNm81dHgyd3NFYnVYaUQ5cGNZa0VrV1dFWnpEYWNJYUI1MTZyVUdTekE2b1FTTWhGdTNNZnhlV3BWU0wxMTFqTlVtNl9ZcW10dnV0ZTBQMDNjdm9ESWZqZE1KQnhFV3I2OG9wT3pkVTcyMU55dHFGTXJGSldfRFFhSDhETG0xNjdoOHd6QmRPQ3RwaHIwaXV1QVh0QQ?oc=5"
+    "p": "2026-12-27T18:14:00+00:00",
+    "s": "Deadline",
+    "t": "Denosh Bennett Dies: \u2018Making the Band\u2019 & \u2018Hairspray Live!\u2019 Performer Was 50",
+    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNXJFeVlQR2R5Ylk2d1ZyMlVXbmk0QjM0NmdtbW9zcmp3ZmE1WDltdU9Oek5kWmhpZUNaNWdiaWpfUXVwblRxc0N4em9GX2NMZkNpbHEwa2R5d002RFA4Tk51M3NhZTlfeEg0Nm5EaGxrS0o4bWVMcEV6cmNoNjZOV2p3?oc=5"
    },
    {
     "f": "general",
-    "p": "2026-12-27T06:36:00+00:00",
-    "s": "ESPN",
-    "t": "Kirk Cousins hears boos after late INT costs Vikings shot to clinch playoff spot",
-    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYjJhd0FKWDNkX213elNRZXlfTnBfa3gzQ0pXOUQ1Q3BNRU1ENTJBU0dfUVF1aEJYM3AtVFJTbE1XaDhyd1NsTjRtcnJrbVBjbGgtOHJHakxHUHV2UVRncUsyY2EyeVdad19yTXdjcldRU0gyN2N1N0dTbXJaUTJzV0dZSzJFVUIyOUZMTUZpd3ZoS3lycG5DX012ZUtjc1ZOa1NtUm9vMUxBZw?oc=5"
+    "p": "2026-12-27T16:15:00+00:00",
+    "s": "E! News",
+    "t": "Alabama Barker's Christmas Haul Reveals Pricey Presents From Kylie Jenner, Kourtney Kardashian & More",
+    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWHFTQ2VNNzYtdE42X01HYVNRcHczNG1zQTNJWldUM3ZoVzRfcmZTbS1CV0gwQkprMy04NGxvc29sN0pheUVoeDdiU3ktWXVncGZHbGNNZ09paG9aRzdwWHpzRUlhU1pBMHd4alBtSFZrdFJJUDMxUkZRd1poYmd2NWVMS3JoNGNlMXBxV2dodmNadmctMFA2Y3A3RVlYcVl0b1lzN1BFZ2RRUQ?oc=5"
    },
    {
     "f": "general",
-    "p": "2026-12-27T12:31:28+00:00",
-    "s": "FantasyPros",
-    "t": "Week 16 Fantasy Football Expert Rankings & Start/Sit Advice (2026)",
-    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcmlBbXM0SVZuSnJWaFpOZFhyX2FsMlBIMEl3TEZQNjlNRU94UTZlc1o4eHQ1NXYtTVYtTFB0YkdqbHhZYnhIQXJOeDRZa2ZHZjVKOWdjVGtpQjJLc2lqWHFQdnlIYVpZZUppZVNLSENVSk9BVTJ3Q0ctWmxCblNXNWJYRlppUENQTkFvZHZlaHFfV2t4NmN6SVpoSlVoNDJs0gGmAUFVX3lxTE15RVNjTnNEQ005Nnpjb0RNS191NVUtVXZIcHFKZmZjc0ZpalZhdS1DcnhXdVNxUml5YjhFR3MtQzZvU1VUUktOSVNBNHNaRjBtY1RjbnYwelZoaXJlTlRfT0JtVjhpQlg5MFRZdDlRRTBYakRUekN4RVBmVnlSLUI5S0ZtYzFiNHd1RTRHZWJZNmFYTFJHTkJ2OXNxUlE0cnAtMWlDYXc?oc=5"
+    "p": "2026-12-27T23:16:41+00:00",
+    "s": "Yahoo Sports",
+    "t": "49ers vs. Chiefs live updates, inactives, where to watch: MVP favorite Brock Purdy without Mike Evans, Deebo Samuel Sr. in Week 16",
+    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSUt6cko3bS1BN2dIN3BaZW5sVENvbHNsWVEwMDFxXzdsSDlMMHlsYUlfb3BqdGs4YkQtSzNOSURIOHNYdy1xTE9DRlFjdng3V3dfaTV4cmxtSl9Uc0R6c1FvZ25RMnNHaXA1am5OYlR2OU1Zcm02aks2bzZBWTZlalNoY1RrMTBQQjFMV25VZWZwNWh5M2NPa3h6WDNiN0FrZFBMTnJjOWs?oc=5"
    },
    {
     "f": "general",
-    "p": "2026-12-27T15:01:10+00:00",
-    "s": "NFL.com",
-    "t": "NFL Network: Bears' Kyle Monangai avoids ACL tear, has MCL sprain after Zaire Franklin tackle",
-    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUjBIUXAydHh4Slh1YmVaS0N3NEM1ZndNWElGNlNuZUVYZlNycDhPN3ozc0hJdHlKNnJRc1cyV2t4V3lEV3VUbHZFaWpkcGtvNmU5WFlCNnJpemxCU1NEdVdpdnUyX0RqTkhLNjF3cF93aFlIVHNSbGVUX1pRN3B6TA?oc=5"
+    "p": "2026-12-27T17:23:00+00:00",
+    "s": "The Guardian",
+    "t": "NFL week 16 live: Ravens edge Browns, Panthers beat Steelers, Jets thrash Patriots \u2013 as it happened",
+    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdzRiM3dxd2xMMkcwNWRWMnRaSXBlbkVueWNBX3BOdXNHQUUxVE5rblAweTZiQjdvYlZLMVRzclk2dGtYVHFNLV8zX0R6R25TaFBadHdkdS1oSjFUZ29EUS1QZUliVHkzY2ZfY1pyT3lHLTVZc0FNRGRZV2lSUjJyT0NWYzg0NHhWMElIaWNpcWpnRUZBSUxZWlJpZld2dWp6LVdRaEppN0VaamYwOWJxcEN5RXVBV0FfeEY2TWRBai1WMTd4Zl85NkFNSE10Zw?oc=5"
    },
    {
     "f": "general",
-    "p": "2026-12-27T15:19:03+00:00",
-    "s": "247Sports",
-    "t": "Illinois football: 10 Illini players who made most of their bigger opportunities in Duke's Mayo Bowl win",
-    "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWjVtM0g3Y1hqdlo5dldYRll0OVMzNFhodDlHRzJWRG5JYUctemNpNXZwUGtKOFhpRF9JQlFCbjBIZkVLWWpRUmRlTnRoUU55elRQTVl2cjJwNXpTWHJNRzkzU2VvM2otX3E3a0FoN1VVX25DalRCc1Bhb0c5UkxmZlFkUDRNYWhrR1pzVjljWkkyQmJ0NlR2Qi1CZnJOYlUwTWFFU29YTUp3bVg2clJkUXU2WUtWWGtnTTFJaE94WGw3MDdjbTJzeWxsQ1NNdWtPZVV6MDlQdG5lcG5pcXJHM3ZFMktDdWJha3JydHJHNE41TDlONlhRVzZSTzI?oc=5"
+    "p": "2026-12-27T20:40:33+00:00",
+    "s": "NBC Sports",
+    "t": "Patriots wave the white flag down 31-0 to Jets",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRFFUQ1ROY0gtY1owa216LVRrLWpXY01zX05QVkoyOFJsNU1BZlNWanVzQTRFcEs5dTlSVkVUNFg2YnZzVlVKY2s0V0dudjhuMmthNkkwcGtvbG1keXdSR2FrZlZ6bWhKRV84RGpnRFN5dnFJakdtRW1HZmhaVFFGdkJVcVhsUVVtelc5MTQxXzN1N2lIS0NhLTJrVlRVLVROb3FwOGw5RktXMzdt?oc=5"
    },
    {
     "f": "general",
-    "p": "2026-12-27T13:34:00+00:00",
-    "s": "CBS News",
-    "t": "Spacewalkers free jammed ammonia line, successfully remove failed coolant pump",
-    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSHNhazBLdnp4a1ZJQ3RMSnJtVlZUTU9nZFpSV0o5TS1mbEpMMmdkUm9jcXpFUHgzM0JobjUxZHdrT2oyQTBrdEtQcXhsVmdPUGxFbndIMW5NU0YxYXlueVpBTENsV1hMUGphYm95T09BVUxNQlhfVWhidFFYVm9KZjlUcXdoX2Etb2w1bU5WUVZYRkxqNnQ0NHUySU55VXY3WnJUVEtzbk5BanNwVVZ5RUtMTQ?oc=5"
+    "p": "2026-12-27T22:17:01+00:00",
+    "s": "CBS Sports",
+    "t": "Cleveland Browns vs. Baltimore Ravens Live Score and Stats - December 27, 2026 Gametracker",
+    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51MUVxQjdwX09HRHFWYlV0ajByRTQ2OTF2Ykp3WkotTF9GMnZxYThicU1IYTFiX2lfSVlHODI3aVNiZjMwOGVXSlNpanZIcGN6T0dLZHZUZWswUWlGU3BLV2l1OEdvT3FVSVpCdkpWU253eFJwcXZjSw?oc=5"
+   },
+   {
+    "f": "general",
+    "p": "2026-12-27T19:00:49+00:00",
+    "s": "Space",
+    "t": "Astronauts remove and replace failed coolant pump module on ISS spacewalk",
+    "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT2lWeWh5MGJHdDRaRlJOZGNWVUlYcEszbGZXZWdiNnB4RDJOZXJPTkl5THdJOFNoTUJDNlUwQ3EzVVViSld4Q2VYcVlrMzBNaE5KMnpEeWQxTUpreG5aRGhYMXZWeVBBaHpaYXVzTGYyR1dxWnV5cndjb1A3dUFrN09FRllzSzZ0RzA4M3ZjNHBKd3d3N25yVFJuUHdxaVNIUW03aU1CM3hCejdhTHA5bXVMY3JJd2lPTzhlb1NmOUpjcFk0d2FibjlXVHY0bDRlWkpzZERqRmQ5aWhWcnJHc1A1ekRpYm5o?oc=5"
    },
    {
     "f": "general",
@@ -1208,6 +1213,13 @@
    },
    {
     "f": "general",
+    "p": "2026-12-27T15:50:00+00:00",
+    "s": "Futurism",
+    "t": "Astronomer Says the Scientific Establishment Is Completely Wrong About Dark Matter",
+    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUkFuQkRqemRNWEV3MUlUbnI0T2lCN3Vfal92Zlg0TjUyQ05zSDRjTEJnNDItSG1HQTFKVmZVQUwtSFIycDNNU3FlVnVsN2tYOGRjN1F4WGZsbk01c0p1Z0psRE5CSktaY1pxM05aVnFlWWx6dklLM2VMYTVKMExScjFIQk1xdw?oc=5"
+   },
+   {
+    "f": "general",
     "p": "2026-12-24T12:00:10+00:00",
     "s": "Ars Technica",
     "t": "We made some big predictions for 2026 in spaceflight. How did we do?",
@@ -1215,17 +1227,10 @@
    },
    {
     "f": "general",
-    "p": "2026-12-27T15:00:02+00:00",
-    "s": "The Seattle Times",
-    "t": "A new AI find in a 1968 photo from space: The flash of a nuclear test",
-    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWU1FdmJqdm11cHo3RVRmRURxZjNpYnQ0Smw1SV9rSzRmVzJfZU1uc3k0dzlxaGpKa1U5N185VkplMjV6cGUwTlo3MWR2anVRa3dZeWctR2JsX1BPMy1UWnRlbUdra0REVzJHNkk0VC1PdnFKV3FPdU9rOGwySGFHZHhaUnl6RkpCRkQyRThPMDA2TTNVWmRYMGVIV0o3R18yTFNuenJNb3o4Q3FpVUdvRS1uU1Z2aU9uOFFR?oc=5"
-   },
-   {
-    "f": "general",
-    "p": "2026-12-26T16:15:23+00:00",
-    "s": "PBS",
-    "t": "Congo\u2019s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
-    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd3lodnlEVXNMVDFPSWxuUEIxM3d2RDdHS1ZMWjRpNlozWHRMS2dkQVlrRnZLekZ4T1Jwd0ZQRjdTLXpZb3ZfMmVrZHhaYXhkRklJNWtxVHlwQ3lra2JEcEo4U2paV0h0MlBmU1JjblZ3ZkxnMzhldWxpVzIwMzhZUFhndW9tMEhpZUttM1JkMGY3UjRKcEN1dTJXN2FmX3AwdFlRcV9paG5OOW5pcjIwQjVNYl9vY29mUkVr?oc=5"
+    "p": "2026-12-27T20:10:49+00:00",
+    "s": "ABC News - Breaking News, Latest News and Videos",
+    "t": "The number of confirmed Ebola cases in Congo tops 14,000, government says - ABC News",
+    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdFAwVjljUG5JazFMSWhCX0dRaXAwNjFNanB6THY2X25GcE5LMENIODJDTURMSGhObUlHbFViQjJqcE9ZQUcyZTV0NXpOaDBUbklxTWIxVjFDaHhGZTNNcWprdUlvdGRUSUVBa0VMUlJJaTVSTVp6cWRaU1FuRFA0UUJPcVVfbVU4ZVJYeEZTb2h1alVJRWxJ0gGcAUFVX3lxTFBYMkhIQ1NIUHVtZ2t4QTFUb0x5bXBhcGdvLWxiZ29vNWM3Qmt5ZmQ1RkVrMFF0RjBqTXF1NzhKOXNqQThyc0VHOUNpTVpfY29tbDZDNGFucUI2VU9XX2pqUVByZFhkTlk5SHBEU2dtYm9HOXg3ai1GdGV4OFpvQmtWcmpVZlpVbERGV0stZ1VHci1JckY5WU94OXRGYw?oc=5"
    },
    {
     "f": "general",
@@ -1236,17 +1241,17 @@
    },
    {
     "f": "general",
+    "p": "2026-12-27T13:16:29+00:00",
+    "s": "LiveNOW from FOX",
+    "t": "Illinois man dies from tick bite: What to know about Powassan virus",
+    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLVU1QVlLU0dYNDE4emhqTmViMGUzNm1BVWt4djJiNHNaVEJHQnhSRlZoM3U3U0UzTWxvU3lqMUoyYlh1OWktaDdDcE5peFRrYjc3OEt4MFZQVmpnWWFEdi1JUUNaVkxubldCYnh6NE9tOVhlMjJhSTdGTlRzTGU3S2dkc2NMUTNKb1NvNFZwQ1hiZ9IBlwFBVV95cUxNbnNrNGQ4WGVYN1RHclQ3WDRmWmlOeUMtN3JOVE5LeGQyVTJuYmlnSzdzUzhYcC1ESmYxaVZ3dXpQcTVoM0JQeGczcU4wZ2liQW5mbXlDaWpuTVZ0S3dMZnRJUXJVUi11MFpFNVRTRmxHY2cxVk1VOGpOV3JLWWpEd0Y0TWNhOHVJZDRRa2lMcGJnUHVUYkNz?oc=5"
+   },
+   {
+    "f": "general",
     "p": "2026-12-27T12:00:00+00:00",
     "s": "The Guardian",
     "t": "Experts warn of \u2018massive surge\u2019 in measles cases in 2027 as vaccination rates decline",
     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONzEwVEl4czRpZkNmbFFnSjBZQjJuXzBHcFVJRWF0X3VHMkpfYnFfeEp2alBKWW9ldVJpcENnWWNmZmxTMUJKNUJfbnh2em5aa2ZKRm1CWERmRk5iWWlIUUVOZlpSSWgzemZwRGlkMXRVcFV6Yy0yZEo2WDZMY2FoYjhiS1d3RGx2OHc?oc=5"
-   },
-   {
-    "f": "general",
-    "p": "2026-12-26T18:25:12+00:00",
-    "s": "TechCrunch",
-    "t": "Study finds AI chatbots abandon safe medical advice when users push back",
-    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXNiYXJfNU13bms4cFZxMzd4RGFDd0tMNmdJZm16dlBwVUl0OTVyaGNMbUY1Y0tiZGdlNGhFLUpwcU10UjRjazdWOVJ1X1ZnVzRJS1ZyWnF4OFZEbnYtZWdzdlIxeEtFUHlTVWpjcTdvamdfTzNQMTZxQS1rRklQTzU1VnF5RDRHX0xTSHpzaUVFM1JxdWt1WmpBRWR5Qk9GTEhzdTUxRXBXd3M?oc=5"
    },
    {
     "f": "health",
@@ -3049,5 +3054,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-27T18:43:52+00:00"
+ "fetched_at": "2026-12-27T23:31:12+00:00"
 }

@@ -4,17 +4,31 @@
   "items": [
    {
     "f": "Top News",
+    "p": "2026-12-27T22:58:31+00:00",
+    "s": null,
+    "t": "Trump says he will let export-control bill become law without his signature",
+    "u": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-27T22:45:36+00:00",
+    "s": null,
+    "t": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+    "u": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-27T22:30:10+00:00",
+    "s": null,
+    "t": "2 big things we're watching in the stock market in the week ahead",
+    "u": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html"
+   },
+   {
+    "f": "Tech",
     "p": "2026-12-27T14:17:41+00:00",
     "s": null,
     "t": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
     "u": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-27T14:15:01+00:00",
-    "s": null,
-    "t": "I\u2019ve worked with over 1,000 kids. The best way to help when your child is nervous\u2014at every age",
-    "u": "https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html"
    },
    {
     "f": "Top News",
@@ -31,7 +45,7 @@
     "u": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html"
    },
    {
-    "f": "Top News",
+    "f": "Politics",
     "p": "2026-12-26T21:04:40+00:00",
     "s": null,
     "t": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
@@ -150,7 +164,7 @@
     "u": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html"
    },
    {
-    "f": "Economy",
+    "f": "Top News",
     "p": "2026-12-24T06:41:17+00:00",
     "s": null,
     "t": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
@@ -276,7 +290,7 @@
     "u": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html"
    },
    {
-    "f": "Top News",
+    "f": "Business",
     "p": "2026-12-23T13:51:38+00:00",
     "s": null,
     "t": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
@@ -297,7 +311,7 @@
     "u": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-23T12:00:01+00:00",
     "s": null,
     "t": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
@@ -360,7 +374,7 @@
     "u": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html"
    },
    {
-    "f": "Real Estate",
+    "f": "Top News",
     "p": "2026-12-22T23:45:21+00:00",
     "s": null,
     "t": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
@@ -505,13 +519,6 @@
     "s": null,
     "t": "\u2018Two birds, one stone\u2019 \u2014 Cramer says these 2 networking stocks double as cyber plays",
     "u": "https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-12-21T23:25:01+00:00",
-    "s": null,
-    "t": "Jim Cramer breaks down the catalysts behind Wall Street\u2019s remarkable turnaround",
-    "u": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html"
    },
    {
     "f": "Business",
@@ -773,13 +780,6 @@
     "u": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html"
    },
    {
-    "f": "U.S.",
-    "p": "2026-12-18T11:14:04+00:00",
-    "s": null,
-    "t": "Micron earnings test tech-fueled stock market rally",
-    "u": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html"
-   },
-   {
     "f": "Health & Science",
     "p": "2026-12-18T10:34:01+00:00",
     "s": null,
@@ -878,13 +878,6 @@
     "u": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
    },
    {
-    "f": "Politics",
-    "p": "2026-12-17T19:15:04+00:00",
-    "s": null,
-    "t": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
-    "u": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
-   },
-   {
     "f": "Business",
     "p": "2026-12-17T19:03:51+00:00",
     "s": null,
@@ -904,13 +897,6 @@
     "s": null,
     "t": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
     "u": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-12-17T15:11:08+00:00",
-    "s": null,
-    "t": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-    "u": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html"
    },
    {
     "f": "Economy",
@@ -2748,5 +2734,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-27T18:43:51+00:00"
+ "fetched_at": "2026-12-27T23:31:10+00:00"
 }
