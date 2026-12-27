@@ -4,6 +4,27 @@
   "items": [
    {
     "f": "Top News",
+    "p": "2026-12-27T14:17:41+00:00",
+    "s": null,
+    "t": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+    "u": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-27T14:15:01+00:00",
+    "s": null,
+    "t": "I\u2019ve worked with over 1,000 kids. The best way to help when your child is nervous\u2014at every age",
+    "u": "https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-27T13:42:06+00:00",
+    "s": null,
+    "t": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+    "u": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html"
+   },
+   {
+    "f": "Top News",
     "p": "2026-12-27T06:00:01+00:00",
     "s": null,
     "t": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
@@ -129,7 +150,7 @@
     "u": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html"
    },
    {
-    "f": "Top News",
+    "f": "Economy",
     "p": "2026-12-24T06:41:17+00:00",
     "s": null,
     "t": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
@@ -311,14 +332,14 @@
     "u": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html"
    },
    {
-    "f": "Top News",
+    "f": "Economy",
     "p": "2026-12-23T05:07:39+00:00",
     "s": null,
     "t": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
     "u": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-23T04:45:19+00:00",
     "s": null,
     "t": "OpenAI\u2019s \u2018wedding\u2019 report shows the risks of humanizing AI, experts say",
@@ -498,13 +519,6 @@
     "s": null,
     "t": "Capital One to buy Cars.com for about $993 million",
     "u": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-12-21T20:09:14+00:00",
-    "s": null,
-    "t": "Nvidia CEO Jensen Huang vows to work \u2018tirelessly\u2019 to regain trust. Here's his holiday letter to employees",
-    "u": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"
    },
    {
     "f": "Investing",
@@ -988,13 +1002,6 @@
     "s": null,
     "t": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
     "u": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-12-17T01:22:57+00:00",
-    "s": null,
-    "t": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-    "u": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
    },
    {
     "f": "Energy",
@@ -1548,13 +1555,6 @@
     "s": null,
     "t": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
     "u": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html"
-   },
-   {
-    "f": "Energy",
-    "p": "2026-12-10T17:43:33+00:00",
-    "s": null,
-    "t": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
-    "u": "https://www.cnbc.com/2026/12/10/sullivan-power-insider-four-power-ai-stocks.html"
    },
    {
     "f": "Wealth",
@@ -2748,5 +2748,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-27T12:46:33+00:00"
+ "fetched_at": "2026-12-27T18:43:51+00:00"
 }
