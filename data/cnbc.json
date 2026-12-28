@@ -4,6 +4,41 @@
   "items": [
    {
     "f": "Top News",
+    "p": "2026-12-28T04:04:59+00:00",
+    "s": null,
+    "t": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+    "u": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-28T03:51:54+00:00",
+    "s": null,
+    "t": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+    "u": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-28T02:29:02+00:00",
+    "s": null,
+    "t": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+    "u": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-28T02:01:54+00:00",
+    "s": null,
+    "t": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
+    "u": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-28T01:54:58+00:00",
+    "s": null,
+    "t": "Asia\u2019s year in review: Who had it best \u2014 and who had it worst \u2014 in 2026",
+    "u": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html"
+   },
+   {
+    "f": "Top News",
     "p": "2026-12-27T22:58:31+00:00",
     "s": null,
     "t": "Trump says he will let export-control bill become law without his signature",
@@ -45,7 +80,7 @@
     "u": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html"
    },
    {
-    "f": "Politics",
+    "f": "Top News",
     "p": "2026-12-26T21:04:40+00:00",
     "s": null,
     "t": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
@@ -165,20 +200,13 @@
    },
    {
     "f": "Top News",
-    "p": "2026-12-24T06:41:17+00:00",
-    "s": null,
-    "t": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-    "u": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
-   },
-   {
-    "f": "Top News",
     "p": "2026-12-24T06:07:43+00:00",
     "s": null,
     "t": "The controversial Rosebank oil field in Britain highlights a global energy tension",
     "u": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-24T06:00:02+00:00",
     "s": null,
     "t": "AI is accelerating cyberattacks \u2014 experts warn of even more damage in 2027",
@@ -220,21 +248,21 @@
     "u": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-23T21:37:12+00:00",
     "s": null,
     "t": "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
     "u": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-23T21:02:02+00:00",
     "s": null,
     "t": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
     "u": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-23T17:10:38+00:00",
     "s": null,
     "t": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
@@ -276,7 +304,7 @@
     "u": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html"
    },
    {
-    "f": "Top News",
+    "f": "Economy",
     "p": "2026-12-23T15:16:06+00:00",
     "s": null,
     "t": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
@@ -344,13 +372,6 @@
     "s": null,
     "t": "America's relationships and global order will be tested in 2027's electoral supercycle",
     "u": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html"
-   },
-   {
-    "f": "Economy",
-    "p": "2026-12-23T05:07:39+00:00",
-    "s": null,
-    "t": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
-    "u": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
    },
    {
     "f": "Tech",
@@ -430,13 +451,6 @@
     "u": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html"
    },
    {
-    "f": "International",
-    "p": "2026-12-22T17:22:19+00:00",
-    "s": null,
-    "t": "Inside the Nordics\u2019 \u2018total defense\u2019 model, as the rest of the world takes notice",
-    "u": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html"
-   },
-   {
     "f": "Politics",
     "p": "2026-12-22T17:04:39+00:00",
     "s": null,
@@ -512,13 +526,6 @@
     "s": null,
     "t": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
     "u": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-12-22T00:12:34+00:00",
-    "s": null,
-    "t": "\u2018Two birds, one stone\u2019 \u2014 Cramer says these 2 networking stocks double as cyber plays",
-    "u": "https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html"
    },
    {
     "f": "Business",
@@ -953,13 +960,6 @@
     "s": null,
     "t": "House passes bill to ban Chinese vehicles in the U.S. until at least 2042",
     "u": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-12-17T12:40:35+00:00",
-    "s": null,
-    "t": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
-    "u": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html"
    },
    {
     "f": "Autos",
@@ -1753,7 +1753,7 @@
     "u": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
    },
    {
-    "f": "Finance",
+    "f": "Economy",
     "p": "2026-12-09T02:19:47+00:00",
     "s": null,
     "t": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
@@ -2734,5 +2734,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-27T23:31:10+00:00"
+ "fetched_at": "2026-12-28T05:05:23+00:00"
 }
