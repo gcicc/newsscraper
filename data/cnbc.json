@@ -3,11 +3,60 @@
   "failed_feeds": {},
   "items": [
    {
-    "f": "International",
-    "p": "2026-12-29T17:20:25+00:00",
+    "f": "Tech",
+    "p": "2026-12-29T22:24:58+00:00",
     "s": null,
-    "t": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
+    "t": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+    "u": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-29T21:53:43+00:00",
+    "s": null,
+    "t": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+    "u": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-29T21:31:47+00:00",
+    "s": null,
+    "t": "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
+    "u": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html"
+   },
+   {
+    "f": "International",
+    "p": "2026-12-29T21:11:17+00:00",
+    "s": null,
+    "t": "10-year Treasury yield tops 5.06% as investors look ahead to Fed minutes",
     "u": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-29T21:08:46+00:00",
+    "s": null,
+    "t": "Google says attacker stole code of Gemini AI models in cyber breach",
+    "u": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-29T19:27:36+00:00",
+    "s": null,
+    "t": "What new memory price forecasts mean for Micron \u2014 plus, Starbucks experiments",
+    "u": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-29T18:28:32+00:00",
+    "s": null,
+    "t": "The Saver\u2019s Match starts in 2027. Here's who can get up to $1,000 for retirement",
+    "u": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-29T17:56:37+00:00",
+    "s": null,
+    "t": "Blackstone\u2019s new real estate co-chief explains how to make data centers a safe bet",
+    "u": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html"
    },
    {
     "f": "Top News",
@@ -24,39 +73,11 @@
     "u": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-29T16:16:00+00:00",
     "s": null,
     "t": "Cyber stocks are up on Alphabet's AI breach \u2014 plus, our next moves on Anthropic, SpaceX",
     "u": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-29T16:12:58+00:00",
-    "s": null,
-    "t": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-    "u": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-29T16:11:44+00:00",
-    "s": null,
-    "t": "Google says attacker stole code of Gemini AI models in cyber breach",
-    "u": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-12-29T15:55:32+00:00",
-    "s": null,
-    "t": "Anthropic ends Claude data collection test from desktops after privacy backlash",
-    "u": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-29T14:59:51+00:00",
-    "s": null,
-    "t": "Blackstone\u2019s new real estate co-chief explains how to make data centers a safe bet",
-    "u": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html"
    },
    {
     "f": "Top News",
@@ -311,7 +332,7 @@
     "u": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
    },
    {
-    "f": "Top News",
+    "f": "International",
     "p": "2026-12-25T02:26:05+00:00",
     "s": null,
     "t": "Copper faces a $332 billion mining investment gap even as prices slide",
@@ -507,7 +528,7 @@
     "u": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
    },
    {
-    "f": "Top News",
+    "f": "Energy",
     "p": "2026-12-23T13:15:02+00:00",
     "s": null,
     "t": "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more",
@@ -759,7 +780,7 @@
     "u": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html"
    },
    {
-    "f": "Politics",
+    "f": "Energy",
     "p": "2026-12-20T13:26:34+00:00",
     "s": null,
     "t": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
@@ -806,13 +827,6 @@
     "s": null,
     "t": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
     "u": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html"
-   },
-   {
-    "f": "U.S.",
-    "p": "2026-12-19T13:00:01+00:00",
-    "s": null,
-    "t": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
-    "u": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html"
    },
    {
     "f": "Energy",
@@ -2762,5 +2776,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-29T17:45:17+00:00"
+ "fetched_at": "2026-12-29T23:11:37+00:00"
 }
