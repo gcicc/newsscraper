@@ -4,17 +4,45 @@
   "items": [
    {
     "f": "Top News",
-    "p": "2026-12-29T00:21:14+00:00",
+    "p": "2026-12-29T09:05:36+00:00",
+    "s": null,
+    "t": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
+    "u": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-29T06:20:47+00:00",
+    "s": null,
+    "t": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+    "u": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-29T05:17:31+00:00",
+    "s": null,
+    "t": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+    "u": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-29T04:42:42+00:00",
+    "s": null,
+    "t": "Tougher U.S. chip curbs put Washington and Beijing\u2019s trade truce to test",
+    "u": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-29T03:44:43+00:00",
     "s": null,
     "t": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
     "u": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html"
    },
    {
-    "f": "Top News",
-    "p": "2026-12-28T22:49:48+00:00",
+    "f": "Business",
+    "p": "2026-12-29T01:13:25+00:00",
     "s": null,
-    "t": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
-    "u": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+    "t": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+    "u": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
    },
    {
     "f": "Top News",
@@ -81,13 +109,6 @@
    },
    {
     "f": "Top News",
-    "p": "2026-12-28T16:52:31+00:00",
-    "s": null,
-    "t": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
-    "u": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
-   },
-   {
-    "f": "Top News",
     "p": "2026-12-28T15:15:10+00:00",
     "s": null,
     "t": "Here's when it may make sense to reduce your 401(k) contributions",
@@ -129,7 +150,7 @@
     "u": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html"
    },
    {
-    "f": "Top News",
+    "f": "Economy",
     "p": "2026-12-28T03:51:54+00:00",
     "s": null,
     "t": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
@@ -199,7 +220,7 @@
     "u": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html"
    },
    {
-    "f": "Top News",
+    "f": "International",
     "p": "2026-12-26T06:00:01+00:00",
     "s": null,
     "t": "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
@@ -269,7 +290,7 @@
     "u": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html"
    },
    {
-    "f": "International",
+    "f": "U.S.",
     "p": "2026-12-24T14:18:35+00:00",
     "s": null,
     "t": "12 anonymous executives predict the events that will shake up sports and media in 2027",
@@ -528,13 +549,6 @@
     "u": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html"
    },
    {
-    "f": "Tech",
-    "p": "2026-12-22T17:52:32+00:00",
-    "s": null,
-    "t": "Why Jim Cramer is warming up to the idea of owning Elon Musk\u2019s SpaceX",
-    "u": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html"
-   },
-   {
     "f": "Politics",
     "p": "2026-12-22T17:04:39+00:00",
     "s": null,
@@ -568,13 +582,6 @@
     "s": null,
     "t": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
     "u": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-12-22T12:54:40+00:00",
-    "s": null,
-    "t": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-    "u": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html"
    },
    {
     "f": "Politics",
@@ -773,14 +780,7 @@
     "u": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
    },
    {
-    "f": "Politics",
-    "p": "2026-12-18T21:47:27+00:00",
-    "s": null,
-    "t": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-    "u": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html"
-   },
-   {
-    "f": "Politics",
+    "f": "U.S.",
     "p": "2026-12-18T21:38:05+00:00",
     "s": null,
     "t": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
@@ -1478,13 +1478,6 @@
     "s": null,
     "t": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
     "u": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
-   },
-   {
-    "f": "Energy",
-    "p": "2026-12-11T19:58:33+00:00",
-    "s": null,
-    "t": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-    "u": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
    },
    {
     "f": "Finance",
@@ -2762,5 +2755,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-29T00:29:06+00:00"
+ "fetched_at": "2026-12-29T09:11:30+00:00"
 }
