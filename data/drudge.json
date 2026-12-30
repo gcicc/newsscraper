@@ -3,18 +3,53 @@
   "failed_feeds": {},
   "items": [
    {
-    "f": "Main splash",
+    "f": "Top left",
     "p": null,
-    "s": "wsj.com",
-    "t": "BOMBING BACKFIRES",
-    "u": "https://www.wsj.com/world/trumps-strike-on-cuba-has-made-it-harder-to-negotiate-the-deal-he-wants-95f5d015"
+    "s": "dailymail.com",
+    "t": "FAA issues warning over Florida... Unidentified drones and military hazards raise alarms...",
+    "u": "https://www.dailymail.com/sciencetech/article-16401877/airspace-warnings-florida-drones-military-cuba.html"
+   },
+   {
+    "f": "Top left",
+    "p": null,
+    "s": "msn.com",
+    "t": "NYC tightens security for Times Square ball drop...",
+    "u": "https://www.msn.com/en-us/news/other/ar-AA2kD28Y"
+   },
+   {
+    "f": "Top left",
+    "p": null,
+    "s": "dailymail.com",
+    "t": "Pentagon exercise to prep for act of nuke terrorism on American soil...",
+    "u": "https://www.dailymail.com/sciencetech/article-16402357"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "nytimes.com",
-    "t": "NEW CONGRESS SWORN IN ON SUNDAY",
-    "u": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html?unlocked_article_code=1.blE.fcn6.5PMfNOCuBJLi&smid=url-share"
+    "s": "the-independent.com",
+    "t": "BANKS FIGHT CYBER DANGER ATTACKS OVER HOLIDAYS",
+    "u": "https://www.the-independent.com/tech/banks-cyberattacks-hackers-defences-manual-checks-b3110221.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "cnbc.com",
+    "t": "TRUMP MEDIA STOCK ON LIFE SUPPORT... DEVELOPING...",
+    "u": "https://www.cnbc.com/quotes/DJT?qsearchterm=trump"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "barchart.com",
+    "t": "DOWN 86%...",
+    "u": "https://www.barchart.com/story/news/9480679/trump-media-shares-stoop-to-new-lows-ditch-djt-stock-now"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "ap.org",
+    "t": "AP: YEAR IN REVIEW...",
+    "u": "https://www.ap.org/news-highlights/spotlights/2026/2026-year-in-review/"
    },
    {
     "f": "Main splash",
@@ -26,6 +61,41 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "nytimes.com",
+    "t": "Beijing Intelligence Used Lawyer to Target U.S. Diplomats With Sex...",
+    "u": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html?unlocked_article_code=1.b1E.l4dw.fYIv0EpZnCB8&smid=url-share"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "nypost.com",
+    "t": "NVIDIA boss flew with Trump, then met suspected spy lover at luxury hotel... 'Short celebration'...",
+    "u": "https://nypost.com/2026/12/30/business/nvidia-boss-jensen-huang-flew-to-china-with-trump-then-met-suspected-spy-lover-at-luxury-hotel-we-had-a-short-celebration/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "telegraph.co.uk",
+    "t": "Trump's decades-long dream of Cuban casino empire...",
+    "u": "https://www.telegraph.co.uk/politics/2026/12/30/trump-dream-mega-casino-havana/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "archive.is",
+    "t": "INTEL: REGIME NOT FALLING...",
+    "u": "https://archive.is/An20B"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "wsj.com",
+    "t": "Rising Tension Returns to Gitmo Bay...",
+    "u": "https://www.wsj.com/arts-culture/books/six-decades-after-cuban-missile-crisis-rising-tension-returns-to-guantanamo-bay-9e1f5a3a"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "washingtonpost.com",
     "t": "Inside The Don's deceptive war on Iran...",
     "u": "https://www.washingtonpost.com/national-security/interactive/2026/12/30/inside-trumps-deceptive-war-iran/"
@@ -33,9 +103,23 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "mediaite.com",
+    "t": "5 Most Explosive Bits...",
+    "u": "https://www.mediaite.com/media/news/the-5-most-explosive-bits-from-wapos-deep-dive-into-trumps-deceptive-war-on-iran/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "wsj.com",
     "t": "Musk One-Man Superpower in Ukraine Conflict...",
     "u": "https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "msn.com",
+    "t": "Maduro security forces terrorized Venezuela. USA keeping them in place...",
+    "u": "https://www.msn.com/en-us/news/other/ar-AA2kzHyZ"
    },
    {
     "f": "Main splash",
@@ -61,15 +145,43 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "bloomberg.com",
+    "t": "'Cheerleader' Regulator Curiously Makes Priority...",
+    "u": "https://www.bloomberg.com/news/features/2026-12-29/trump-s-cftc-chairman-serves-as-prediction-markets-chief-cheerleader?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODU4MTc1OSwiZXhwIjoxNzk5MTg2NTU5LCJhcnRpY2xlSWQiOiJUUVRVR1FSS1YyVFgwMCIsImJjb25uZWN0SWQiOiIzM0Y5OTM2Rjg0NTY0REQxODAwN0Y5NDEwQjY0MTZCRCJ9.WfDEVpS40K82IBZXYG9XCfNE4yjRMuvdiYHvMhAJgLk&leadSource=article-gifting"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "thesmokinggun.com",
+    "t": "FLORIDUH: For third time, man caught smuggling drugs into jail inside his prosthetic leg...",
+    "u": "https://www.thesmokinggun.com/documents/bizarre/prosthetic-smuggle-185932"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "apnews.com",
     "t": "Gucci backlash after execs say customers 'ripped off' and milked 'like cows'...",
     "u": "https://apnews.com/article/gucci-fashion-backlash-kering-2b8f056d8d72305d4ad6ffeb197b8954"
    },
    {
+    "f": "Main splash",
+    "p": null,
+    "s": "dailymail.com",
+    "t": "The new Dubai? Under-the-radar Middle East city offering luxury resorts and pristine beaches...",
+    "u": "https://www.dailymail.com/travel/article-16399713/muscat-new-dubai-holidays-expats.html"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "cowboystatedaily.com",
+    "t": "Taylor Sheridan Says Armed 'Wingnut' Stormed His Wyoming Ranch, Causing Standoff...",
+    "u": "https://cowboystatedaily.com/2026/12/29/taylor-sheridan-says-wing-nut-stormed-his-wyoming-ranch-prompting-standoff/"
+   },
+   {
     "f": "Column 1",
     "p": null,
     "s": "yahoo.com",
-    "t": "California Faces Catastrophic Flooding as El Nino Fuels Storms...",
+    "t": "California Faces Catastrophic Flooding as El Nino Fuels More Storms...",
     "u": "https://www.yahoo.com/news/weather-news/articles/relentless-el-ni-o-storms-110000834.html"
    },
    {
@@ -82,8 +194,22 @@
    {
     "f": "Column 1",
     "p": null,
+    "s": "zoom.earth",
+    "t": "RADAR...",
+    "u": "https://zoom.earth/maps/radar/#view=38.028,-123.31,6z"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "theguardian.com",
+    "t": "State's most scenic highway crumbling into Pacific...",
+    "u": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
     "s": "washingtonpost.com",
-    "t": "Trump officials race to advance his plan for Lincoln Memorial promenade...",
+    "t": "Trump races to advance plan for Lincoln Memorial promenade...",
     "u": "https://www.washingtonpost.com/politics/2026/12/30/trumps-newest-construction-plan-promenade-races-into-reviews/"
    },
    {
@@ -92,6 +218,13 @@
     "s": "theatlantic.com",
     "t": "MAG: U.S. Debt Crisis Isn't Coming. It's Here...",
     "u": "https://www.theatlantic.com/ideas/2026/12/us-debt-crisis-arrival/689899/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "Supreme Court Justices Shielded From Increasingly Skeptical Public...",
+    "u": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html?unlocked_article_code=1.b1E.HO6i.tIXM7rZ5HMN-&smid=url-share"
    },
    {
     "f": "Column 1",
@@ -145,16 +278,16 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "the-sun.com",
-    "t": "Serial killer NYC? Fourth body found in creek near nightclubs...",
-    "u": "https://www.the-sun.com/news/17506755"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
     "s": "nypost.com",
     "t": "Mall chaos as 150 juveniles brawl in front of shoppers...",
     "u": "https://nypost.com/2026/12/30/us-news/florida-cordova-mall-erupts-in-chaos-as-more-than-150-juveniles-brawl/"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "msn.com",
+    "t": "Hidden reasons Americans not having fun anymore...",
+    "u": "https://www.msn.com/en-us/lifestyle/other/ar-AA2kBO6u"
    },
    {
     "f": "Column 2",
@@ -166,16 +299,16 @@
    {
     "f": "Column 2",
     "p": null,
-    "s": "nbcnews.com",
-    "t": "NEW CONGRESS: Musk, Altman, Zuck and more summoned to testify on AI...",
-    "u": "https://www.nbcnews.com/business/rcna616915"
+    "s": "washingtonpost.com",
+    "t": "One number explains fears of AI boom going bust...",
+    "u": "https://www.washingtonpost.com/technology/2026/12/30/this-one-number-explains-fears-ai-boom-going-bust/"
    },
    {
     "f": "Column 2",
     "p": null,
     "s": "nytimes.com",
-    "t": "META Official Called Humans 'Retards' Whom Tech Will Supplant...",
-    "u": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.zza6.2dTQjC-lhKHa&smid=url-share"
+    "t": "Musk Copied ANTHROPIC's Claude -- and Got Caught...",
+    "u": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.bQtN.py5IoBm9ON9p&smid=url-share"
    },
    {
     "f": "Column 2",
@@ -187,9 +320,9 @@
    {
     "f": "Column 2",
     "p": null,
-    "s": "wsj.com",
-    "t": "Car Dealers Have Finally Run Into Negotiator They Can't Wear Down...",
-    "u": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab"
+    "s": "euronews.com",
+    "t": "Polish Christmas trolley plays Nazi song instead of carols...",
+    "u": "https://www.euronews.com/2026/12/30/gdansk-christmas-tram-plays-nazi-marching-song-instead-of-carols-prompting-city-apology"
    },
    {
     "f": "Column 2",
@@ -215,18 +348,39 @@
    {
     "f": "Column 2",
     "p": null,
-    "s": "yahoo.com",
-    "t": "Right-wing violence after Netanyahu-backed rallies echoes dark Israel episodes...",
-    "u": "https://www.yahoo.com/news/world/articles/wing-violence-netanyahu-backed-rallies-131220997.html"
+    "s": "telegraph.co.uk",
+    "t": "Man evades security to parachute off Leaning Tower of Pisa...",
+    "u": "https://www.telegraph.co.uk/world-news/2026/12/30/man-evades-security-to-parachute-off-leaning-tower-of-pisa/"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "cbsnews.com",
-    "t": "Bibi refuses to leave prime minister's residence...",
-    "u": "https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/"
+    "s": "nytimes.com",
+    "t": "Boom in Weight Loss Drugs Has U.S. Factories Humming...",
+    "u": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html?unlocked_article_code=1.b1E.xLlP.dHoAs4RFlvjg&smid=url-share"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "the-sun.com",
+    "t": "Ryan Seacrest sparks concern with gaunter-than-ever face...",
+    "u": "https://www.the-sun.com/entertainment/17511734"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "apnews.com",
+    "t": "Building own exercise playlist sound advice, research shows...",
+    "u": "https://apnews.com/7294da95a263d33d79d7a31e5fbbae9b"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "studyfinds.com",
+    "t": "STUDY: Dogs And People May Share Same Personality Wiring...",
+    "u": "https://studyfinds.com/dog-courage-many-genes/"
    }
   ]
  },
- "fetched_at": "2026-12-30T13:46:41+00:00"
+ "fetched_at": "2026-12-30T20:34:51+00:00"
 }
