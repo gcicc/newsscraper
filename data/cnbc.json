@@ -3,6 +3,34 @@
   "failed_feeds": {},
   "items": [
    {
+    "f": "Top News",
+    "p": "2026-12-30T04:51:27+00:00",
+    "s": null,
+    "t": "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027",
+    "u": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-30T04:38:07+00:00",
+    "s": null,
+    "t": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+    "u": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-30T04:37:33+00:00",
+    "s": null,
+    "t": "Claude Desktop privacy backlash tests Anthropic\u2019s safety pitch",
+    "u": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-30T04:09:25+00:00",
+    "s": null,
+    "t": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+    "u": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
+   },
+   {
     "f": "Tech",
     "p": "2026-12-29T22:24:58+00:00",
     "s": null,
@@ -17,18 +45,11 @@
     "u": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
    },
    {
-    "f": "Top News",
+    "f": "Politics",
     "p": "2026-12-29T21:31:47+00:00",
     "s": null,
     "t": "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
     "u": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html"
-   },
-   {
-    "f": "International",
-    "p": "2026-12-29T21:11:17+00:00",
-    "s": null,
-    "t": "10-year Treasury yield tops 5.06% as investors look ahead to Fed minutes",
-    "u": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
    },
    {
     "f": "Top News",
@@ -143,7 +164,7 @@
     "u": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-29T04:42:42+00:00",
     "s": null,
     "t": "Tougher U.S. chip curbs put Washington and Beijing\u2019s trade truce to test",
@@ -185,7 +206,7 @@
     "u": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html"
    },
    {
-    "f": "Top News",
+    "f": "Politics",
     "p": "2026-12-28T18:31:18+00:00",
     "s": null,
     "t": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
@@ -332,13 +353,6 @@
     "u": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
    },
    {
-    "f": "International",
-    "p": "2026-12-25T02:26:05+00:00",
-    "s": null,
-    "t": "Copper faces a $332 billion mining investment gap even as prices slide",
-    "u": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html"
-   },
-   {
     "f": "Tech",
     "p": "2026-12-25T01:00:01+00:00",
     "s": null,
@@ -367,7 +381,7 @@
     "u": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html"
    },
    {
-    "f": "Top News",
+    "f": "Finance",
     "p": "2026-12-24T16:34:28+00:00",
     "s": null,
     "t": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
@@ -556,25 +570,11 @@
     "u": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html"
    },
    {
-    "f": "Tech",
-    "p": "2026-12-23T08:46:15+00:00",
-    "s": null,
-    "t": "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker",
-    "u": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
-   },
-   {
     "f": "Politics",
     "p": "2026-12-23T07:17:30+00:00",
     "s": null,
     "t": "America's relationships and global order will be tested in 2027's electoral supercycle",
     "u": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-12-23T04:45:19+00:00",
-    "s": null,
-    "t": "OpenAI\u2019s \u2018wedding\u2019 report shows the risks of humanizing AI, experts say",
-    "u": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html"
    },
    {
     "f": "Politics",
@@ -757,20 +757,6 @@
     "s": null,
     "t": "Annual defense bill fails for first time in over six decades",
     "u": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-12-20T20:06:14+00:00",
-    "s": null,
-    "t": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-    "u": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
-   },
-   {
-    "f": "U.S.",
-    "p": "2026-12-20T19:30:58+00:00",
-    "s": null,
-    "t": "Anthropic to block Claude from being used to pretrain new AI models",
-    "u": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
    },
    {
     "f": "Business",
@@ -2776,5 +2762,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-29T23:11:37+00:00"
+ "fetched_at": "2026-12-30T05:18:22+00:00"
 }
