@@ -4,14 +4,35 @@
   "items": [
    {
     "f": "Top News",
-    "p": "2026-12-30T20:33:34+00:00",
+    "p": "2026-12-31T02:05:34+00:00",
+    "s": null,
+    "t": "China's factory activity contracts for a third straight month",
+    "u": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-31T00:24:13+00:00",
+    "s": null,
+    "t": "Inside India newsletter: Gold\u2019s worst drop since 2013 puts India\u2019s booming loan industry at risk",
+    "u": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-30T23:13:14+00:00",
+    "s": null,
+    "t": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+    "u": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-30T22:21:39+00:00",
     "s": null,
     "t": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
     "u": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
    },
    {
     "f": "Top News",
-    "p": "2026-12-30T20:12:57+00:00",
+    "p": "2026-12-30T21:17:47+00:00",
     "s": null,
     "t": "Short-term Treasury yields inch lower as investors assess Fed minutes",
     "u": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
@@ -24,7 +45,7 @@
     "u": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
    },
    {
-    "f": "Top News",
+    "f": "Finance",
     "p": "2026-12-30T19:43:41+00:00",
     "s": null,
     "t": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
@@ -255,7 +276,7 @@
     "u": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html"
    },
    {
-    "f": "Top News",
+    "f": "Business",
     "p": "2026-12-29T11:19:30+00:00",
     "s": null,
     "t": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
@@ -267,13 +288,6 @@
     "s": null,
     "t": "Markets shrug off U.S. strike on Cuba",
     "u": "https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html"
-   },
-   {
-    "f": "International",
-    "p": "2026-12-29T10:23:53+00:00",
-    "s": null,
-    "t": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
-    "u": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html"
    },
    {
     "f": "Tech",
@@ -339,13 +353,6 @@
     "u": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
    },
    {
-    "f": "Top News",
-    "p": "2026-12-28T16:59:21+00:00",
-    "s": null,
-    "t": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
-    "u": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html"
-   },
-   {
     "f": "Finance",
     "p": "2026-12-28T14:33:25+00:00",
     "s": null,
@@ -372,13 +379,6 @@
     "s": null,
     "t": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
     "u": "https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html"
-   },
-   {
-    "f": "International",
-    "p": "2026-12-28T06:00:01+00:00",
-    "s": null,
-    "t": "How the world\u2019s super rich are investing in 2027 \u2014 and what they\u2019re avoiding",
-    "u": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html"
    },
    {
     "f": "Economy",
@@ -547,13 +547,6 @@
     "s": null,
     "t": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
     "u": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-12-23T21:55:01+00:00",
-    "s": null,
-    "t": "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits",
-    "u": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html"
    },
    {
     "f": "Tech",
@@ -1620,13 +1613,6 @@
     "u": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
    },
    {
-    "f": "Finance",
-    "p": "2026-12-10T21:12:47+00:00",
-    "s": null,
-    "t": "Prediction markets whiff on Time \u2018Person of the Year\u2019 after Dario Amodei revealed as winner",
-    "u": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html"
-   },
-   {
     "f": "Autos",
     "p": "2026-12-10T21:00:01+00:00",
     "s": null,
@@ -1975,13 +1961,6 @@
     "s": null,
     "t": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
     "u": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html"
-   },
-   {
-    "f": "Economy",
-    "p": "2026-12-07T00:52:54+00:00",
-    "s": null,
-    "t": "China\u2019s $3 trillion succession-planning test for Beijing\u2019s \u2018common prosperity\u2019",
-    "u": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html"
    },
    {
     "f": "Autos",
@@ -2762,5 +2741,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-30T20:34:55+00:00"
+ "fetched_at": "2026-12-31T02:14:18+00:00"
 }

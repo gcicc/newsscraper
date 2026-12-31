@@ -7,7 +7,7 @@
     "p": null,
     "s": "dailymail.com",
     "t": "FAA issues warning over Florida... Unidentified drones and military hazards raise alarms...",
-    "u": "https://www.dailymail.com/sciencetech/article-16401877/airspace-warnings-florida-drones-military-cuba.html"
+    "u": "https://www.dailymail.com/sciencetech/article-16401877"
    },
    {
     "f": "Top left",
@@ -28,7 +28,14 @@
     "p": null,
     "s": "the-independent.com",
     "t": "BANKS FIGHT CYBER DANGER ATTACKS OVER HOLIDAYS",
-    "u": "https://www.the-independent.com/tech/banks-cyberattacks-hackers-defences-manual-checks-b3110221.html"
+    "u": "https://www.the-independent.com/b3110221.html"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "nytimes.com",
+    "t": "NSA WARNS",
+    "u": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html?unlocked_article_code=1.b1E.xehr.3QFjIxudjZD1&smid=url-share"
    },
    {
     "f": "Main splash",
@@ -43,6 +50,20 @@
     "s": "barchart.com",
     "t": "DOWN 86%...",
     "u": "https://www.barchart.com/story/news/9480679/trump-media-shares-stoop-to-new-lows-ditch-djt-stock-now"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "dailymail.com",
+    "t": "Judge slams $100,000-a-month service offering early access to President's posts...",
+    "u": "https://www.dailymail.com/news/article-16402421"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "the-sun.com",
+    "t": "Inside Mar-a-Lago $9,000 lavish black-tie New Year's Eve bash...",
+    "u": "https://www.the-sun.com/news/17512145"
    },
    {
     "f": "Main splash",
@@ -92,6 +113,13 @@
     "s": "wsj.com",
     "t": "Rising Tension Returns to Gitmo Bay...",
     "u": "https://www.wsj.com/arts-culture/books/six-decades-after-cuban-missile-crisis-rising-tension-returns-to-guantanamo-bay-9e1f5a3a"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "dailymail.com",
+    "t": "Sean Duffy's FOXNEWS wife goes rogue: 'War weary'...",
+    "u": "https://www.dailymail.com/news/article-16402307"
    },
    {
     "f": "Main splash",
@@ -161,14 +189,14 @@
     "p": null,
     "s": "apnews.com",
     "t": "Gucci backlash after execs say customers 'ripped off' and milked 'like cows'...",
-    "u": "https://apnews.com/article/gucci-fashion-backlash-kering-2b8f056d8d72305d4ad6ffeb197b8954"
+    "u": "https://apnews.com/2b8f056d8d72305d4ad6ffeb197b8954"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "dailymail.com",
     "t": "The new Dubai? Under-the-radar Middle East city offering luxury resorts and pristine beaches...",
-    "u": "https://www.dailymail.com/travel/article-16399713/muscat-new-dubai-holidays-expats.html"
+    "u": "https://www.dailymail.com/travel/article-16399713"
    },
    {
     "f": "Column 1",
@@ -176,6 +204,20 @@
     "s": "cowboystatedaily.com",
     "t": "Taylor Sheridan Says Armed 'Wingnut' Stormed His Wyoming Ranch, Causing Standoff...",
     "u": "https://cowboystatedaily.com/2026/12/29/taylor-sheridan-says-wing-nut-stormed-his-wyoming-ranch-prompting-standoff/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "dailymail.com",
+    "t": "Bill Clinton named in disturbing new Epstein govt report... Woman claims ex-president abused her...",
+    "u": "https://www.dailymail.com/news/article-16400327"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "the-sun.com",
+    "t": "Andrew visited notorious 'Playboy Ranch'...",
+    "u": "https://www.the-sun.com/royals/17514297"
    },
    {
     "f": "Column 1",
@@ -201,6 +243,20 @@
    {
     "f": "Column 1",
     "p": null,
+    "s": "sfgate.com",
+    "t": "Death Valley National Park warning visitors to leave...",
+    "u": "https://www.sfgate.com/article/22603039.php"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "archive.is",
+    "t": "Rose Bowl ticket prices plummet as 'unusually hazardous' weather hits Pasadena...",
+    "u": "https://archive.is/S0svI"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
     "s": "theguardian.com",
     "t": "State's most scenic highway crumbling into Pacific...",
     "u": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate"
@@ -222,6 +278,13 @@
    {
     "f": "Column 1",
     "p": null,
+    "s": "archive.is",
+    "t": "Path for popular vote to decide '28 presidential election. Won't be easy...",
+    "u": "https://archive.is/t2obD"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
     "s": "nytimes.com",
     "t": "Supreme Court Justices Shielded From Increasingly Skeptical Public...",
     "u": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html?unlocked_article_code=1.b1E.HO6i.tIXM7rZ5HMN-&smid=url-share"
@@ -229,44 +292,16 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "propublica.org",
-    "t": "SHOCK REPORT: ICE DETAINED THOUSANDS OF US CITIZENS...",
-    "u": "https://www.propublica.org/article/american-citizens-ice-detention-update"
+    "s": "the-express.com",
+    "t": "Putin uses new 'POTTER' for New Year enlistment drive...",
+    "u": "https://www.the-express.com/news/222336"
    },
    {
     "f": "Column 1",
     "p": null,
-    "s": "washingtonpost.com",
-    "t": "NEW FILM SHOWS AMERICA UNDER SEIGE BY FEDS...",
-    "u": "https://www.washingtonpost.com/style/2026/12/29/minneapolis-felt-under-siege-by-ice-two-filmmakers-set-out-document-it/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "youtube.com",
-    "t": "TRAILER...",
-    "u": "https://www.youtube.com/watch?v=PUMCdBd-qLQ"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "truthdig.com",
-    "t": "AGENTS POSED AS AMAZON DRIVERS...",
-    "u": "https://www.truthdig.com/articles/state-of-siege-in-minnesota/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "people.com",
-    "t": "USED HEART EMOJIS INSTEAD OF WARRANTS...",
-    "u": "https://people.com/ice-agents-made-arrests-without-warrants-by-receiving-heart-emojis-from-supervisors-12382887"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "Once Taboo, Nuke Power Gains Unfamiliar Allies: Dem Govs...",
-    "u": "https://www.nytimes.com/2026/12/30/nyregion/new-jersey-nuclear-power-sherrill.html?unlocked_article_code=1.b1E.oeRf.CMTycHx07bWL&smid=url-share"
+    "s": "the-sun.com",
+    "t": "Ex-JPMORGAN banker in 'sex slave' scandal broke, flees to Mexico...",
+    "u": "https://www.the-sun.com/news/17513157"
    },
    {
     "f": "Column 1",
@@ -283,11 +318,32 @@
     "u": "https://nypost.com/2026/12/30/us-news/florida-cordova-mall-erupts-in-chaos-as-more-than-150-juveniles-brawl/"
    },
    {
+    "f": "Column 1",
+    "p": null,
+    "s": "the-sun.com",
+    "t": "Boebert Addresses ONLYFANS speculation...",
+    "u": "https://www.the-sun.com/news/17513624"
+   },
+   {
     "f": "Column 2",
     "p": null,
     "s": "msn.com",
     "t": "Hidden reasons Americans not having fun anymore...",
     "u": "https://www.msn.com/en-us/lifestyle/other/ar-AA2kBO6u"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "cnbc.com",
+    "t": "Restaurant bankruptcies hit record high...",
+    "u": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "theguardian.com",
+    "t": "New synthetic opioid killing on Ohio streets...",
+    "u": "https://www.theguardian.com/us-news/2026/dec/30/cychlorphine-synthetic-opioid-drug-ohio-trump"
    },
    {
     "f": "Column 2",
@@ -313,16 +369,16 @@
    {
     "f": "Column 2",
     "p": null,
-    "s": "nytimes.com",
-    "t": "End of the Affair: Spy Warning, Trump Silence and Undoing of Jensen Huang...",
-    "u": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html?unlocked_article_code=1.b1E.8sq9.0tIzO1azkayw&smid=url-share"
+    "s": "euronews.com",
+    "t": "Polish Christmas trolley plays Nazi song instead of carols...",
+    "u": "https://www.euronews.com/2026/12/30/gdansk-christmas-tram-plays-nazi-marching-song-instead-of-carols-prompting-city-apology"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "euronews.com",
-    "t": "Polish Christmas trolley plays Nazi song instead of carols...",
-    "u": "https://www.euronews.com/2026/12/30/gdansk-christmas-tram-plays-nazi-marching-song-instead-of-carols-prompting-city-apology"
+    "s": "sciencealert.com",
+    "t": "Early Signal of Alzheimer's May Be Hidden in Way You Speak...",
+    "u": "https://www.sciencealert.com/an-early-signal-of-alzheimers-may-be-hidden-in-the-way-you-speak"
    },
    {
     "f": "Column 2",
@@ -382,5 +438,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-30T20:34:51+00:00"
+ "fetched_at": "2026-12-31T02:14:15+00:00"
 }
