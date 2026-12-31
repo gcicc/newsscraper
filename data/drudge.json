@@ -3,27 +3,6 @@
   "failed_feeds": {},
   "items": [
    {
-    "f": "Top left",
-    "p": null,
-    "s": "dailymail.com",
-    "t": "FAA issues warning over Florida... Unidentified drones and military hazards raise alarms...",
-    "u": "https://www.dailymail.com/sciencetech/article-16401877"
-   },
-   {
-    "f": "Top left",
-    "p": null,
-    "s": "msn.com",
-    "t": "NYC tightens security for Times Square ball drop...",
-    "u": "https://www.msn.com/en-us/news/other/ar-AA2kD28Y"
-   },
-   {
-    "f": "Top left",
-    "p": null,
-    "s": "dailymail.com",
-    "t": "Pentagon exercise to prep for act of nuke terrorism on American soil...",
-    "u": "https://www.dailymail.com/sciencetech/article-16402357"
-   },
-   {
     "f": "Main splash",
     "p": null,
     "s": "the-independent.com",
@@ -40,8 +19,22 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "nytimes.com",
+    "t": "President Weighs New Round of Major Strikes Against Iran...",
+    "u": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html?unlocked_article_code=1.cFE.Xu-M.YMTFidRTLYHj&smid=url-share"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "wsj.com",
+    "t": "America's Nuke Sites Testing Lasers to Combat Drone Threats...",
+    "u": "https://www.wsj.com/politics/national-security/antidrone-lasers-are-coming-to-americas-nuclear-weapons-sites-7b94604b"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "cnbc.com",
-    "t": "TRUMP MEDIA STOCK ON LIFE SUPPORT... DEVELOPING...",
+    "t": "TRUMP MEDIA STOCK ON LIFE SUPPORT...",
     "u": "https://www.cnbc.com/quotes/DJT?qsearchterm=trump"
    },
    {
@@ -54,15 +47,8 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "dailymail.com",
-    "t": "Judge slams $100,000-a-month service offering early access to President's posts...",
-    "u": "https://www.dailymail.com/news/article-16402421"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
     "s": "the-sun.com",
-    "t": "Inside Mar-a-Lago $9,000 lavish black-tie New Year's Eve bash...",
+    "t": "Inside Mar-a-Lago's lavish black-tie New Year's Eve bash...",
     "u": "https://www.the-sun.com/news/17512145"
    },
    {
@@ -71,83 +57,6 @@
     "s": "ap.org",
     "t": "AP: YEAR IN REVIEW...",
     "u": "https://www.ap.org/news-highlights/spotlights/2026/2026-year-in-review/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "yahoo.com",
-    "t": "Pentagon warns China gearing up for Taiwan...",
-    "u": "https://www.yahoo.com/news/politics/articles/pentagon-warns-china-gearing-taiwan-132719565.html"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "Beijing Intelligence Used Lawyer to Target U.S. Diplomats With Sex...",
-    "u": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html?unlocked_article_code=1.b1E.l4dw.fYIv0EpZnCB8&smid=url-share"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "nypost.com",
-    "t": "NVIDIA boss flew with Trump, then met suspected spy lover at luxury hotel... 'Short celebration'...",
-    "u": "https://nypost.com/2026/12/30/business/nvidia-boss-jensen-huang-flew-to-china-with-trump-then-met-suspected-spy-lover-at-luxury-hotel-we-had-a-short-celebration/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "telegraph.co.uk",
-    "t": "Trump's decades-long dream of Cuban casino empire...",
-    "u": "https://www.telegraph.co.uk/politics/2026/12/30/trump-dream-mega-casino-havana/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "archive.is",
-    "t": "INTEL: REGIME NOT FALLING...",
-    "u": "https://archive.is/An20B"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "wsj.com",
-    "t": "Rising Tension Returns to Gitmo Bay...",
-    "u": "https://www.wsj.com/arts-culture/books/six-decades-after-cuban-missile-crisis-rising-tension-returns-to-guantanamo-bay-9e1f5a3a"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "dailymail.com",
-    "t": "Sean Duffy's FOXNEWS wife goes rogue: 'War weary'...",
-    "u": "https://www.dailymail.com/news/article-16402307"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "washingtonpost.com",
-    "t": "Inside The Don's deceptive war on Iran...",
-    "u": "https://www.washingtonpost.com/national-security/interactive/2026/12/30/inside-trumps-deceptive-war-iran/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "mediaite.com",
-    "t": "5 Most Explosive Bits...",
-    "u": "https://www.mediaite.com/media/news/the-5-most-explosive-bits-from-wapos-deep-dive-into-trumps-deceptive-war-on-iran/"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "wsj.com",
-    "t": "Musk One-Man Superpower in Ukraine Conflict...",
-    "u": "https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "msn.com",
-    "t": "Maduro security forces terrorized Venezuela. USA keeping them in place...",
-    "u": "https://www.msn.com/en-us/news/other/ar-AA2kzHyZ"
    },
    {
     "f": "Main splash",
@@ -166,20 +75,6 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "wsj.com",
-    "t": "Inside 'Truth Machine' -- What KALSHI Doesn't Tell You...",
-    "u": "https://www.wsj.com/finance/inside-the-truth-machine-what-kalshi-doesnt-tell-you-65d5ec67"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
-    "s": "bloomberg.com",
-    "t": "'Cheerleader' Regulator Curiously Makes Priority...",
-    "u": "https://www.bloomberg.com/news/features/2026-12-29/trump-s-cftc-chairman-serves-as-prediction-markets-chief-cheerleader?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODU4MTc1OSwiZXhwIjoxNzk5MTg2NTU5LCJhcnRpY2xlSWQiOiJUUVRVR1FSS1YyVFgwMCIsImJjb25uZWN0SWQiOiIzM0Y5OTM2Rjg0NTY0REQxODAwN0Y5NDEwQjY0MTZCRCJ9.WfDEVpS40K82IBZXYG9XCfNE4yjRMuvdiYHvMhAJgLk&leadSource=article-gifting"
-   },
-   {
-    "f": "Main splash",
-    "p": null,
     "s": "thesmokinggun.com",
     "t": "FLORIDUH: For third time, man caught smuggling drugs into jail inside his prosthetic leg...",
     "u": "https://www.thesmokinggun.com/documents/bizarre/prosthetic-smuggle-185932"
@@ -192,13 +87,6 @@
     "u": "https://apnews.com/2b8f056d8d72305d4ad6ffeb197b8954"
    },
    {
-    "f": "Main splash",
-    "p": null,
-    "s": "dailymail.com",
-    "t": "The new Dubai? Under-the-radar Middle East city offering luxury resorts and pristine beaches...",
-    "u": "https://www.dailymail.com/travel/article-16399713"
-   },
-   {
     "f": "Column 1",
     "p": null,
     "s": "cowboystatedaily.com",
@@ -208,23 +96,9 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "dailymail.com",
-    "t": "Bill Clinton named in disturbing new Epstein govt report... Woman claims ex-president abused her...",
-    "u": "https://www.dailymail.com/news/article-16400327"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "the-sun.com",
-    "t": "Andrew visited notorious 'Playboy Ranch'...",
-    "u": "https://www.the-sun.com/royals/17514297"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
     "s": "yahoo.com",
-    "t": "California Faces Catastrophic Flooding as El Nino Fuels More Storms...",
-    "u": "https://www.yahoo.com/news/weather-news/articles/relentless-el-ni-o-storms-110000834.html"
+    "t": "California Faces Catastrophic Flooding as El Nino Fuels More Storms... Developing...",
+    "u": "https://www.yahoo.com/news/weather-news/live/california-storms-live-updates-rose-parade-postponed-as-heavy-rain-and-snow-pound-the-west-coast-093743811.html"
    },
    {
     "f": "Column 1",
@@ -243,191 +117,30 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "sfgate.com",
-    "t": "Death Valley National Park warning visitors to leave...",
-    "u": "https://www.sfgate.com/article/22603039.php"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "archive.is",
-    "t": "Rose Bowl ticket prices plummet as 'unusually hazardous' weather hits Pasadena...",
-    "u": "https://archive.is/S0svI"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "theguardian.com",
-    "t": "State's most scenic highway crumbling into Pacific...",
-    "u": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "washingtonpost.com",
-    "t": "Trump races to advance plan for Lincoln Memorial promenade...",
-    "u": "https://www.washingtonpost.com/politics/2026/12/30/trumps-newest-construction-plan-promenade-races-into-reviews/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "theatlantic.com",
-    "t": "MAG: U.S. Debt Crisis Isn't Coming. It's Here...",
-    "u": "https://www.theatlantic.com/ideas/2026/12/us-debt-crisis-arrival/689899/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "archive.is",
-    "t": "Path for popular vote to decide '28 presidential election. Won't be easy...",
-    "u": "https://archive.is/t2obD"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "Supreme Court Justices Shielded From Increasingly Skeptical Public...",
-    "u": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html?unlocked_article_code=1.b1E.HO6i.tIXM7rZ5HMN-&smid=url-share"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "the-express.com",
-    "t": "Putin uses new 'POTTER' for New Year enlistment drive...",
-    "u": "https://www.the-express.com/news/222336"
+    "s": "foxweather.com",
+    "t": "Rose Parade postponed in historic first...",
+    "u": "https://www.foxweather.com/weather-news/rose-parade-postponed-dangeorus-atmopsheric-river-targets-iconic-college-football-game"
    },
    {
     "f": "Column 1",
     "p": null,
     "s": "the-sun.com",
-    "t": "Ex-JPMORGAN banker in 'sex slave' scandal broke, flees to Mexico...",
-    "u": "https://www.the-sun.com/news/17513157"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "wsj.com",
-    "t": "The Year Concert Behavior Went Completely Off the Rails...",
-    "u": "https://www.wsj.com/arts-culture/music/the-year-concert-behavior-went-completely-off-the-rails-8a07073c"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "nypost.com",
-    "t": "Mall chaos as 150 juveniles brawl in front of shoppers...",
-    "u": "https://nypost.com/2026/12/30/us-news/florida-cordova-mall-erupts-in-chaos-as-more-than-150-juveniles-brawl/"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "the-sun.com",
-    "t": "Boebert Addresses ONLYFANS speculation...",
-    "u": "https://www.the-sun.com/news/17513624"
+    "t": "Epstein ranch claims: Stolen ovaries, sick experiments, women buried in trenches...",
+    "u": "https://www.the-sun.com/news/17515113/epstein-ranch-abuse-ovaries-stolen-buried/"
    },
    {
     "f": "Column 2",
     "p": null,
-    "s": "msn.com",
-    "t": "Hidden reasons Americans not having fun anymore...",
-    "u": "https://www.msn.com/en-us/lifestyle/other/ar-AA2kBO6u"
+    "s": "wsj.com",
+    "t": "USA Fight With Canada Has Surprise Winner: China...",
+    "u": "https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0"
    },
    {
     "f": "Column 2",
     "p": null,
     "s": "cnbc.com",
-    "t": "Restaurant bankruptcies hit record high...",
+    "t": "Restaurant bankruptcies record high...",
     "u": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "theguardian.com",
-    "t": "New synthetic opioid killing on Ohio streets...",
-    "u": "https://www.theguardian.com/us-news/2026/dec/30/cychlorphine-synthetic-opioid-drug-ohio-trump"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "washingtonpost.com",
-    "t": "'I'd like to speak to a human.' In California, that will soon be a right...",
-    "u": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "washingtonpost.com",
-    "t": "One number explains fears of AI boom going bust...",
-    "u": "https://www.washingtonpost.com/technology/2026/12/30/this-one-number-explains-fears-ai-boom-going-bust/"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "Musk Copied ANTHROPIC's Claude -- and Got Caught...",
-    "u": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.bQtN.py5IoBm9ON9p&smid=url-share"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "euronews.com",
-    "t": "Polish Christmas trolley plays Nazi song instead of carols...",
-    "u": "https://www.euronews.com/2026/12/30/gdansk-christmas-tram-plays-nazi-marching-song-instead-of-carols-prompting-city-apology"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "sciencealert.com",
-    "t": "Early Signal of Alzheimer's May Be Hidden in Way You Speak...",
-    "u": "https://www.sciencealert.com/an-early-signal-of-alzheimers-may-be-hidden-in-the-way-you-speak"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "archive.ph",
-    "t": "GILDED AGE: Billionaire Homes Transforming Cities in Diverging Market...",
-    "u": "https://archive.ph/4nWY5"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "Latest Luxury Apartment Perk? Celebrity Connection...",
-    "u": "https://www.nytimes.com/2026/12/30/realestate/luxury-residential-developers-celebrity-partnerships.html?unlocked_article_code=1.b1E.fwF0.lHLnjWwF5ibQ&smid=url-share"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "Le Pen Ascent in France Casts Shadow Over EU...",
-    "u": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html?unlocked_article_code=1.b1E.DJ9x.i15299_3o83h&smid=url-share"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "telegraph.co.uk",
-    "t": "Man evades security to parachute off Leaning Tower of Pisa...",
-    "u": "https://www.telegraph.co.uk/world-news/2026/12/30/man-evades-security-to-parachute-off-leaning-tower-of-pisa/"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "nytimes.com",
-    "t": "Boom in Weight Loss Drugs Has U.S. Factories Humming...",
-    "u": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html?unlocked_article_code=1.b1E.xLlP.dHoAs4RFlvjg&smid=url-share"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "the-sun.com",
-    "t": "Ryan Seacrest sparks concern with gaunter-than-ever face...",
-    "u": "https://www.the-sun.com/entertainment/17511734"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "apnews.com",
-    "t": "Building own exercise playlist sound advice, research shows...",
-    "u": "https://apnews.com/7294da95a263d33d79d7a31e5fbbae9b"
    },
    {
     "f": "Column 2",
@@ -438,5 +151,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-31T02:14:15+00:00"
+ "fetched_at": "2026-12-31T11:58:00+00:00"
 }

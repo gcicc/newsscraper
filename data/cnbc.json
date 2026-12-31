@@ -3,14 +3,56 @@
   "failed_feeds": {},
   "items": [
    {
+    "f": "International",
+    "p": "2026-12-31T11:22:00+00:00",
+    "s": null,
+    "t": "Wall Street's last test of 2026",
+    "u": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
+   },
+   {
     "f": "Top News",
-    "p": "2026-12-31T02:05:34+00:00",
+    "p": "2026-12-31T10:34:24+00:00",
+    "s": null,
+    "t": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+    "u": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+   },
+   {
+    "f": "International",
+    "p": "2026-12-31T08:59:05+00:00",
+    "s": null,
+    "t": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+    "u": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-31T06:00:01+00:00",
+    "s": null,
+    "t": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+    "u": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-31T05:39:43+00:00",
+    "s": null,
+    "t": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+    "u": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-31T03:26:20+00:00",
+    "s": null,
+    "t": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+    "u": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-31T02:42:53+00:00",
     "s": null,
     "t": "China's factory activity contracts for a third straight month",
     "u": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-31T00:24:13+00:00",
     "s": null,
     "t": "Inside India newsletter: Gold\u2019s worst drop since 2013 puts India\u2019s booming loan industry at risk",
@@ -45,7 +87,7 @@
     "u": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
    },
    {
-    "f": "Finance",
+    "f": "Top News",
     "p": "2026-12-30T19:43:41+00:00",
     "s": null,
     "t": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
@@ -94,14 +136,14 @@
     "u": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
    },
    {
-    "f": "Top News",
+    "f": "Energy",
     "p": "2026-12-30T16:35:48+00:00",
     "s": null,
     "t": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
     "u": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html"
    },
    {
-    "f": "Real Estate",
+    "f": "Top News",
     "p": "2026-12-30T16:02:34+00:00",
     "s": null,
     "t": "Where investors see opportunity in commercial real estate in 2027",
@@ -164,7 +206,7 @@
     "u": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-30T06:44:35+00:00",
     "s": null,
     "t": "The boldest bitcoin predictions for 2027 are in \u2014 from $25,000 to $150,000",
@@ -178,7 +220,7 @@
     "u": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-29T22:24:58+00:00",
     "s": null,
     "t": "Anthropic ends Claude data collection test from desktops after privacy backlash",
@@ -220,14 +262,7 @@
     "u": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html"
    },
    {
-    "f": "Top News",
-    "p": "2026-12-29T16:56:12+00:00",
-    "s": null,
-    "t": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
-    "u": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html"
-   },
-   {
-    "f": "Top News",
+    "f": "International",
     "p": "2026-12-29T16:55:33+00:00",
     "s": null,
     "t": "Amazon shares are doing something unusual",
@@ -269,25 +304,11 @@
     "u": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
    },
    {
-    "f": "International",
-    "p": "2026-12-29T12:03:33+00:00",
-    "s": null,
-    "t": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
-    "u": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html"
-   },
-   {
     "f": "Business",
     "p": "2026-12-29T11:19:30+00:00",
     "s": null,
     "t": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
     "u": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
-   },
-   {
-    "f": "International",
-    "p": "2026-12-29T11:05:10+00:00",
-    "s": null,
-    "t": "Markets shrug off U.S. strike on Cuba",
-    "u": "https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html"
    },
    {
     "f": "Tech",
@@ -302,13 +323,6 @@
     "s": null,
     "t": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
     "u": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html"
-   },
-   {
-    "f": "International",
-    "p": "2026-12-28T22:02:35+00:00",
-    "s": null,
-    "t": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-    "u": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html"
    },
    {
     "f": "Tech",
@@ -393,13 +407,6 @@
     "s": null,
     "t": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
     "u": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
-   },
-   {
-    "f": "International",
-    "p": "2026-12-28T01:54:58+00:00",
-    "s": null,
-    "t": "Asia\u2019s year in review: Who had it best \u2014 and who had it worst \u2014 in 2026",
-    "u": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html"
    },
    {
     "f": "Politics",
@@ -547,13 +554,6 @@
     "s": null,
     "t": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
     "u": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
-   },
-   {
-    "f": "Tech",
-    "p": "2026-12-23T21:37:12+00:00",
-    "s": null,
-    "t": "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
-    "u": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html"
    },
    {
     "f": "Politics",
@@ -780,7 +780,7 @@
     "u": "https://www.cnbc.com/2026/12/21/sothebys-christies-post-record-2026-sales-as-collectibles-surge.html"
    },
    {
-    "f": "Politics",
+    "f": "Energy",
     "p": "2026-12-21T16:02:38+00:00",
     "s": null,
     "t": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
@@ -1548,13 +1548,6 @@
     "s": null,
     "t": "Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey",
     "u": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html"
-   },
-   {
-    "f": "Energy",
-    "p": "2026-12-11T20:23:20+00:00",
-    "s": null,
-    "t": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-    "u": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
    },
    {
     "f": "Finance",
@@ -2411,13 +2404,6 @@
     "u": "https://www.cnbc.com/2026/11/19/walmart-wmt-q3-2026-earnings.html"
    },
    {
-    "f": "Health & Science",
-    "p": "2026-11-19T19:38:33+00:00",
-    "s": null,
-    "t": "As Sanofi's Pompe drug shortage drags on, some patients struggle to access treatments",
-    "u": "https://www.cnbc.com/2026/11/19/as-pompe-drug-shortage-drags-on-patients-struggle-to-get-treatments.html"
-   },
-   {
     "f": "Wealth",
     "p": "2026-11-19T19:05:45+00:00",
     "s": null,
@@ -2741,5 +2727,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-31T02:14:18+00:00"
+ "fetched_at": "2026-12-31T11:58:03+00:00"
 }
