@@ -4,6 +4,20 @@
   "items": [
    {
     "f": "Top News",
+    "p": "2027-01-01T08:05:30+00:00",
+    "s": null,
+    "t": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+    "u": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2027-01-01T05:01:01+00:00",
+    "s": null,
+    "t": "The strongest El Ni\u00f1o in decades is set to push up shipping and food prices in 2027",
+    "u": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
+   },
+   {
+    "f": "Top News",
     "p": "2026-12-31T23:22:08+00:00",
     "s": null,
     "t": "Trump hikes Canada auto tariffs to 35%",
@@ -171,13 +185,6 @@
     "u": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
    },
    {
-    "f": "International",
-    "p": "2026-12-30T21:17:47+00:00",
-    "s": null,
-    "t": "Short-term Treasury yields inch lower as investors assess Fed minutes",
-    "u": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
-   },
-   {
     "f": "Top News",
     "p": "2026-12-30T19:47:49+00:00",
     "s": null,
@@ -220,7 +227,7 @@
     "u": "https://www.cnbc.com/investingclub/2026/12/30/palo-alto-hits-a-record-shrugs-off-a-downgrade-plus-a-big-win-for-ge-vernova.html"
    },
    {
-    "f": "Top News",
+    "f": "Politics",
     "p": "2026-12-30T16:39:00+00:00",
     "s": null,
     "t": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
@@ -269,7 +276,7 @@
     "u": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-30T10:31:09+00:00",
     "s": null,
     "t": "Claude Desktop privacy backlash tests Anthropic\u2019s safety pitch",
@@ -577,13 +584,6 @@
     "u": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html"
    },
    {
-    "f": "Tech",
-    "p": "2026-12-24T13:43:10+00:00",
-    "s": null,
-    "t": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-    "u": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html"
-   },
-   {
     "f": "Energy",
     "p": "2026-12-24T06:07:43+00:00",
     "s": null,
@@ -757,13 +757,6 @@
     "s": null,
     "t": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
     "u": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-12-22T17:04:39+00:00",
-    "s": null,
-    "t": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-    "u": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
    },
    {
     "f": "U.S.",
@@ -1527,20 +1520,6 @@
     "s": null,
     "t": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
     "u": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html"
-   },
-   {
-    "f": "Energy",
-    "p": "2026-12-13T23:00:01+00:00",
-    "s": null,
-    "t": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
-    "u": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html"
-   },
-   {
-    "f": "Energy",
-    "p": "2026-12-13T21:13:06+00:00",
-    "s": null,
-    "t": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
-    "u": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"
    },
    {
     "f": "Retail",
@@ -2741,5 +2720,5 @@
    }
   ]
  },
- "fetched_at": "2027-01-01T01:14:06+00:00"
+ "fetched_at": "2027-01-01T09:24:13+00:00"
 }
