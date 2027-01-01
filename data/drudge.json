@@ -5,16 +5,23 @@
    {
     "f": "Top left",
     "p": null,
-    "s": "latimes.com",
-    "t": "TORNADO DRAMA LOS ANGELES...",
-    "u": "https://www.latimes.com/california/live/extreme-storms-slam-into-southern-california"
+    "s": "nytimes.com",
+    "t": "JETBLUE Plane Lands With Collapsed Nose Gear in Ft. Lauderdale... Developing...",
+    "u": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html?unlocked_article_code=1.cVE.k8Pp.UuRIyEuSyyfG&smid=url-share"
    },
    {
     "f": "Top left",
     "p": null,
-    "s": "nbclosangeles.com",
-    "t": "UPDATES...",
-    "u": "https://www.nbclosangeles.com/weather-news/live-updates-los-angeles-storm-rain-winds-new-years-day/3988239/"
+    "s": "dailymail.com",
+    "t": "141 onboard; Passengers flee down inflatable slides...",
+    "u": "https://www.dailymail.com/news/article-16406313/JetBlue-plane-carrying-141-people-crash-lands-without-nose-gear-Fort-Lauderdale-passengers-flee-inflatable-slides.html"
+   },
+   {
+    "f": "Top left",
+    "p": null,
+    "s": "wsvn.com",
+    "t": "AIRPORT CLOSED...",
+    "u": "https://wsvn.com/news/local/broward/jetblue-landing-gear-collapse-fll/"
    },
    {
     "f": "Main splash",
@@ -33,9 +40,16 @@
    {
     "f": "Main splash",
     "p": null,
-    "s": "ynetnews.com",
-    "t": "MORE BOMBINGS BEFORE SWEAR IN?",
-    "u": "https://www.ynetnews.com/article/h1loqbbg7x"
+    "s": "nypost.com",
+    "t": "MORE IRAN BOMBINGS BEFORE SWEAR IN",
+    "u": "https://nypost.com/2027/01/01/world-news/trump-orders-new-strikes-on-iran-escalating-war-after-10-months-of-fighting/"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "news.sky.com",
+    "t": "'SUPREME LEADER TARGETED'",
+    "u": "https://news.sky.com/story/iran-latest-explosions-reported-in-two-cities-including-tehran-13625558"
    },
    {
     "f": "Main splash",
@@ -61,6 +75,13 @@
    {
     "f": "Main splash",
     "p": null,
+    "s": "barrons.com",
+    "t": "Key West Parties On!",
+    "u": "https://www.barrons.com/news/key-west-parties-on-despite-us-attack-on-nearby-cuba-32d4a324"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
     "s": "thehill.com",
     "t": "TOP DEM: TRUMP ALWAYS STARTS WARS AFTER EPSTEIN REVEALS...",
     "u": "https://thehill.com/homenews/senate/6309453-john-hickenlooper-senate-democrats-epstein-files-trump-administration-cuba-strikes/"
@@ -78,6 +99,13 @@
     "s": "wsj.com",
     "t": "Bar for American Military Intervention Been Slipping for Decades...",
     "u": "https://www.wsj.com/politics/national-security/cuba-strike-trump-war-powers-c5966cea"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "barrons.com",
+    "t": "'The Same Or Worse': Venezuelans Question Maduro Capture...",
+    "u": "https://www.barrons.com/news/the-same-or-worse-venezuelans-question-maduro-s-capture-0d79b43c"
    },
    {
     "f": "Main splash",
@@ -120,6 +148,13 @@
     "s": "hollywoodreporter.com",
     "t": "The Great Authors Lost to Social Media... They've been busy rage posting...",
     "u": "https://www.hollywoodreporter.com/news/general-news/stephen-king-jk-rowling-joyce-carol-oates-authors-social-media-1236787417/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "nbclosangeles.com",
+    "t": "UPDATES...",
+    "u": "https://www.nbclosangeles.com/weather-news/live-updates-los-angeles-storm-rain-winds-new-years-day/3988239/"
    },
    {
     "f": "Column 1",
@@ -333,5 +368,5 @@
    }
   ]
  },
- "fetched_at": "2027-01-01T17:57:30+00:00"
+ "fetched_at": "2027-01-01T23:27:16+00:00"
 }
