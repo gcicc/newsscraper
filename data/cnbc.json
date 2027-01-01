@@ -4,6 +4,41 @@
   "items": [
    {
     "f": "Top News",
+    "p": "2026-12-31T23:22:08+00:00",
+    "s": null,
+    "t": "Trump hikes Canada auto tariffs to 35%",
+    "u": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+   },
+   {
+    "f": "Politics",
+    "p": "2026-12-31T22:58:21+00:00",
+    "s": null,
+    "t": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
+    "u": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-31T21:18:13+00:00",
+    "s": null,
+    "t": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+    "u": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html"
+   },
+   {
+    "f": "International",
+    "p": "2026-12-31T21:09:58+00:00",
+    "s": null,
+    "t": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+    "u": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2026-12-31T20:07:56+00:00",
+    "s": null,
+    "t": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+    "u": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+   },
+   {
+    "f": "Top News",
     "p": "2026-12-31T19:29:07+00:00",
     "s": null,
     "t": "Our top and bottom 3 stocks this year \u2014 and what the laggards need to get back on track",
@@ -24,7 +59,7 @@
     "u": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html"
    },
    {
-    "f": "Energy",
+    "f": "Top News",
     "p": "2026-12-31T17:45:33+00:00",
     "s": null,
     "t": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
@@ -36,13 +71,6 @@
     "s": null,
     "t": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
     "u": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html"
-   },
-   {
-    "f": "International",
-    "p": "2026-12-31T17:19:31+00:00",
-    "s": null,
-    "t": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-    "u": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
    },
    {
     "f": "Top News",
@@ -64,13 +92,6 @@
     "s": null,
     "t": "What to know before giving personal AI agents access to your data or money",
     "u": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html"
-   },
-   {
-    "f": "Energy",
-    "p": "2026-12-31T16:52:54+00:00",
-    "s": null,
-    "t": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-    "u": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
    },
    {
     "f": "Top News",
@@ -143,14 +164,14 @@
     "u": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-30T22:21:39+00:00",
     "s": null,
     "t": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
     "u": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
    },
    {
-    "f": "Top News",
+    "f": "International",
     "p": "2026-12-30T21:17:47+00:00",
     "s": null,
     "t": "Short-term Treasury yields inch lower as investors assess Fed minutes",
@@ -234,7 +255,7 @@
     "u": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html"
    },
    {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-30T13:33:31+00:00",
     "s": null,
     "t": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
@@ -309,13 +330,6 @@
     "s": null,
     "t": "Google says attacker stole code of Gemini AI models in cyber breach",
     "u": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
-   },
-   {
-    "f": "Top News",
-    "p": "2026-12-29T18:28:32+00:00",
-    "s": null,
-    "t": "The Saver\u2019s Match starts in 2027. Here's who can get up to $1,000 for retirement",
-    "u": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html"
    },
    {
     "f": "Real Estate",
@@ -780,13 +794,6 @@
     "u": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
    },
    {
-    "f": "Politics",
-    "p": "2026-12-22T12:36:52+00:00",
-    "s": null,
-    "t": "Timoth\u00e9e Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
-    "u": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html"
-   },
-   {
     "f": "Finance",
     "p": "2026-12-22T05:53:00+00:00",
     "s": null,
@@ -848,13 +855,6 @@
     "s": null,
     "t": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
     "u": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-12-21T07:22:50+00:00",
-    "s": null,
-    "t": "War, upsets and upheaval: Defining geopolitical moments of 2026",
-    "u": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html"
    },
    {
     "f": "Business",
@@ -1382,7 +1382,7 @@
     "u": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html"
    },
    {
-    "f": "Business",
+    "f": "Health & Science",
     "p": "2026-12-15T15:45:20+00:00",
     "s": null,
     "t": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
@@ -2082,13 +2082,6 @@
     "u": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
    },
    {
-    "f": "Autos",
-    "p": "2026-12-03T17:12:30+00:00",
-    "s": null,
-    "t": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
-    "u": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html"
-   },
-   {
     "f": "Health & Science",
     "p": "2026-12-03T16:24:42+00:00",
     "s": null,
@@ -2748,5 +2741,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-31T19:44:45+00:00"
+ "fetched_at": "2027-01-01T01:14:06+00:00"
 }

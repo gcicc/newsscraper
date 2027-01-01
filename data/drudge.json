@@ -7,7 +7,7 @@
     "p": null,
     "s": "apnews.com",
     "t": "GOODBYE, 2026",
-    "u": "https://apnews.com/article/new-years-eve-fireworks-sydney-australia-8c0870b9549ec039b8c807495641ce02"
+    "u": "https://apnews.com/8c0870b9549ec039b8c807495641ce02"
    },
    {
     "f": "Main splash",
@@ -28,7 +28,7 @@
     "p": null,
     "s": "the-express.com",
     "t": "YEARENDER: HIS WILDEST MOMENTS...",
-    "u": "https://www.the-express.com/news/politics/221815/donald-trumps-wildest-2026-moments"
+    "u": "https://www.the-express.com/news/221815"
    },
    {
     "f": "Main splash",
@@ -63,7 +63,7 @@
     "p": null,
     "s": "newrepublic.com",
     "t": "White House Plots Targeting Dems Under 'Communist Control Act'...",
-    "u": "https://newrepublic.com/post/219478/trump-target-dsa-communist-control-act"
+    "u": "https://newrepublic.com/post/219478"
    },
    {
     "f": "Main splash",
@@ -77,7 +77,7 @@
     "p": null,
     "s": "msn.com",
     "t": "Golf club manager guided flawed Reflecting Pool renovation...",
-    "u": "https://www.msn.com/en-us/news/other/how-trumps-golf-club-manager-guided-the-flawed-reflecting-pool-renovation/ar-AA2kFMVl"
+    "u": "https://www.msn.com/en-us/news/other/ar-AA2kFMVl"
    },
    {
     "f": "Main splash",
@@ -97,15 +97,15 @@
     "f": "Main splash",
     "p": null,
     "s": "cnbc.com",
-    "t": "Houthis mines oil chokepoint in Red Sea, Saudi says...",
+    "t": "Houthis mine oil chokepoint in Red Sea, Saudi says...",
     "u": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
    },
    {
     "f": "Main splash",
     "p": null,
-    "s": "wsj.com",
-    "t": "America's Nuke Sites Testing Lasers to Combat Drones...",
-    "u": "https://www.wsj.com/politics/national-security/antidrone-lasers-are-coming-to-americas-nuclear-weapons-sites-7b94604b"
+    "s": "thehill.com",
+    "t": "Zeldin named UN ambassador -- in addition to EPA role...",
+    "u": "https://thehill.com/homenews/6310829"
    },
    {
     "f": "Main splash",
@@ -140,14 +140,21 @@
     "p": null,
     "s": "express.co.uk",
     "t": "The Royal Family have a new superstar... William knows he doesn't need Harry and Meghan...",
-    "u": "https://www.express.co.uk/news/royal/2278105/royal-family-new-superstar-william-harry-meghan"
+    "u": "https://www.express.co.uk/news/2278105"
+   },
+   {
+    "f": "Main splash",
+    "p": null,
+    "s": "telegraph.co.uk",
+    "t": "CLAIM: Churchill had bipolar disorder...",
+    "u": "https://www.telegraph.co.uk/news/2026/12/31/churchill-had-bipolar-disorder-claims-stephen-fry/"
    },
    {
     "f": "Main splash",
     "p": null,
     "s": "nbcnews.com",
     "t": "Hard-right wave could threaten Europe's post-war order...",
-    "u": "https://www.nbcnews.com/world/europe/europe-far-right-elections-post-war-order-france-italy-spain-russia-rcna615135"
+    "u": "https://www.nbcnews.com/world/rcna615135"
    },
    {
     "f": "Main splash",
@@ -167,7 +174,7 @@
     "f": "Column 1",
     "p": null,
     "s": "dailymail.com",
-    "t": "Vance hit with brutal 'resign' ultimatum by ex-Trump aide... Megadonors secretly pressure Rubio to run in '28...",
+    "t": "Megadonors secretly pressure Rubio to run in '28...",
     "u": "https://www.dailymail.com/news/article-16404241"
    },
    {
@@ -201,6 +208,27 @@
    {
     "f": "Column 1",
     "p": null,
+    "s": "the-independent.com",
+    "t": "LUTNICK: TIKTOK 'inadvertently' tried to send cash to my agency...",
+    "u": "https://www.the-independent.com/b3110828.html"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "wsj.com",
+    "t": "FAA Takes Stake in AI Tech Contractor...",
+    "u": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "washingtonpost.com",
+    "t": "Targeting Somalis, USA tests if nationality can be sole basis for deportation...",
+    "u": "https://www.washingtonpost.com/immigration/2026/12/31/trumps-somali-policy-may-pave-way-deportations-based-nationality/"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
     "s": "themirror.com",
     "t": "MOM HAS 19TH BABY!",
     "u": "https://www.themirror.com/news/us-news/ohio-house-horrors-mom-gives-2145492"
@@ -210,27 +238,20 @@
     "p": null,
     "s": "the-sun.com",
     "t": "Nostradamus 2027 predictions revealed...",
-    "u": "https://www.the-sun.com/news/17515438/nostradamus-predictions-black-sea-war-france-turmoil-treasure/"
+    "u": "https://www.the-sun.com/news/17515438"
    },
    {
     "f": "Column 1",
     "p": null,
     "s": "apnews.com",
-    "t": "Brooklyn becomes center of political power as Jeffries and Schumer take reins in Congress...",
-    "u": "https://apnews.com/article/brooklyn-schumer-jeffries-congress-a11d54b97193a98c5b77c29a38dc3f74"
-   },
-   {
-    "f": "Column 1",
-    "p": null,
-    "s": "yahoo.com",
-    "t": "Trump on collision course with Dems...",
-    "u": "https://www.yahoo.com/news/politics/articles/us-congress-sets-trump-collision-014534228.html"
+    "t": "Brooklyn becomes center of political power: Jeffries, Schumer take reins in Congress...",
+    "u": "https://apnews.com/a11d54b97193a98c5b77c29a38dc3f74"
    },
    {
     "f": "Column 1",
     "p": null,
     "s": "forbes.com",
-    "t": "PELOSI: IMPEACHMENT IS ON THE TABLE...",
+    "t": "PELOSI: IMPEACHMENT ON THE TABLE...",
     "u": "https://www.forbes.com/sites/markjoyella/2026/12/30/nancy-pelosi-impeachment-is-always-on-the-table/"
    },
    {
@@ -243,9 +264,16 @@
    {
     "f": "Column 1",
     "p": null,
-    "s": "msn.com",
-    "t": "Hackers race to weaponize recently discovered iOS vulnerabilities...",
-    "u": "https://www.msn.com/en-us/technology/software/hackers-race-to-weaponize-recently-discovered-ios-vulnerabilities-researchers-say/ar-AA2kGmFI"
+    "s": "cbsnews.com",
+    "t": "Virginia becomes 5th to declare emergency due to escalating cyberattacks...",
+    "u": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "wsj.com",
+    "t": "Canada Advised Stashing Emergency Cash. Then Came Record Bank Dash...",
+    "u": "https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8"
    },
    {
     "f": "Column 1",
@@ -278,6 +306,13 @@
    {
     "f": "Column 1",
     "p": null,
+    "s": "dailymail.com",
+    "t": "Millions warned to prepare for major earthquake after historic storm...",
+    "u": "https://www.dailymail.com/sciencetech/article-16404171"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
     "s": "theguardian.com",
     "t": "Police issue warning as viral 'mog battles' descend on streets...",
     "u": "https://www.theguardian.com/society/2026/dec/31/police-issue-warning-as-viral-mog-battles-descend-on-britains-high-streets"
@@ -294,7 +329,14 @@
     "p": null,
     "s": "the-sun.com",
     "t": "Epstein ranch claims: Stolen ovaries, sick experiments, women buried in trenches...",
-    "u": "https://www.the-sun.com/news/17515113/epstein-ranch-abuse-ovaries-stolen-buried/"
+    "u": "https://www.the-sun.com/news/17515113"
+   },
+   {
+    "f": "Column 1",
+    "p": null,
+    "s": "cbsnews.com",
+    "t": "Man found dead in canal after alligator attack caught on security video...",
+    "u": "https://www.cbsnews.com/news/louisiana-alligator-attack-camera-derrick-randle-cause-of-death/"
    },
    {
     "f": "Column 2",
@@ -308,14 +350,7 @@
     "p": null,
     "s": "the-sun.com",
     "t": "Iconic Marlboro Man dies at 99!",
-    "u": "https://www.the-sun.com/entertainment/17514883/marlboro-man-peter-walker-dies/"
-   },
-   {
-    "f": "Column 2",
-    "p": null,
-    "s": "moneycontrol.com",
-    "t": "10-Year Yield Set to End Year Above 5% First Time in Quarter Century...",
-    "u": "https://www.moneycontrol.com/news/markets/global-markets/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak-14114165.html"
+    "u": "https://www.the-sun.com/entertainment/17514883"
    },
    {
     "f": "Column 2",
@@ -341,6 +376,13 @@
    {
     "f": "Column 2",
     "p": null,
+    "s": "msn.com",
+    "t": "53,600 handbags, 67,500 shoes: GUCCI owner reveals scale of luxury waste...",
+    "u": "https://www.msn.com/en-gb/news/other/ar-AA2kGpZT"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
     "s": "wsj.com",
     "t": "Gold and Silver Suffer Worst Years on Record...",
     "u": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/gold-and-silver-suffer-worst-years-on-record-oPjOkU9Dqhe1KTux2PSl"
@@ -355,6 +397,13 @@
    {
     "f": "Column 2",
     "p": null,
+    "s": "the-express.com",
+    "t": "Woody Allen admits: 'I'm a rotten human being'...",
+    "u": "https://www.the-express.com/entertainment/222380"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
     "s": "washingtonpost.com",
     "t": "The city that never sleeps getting 69-hour New Year's Eve party...",
     "u": "https://www.washingtonpost.com/nation/2026/12/31/city-that-never-sleeps-is-getting-69-hour-new-years-eve-party/"
@@ -362,16 +411,30 @@
    {
     "f": "Column 2",
     "p": null,
-    "s": "nytimes.com",
-    "t": "What Happened When Gay Bar Aired New 'POTTER' Series...",
-    "u": "https://www.nytimes.com/2026/12/30/nyregion/harry-potter-phoenix-bar-nyc-lgbtq.html?unlocked_article_code=1.cFE.LlYB.FGuNcjESfZZr&smid=url-share"
+    "s": "the-sun.com",
+    "t": "New Year's Eve security boosted as serial killer fears grow...",
+    "u": "https://www.the-sun.com/news/17518133"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "msn.com",
+    "t": "The sudden and extraordinary injuries of popping champagne bottle...",
+    "u": "https://www.msn.com/en-us/news/other/ar-AA2kEOy5"
+   },
+   {
+    "f": "Column 2",
+    "p": null,
+    "s": "wsj.com",
+    "t": "Inside $19B Overhaul of JFK Airport...",
+    "u": "https://www.wsj.com/business/logistics/inside-the-19-billion-overhaul-of-new-yorks-jfk-international-f009c5c0"
    },
    {
     "f": "Column 2",
     "p": null,
     "s": "dailymail.com",
     "t": "Forget St Barts, Aspen is place to be! A-listers swap winter sun for snow...",
-    "u": "https://www.dailymail.com/tvshowbiz/article-16403693/Forget-St-Barts-Aspen-place-list-swapped-winter-sun-snow-Kylie-Jenner-Biebers-Mariah-Carey-descend-billionaire-enclave-new-year.html"
+    "u": "https://www.dailymail.com/tvshowbiz/article-16403693"
    },
    {
     "f": "Column 2",
@@ -383,11 +446,11 @@
    {
     "f": "Column 2",
     "p": null,
-    "s": "wsj.com",
-    "t": "The Belichick NFL Coaching Debate Gets Noisy Revival...",
-    "u": "https://www.wsj.com/sports/football/bill-belichick-nfl-coaching-debate-cowboys-81a15b78"
+    "s": "washingtonpost.com",
+    "t": "How accused cult allegedly used GI Bill to bilk govt out of millions...",
+    "u": "https://www.washingtonpost.com/investigations/2026/12/31/how-an-accused-cult-allegedly-used-gi-bill-bilk-government-out-millions"
    }
   ]
  },
- "fetched_at": "2026-12-31T19:44:40+00:00"
+ "fetched_at": "2027-01-01T01:14:03+00:00"
 }
