@@ -4,10 +4,31 @@
   "items": [
    {
     "f": "Top News",
-    "p": "2027-01-02T01:47:44+00:00",
+    "p": "2027-01-02T13:09:40+00:00",
     "s": null,
-    "t": "Trump says the U.S. has launched airstrikes against Iran",
+    "t": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
     "u": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2027-01-02T10:42:00+00:00",
+    "s": null,
+    "t": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+    "u": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2027-01-02T10:28:23+00:00",
+    "s": null,
+    "t": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+    "u": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html"
+   },
+   {
+    "f": "Top News",
+    "p": "2027-01-02T05:01:01+00:00",
+    "s": null,
+    "t": "Domain experts: How industry experience can help you land your dream AI job",
+    "u": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html"
    },
    {
     "f": "Politics",
@@ -178,7 +199,7 @@
     "u": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html"
    },
    {
-    "f": "Top News",
+    "f": "Economy",
     "p": "2026-12-31T02:42:53+00:00",
     "s": null,
     "t": "China's factory activity contracts for a third straight month",
@@ -297,14 +318,7 @@
     "u": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
    },
    {
-    "f": "Top News",
-    "p": "2026-12-30T10:13:40+00:00",
-    "s": null,
-    "t": "From diamonds to wine, luxury investments are in a downturn \u2014 but 'emotional dividends' are paying out",
-    "u": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html"
-   },
-   {
-    "f": "Top News",
+    "f": "Tech",
     "p": "2026-12-30T07:50:23+00:00",
     "s": null,
     "t": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
@@ -605,13 +619,6 @@
     "u": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html"
    },
    {
-    "f": "Tech",
-    "p": "2026-12-24T06:00:02+00:00",
-    "s": null,
-    "t": "AI is accelerating cyberattacks \u2014 experts warn of even more damage in 2027",
-    "u": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html"
-   },
-   {
     "f": "U.S.",
     "p": "2026-12-24T00:27:47+00:00",
     "s": null,
@@ -743,13 +750,6 @@
     "s": null,
     "t": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
     "u": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html"
-   },
-   {
-    "f": "Politics",
-    "p": "2026-12-22T21:22:48+00:00",
-    "s": null,
-    "t": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-    "u": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html"
    },
    {
     "f": "Business",
@@ -1520,13 +1520,6 @@
     "s": null,
     "t": "India\u2019s retail inflation jumps to 6.17% in November, undershooting forecasts",
     "u": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html"
-   },
-   {
-    "f": "Energy",
-    "p": "2026-12-14T06:27:40+00:00",
-    "s": null,
-    "t": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
-    "u": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html"
    },
    {
     "f": "Retail",
@@ -2727,5 +2720,5 @@
    }
   ]
  },
- "fetched_at": "2027-01-02T05:08:48+00:00"
+ "fetched_at": "2027-01-02T13:10:11+00:00"
 }

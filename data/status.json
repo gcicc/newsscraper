@@ -1,23 +1,23 @@
 {
  "categories": {
-  "last_attempt": "2027-01-02T05:08:49+00:00",
+  "last_attempt": "2027-01-02T13:10:12+00:00",
   "last_error": null,
   "last_error_at": "2027-01-01T01:14:58+00:00",
-  "last_success": "2027-01-02T05:08:49+00:00"
+  "last_success": "2027-01-02T13:10:12+00:00"
  },
  "cnbc": {
-  "last_attempt": "2027-01-02T05:08:48+00:00",
+  "last_attempt": "2027-01-02T13:10:11+00:00",
   "last_error": null,
-  "last_success": "2027-01-02T05:08:48+00:00"
+  "last_success": "2027-01-02T13:10:11+00:00"
  },
  "drudge": {
-  "last_attempt": "2027-01-02T05:08:44+00:00",
+  "last_attempt": "2027-01-02T13:10:07+00:00",
   "last_error": null,
-  "last_success": "2027-01-02T05:08:44+00:00"
+  "last_success": "2027-01-02T13:10:07+00:00"
  },
  "fox": {
-  "last_attempt": "2027-01-02T05:08:45+00:00",
+  "last_attempt": "2027-01-02T13:10:09+00:00",
   "last_error": null,
-  "last_success": "2027-01-02T05:08:45+00:00"
+  "last_success": "2027-01-02T13:10:09+00:00"
  }
 }
