@@ -4,6 +4,13 @@
   "items": [
    {
     "f": "Top News",
+    "p": "2027-01-02T01:47:44+00:00",
+    "s": null,
+    "t": "Trump says the U.S. has launched airstrikes against Iran",
+    "u": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+   },
+   {
+    "f": "Politics",
     "p": "2027-01-01T21:01:48+00:00",
     "s": null,
     "t": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
@@ -17,7 +24,7 @@
     "u": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
    },
    {
-    "f": "Top News",
+    "f": "Politics",
     "p": "2027-01-01T08:05:30+00:00",
     "s": null,
     "t": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
@@ -297,7 +304,7 @@
     "u": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html"
    },
    {
-    "f": "Tech",
+    "f": "Top News",
     "p": "2026-12-30T07:50:23+00:00",
     "s": null,
     "t": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
@@ -759,7 +766,7 @@
     "u": "https://www.cnbc.com/investingclub/2026/12/22/starbucks-viral-drinks-app-turnaround.html"
    },
    {
-    "f": "Politics",
+    "f": "U.S.",
     "p": "2026-12-22T18:44:50+00:00",
     "s": null,
     "t": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
@@ -2720,5 +2727,5 @@
    }
   ]
  },
- "fetched_at": "2027-01-01T23:27:22+00:00"
+ "fetched_at": "2027-01-02T05:08:48+00:00"
 }
